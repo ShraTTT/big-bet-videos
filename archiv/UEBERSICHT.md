@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**15 Folgen, 375 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**16 Folgen, 398 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-11](monate/2026-11.md) (15 Folgen, 375 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 16 · 2026-11-30 · Allgemeinwissen-Quiz: 23 Fragen von Monopoly bis Pompeji
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Römische Zahlen | Für welche Zahl steht das römische Zahlzeichen C? | 100 |
+| 2 | Monopoly | Welche Straße ist im deutschen Monopoly die teuerste? | Schlossallee |
+| 3 | Der Apfel fällt nicht weit vom Stamm | Wie endet das Sprichwort: „Der Apfel fällt nicht weit vom …“? | Stamm |
+| 4 | Niere | Welches Organ filtert das Blut und bildet den Urin? | Niere |
+| 5 | Sommerzeit | Wie wird die Uhr im Frühjahr zum Beginn der Sommerzeit umgestellt? | Eine Stunde vor |
+| 6 | Feuersalamander | Welche Farben hat der Feuersalamander? | Schwarz und Gelb |
+| 7 | Cello | Wie viele Saiten hat ein Cello? | Vier |
+| 8 | Buchdruck | Wer erfand um 1450 in Mainz den Buchdruck mit beweglichen Lettern? | Johannes Gutenberg |
+| 9 | Riga | Riga ist die Hauptstadt welches Landes? | Lettland |
+| 10 | Kreis | Wie heißt die Strecke vom Mittelpunkt eines Kreises bis zur Kreislinie? | Radius |
+| 11 | Karneval | Mit welchem Tag endet der Karneval und beginnt die Fastenzeit? | Aschermittwoch |
+| 12 | Pompeji | Welcher Vulkan verschüttete im Jahr 79 nach Christus die Stadt Pompeji? | Vesuv |
+| 13 | Federball | Unter welchem Namen ist Federball eine olympische Sportart? | Badminton |
+| 14 | Knorpel | Woraus besteht das stützende Gerüst der Ohrmuschel? | Knorpel |
+| 15 | Joseph Haydn | Wer komponierte die Melodie der deutschen Nationalhymne? | Joseph Haydn |
+| 16 | Tyrannosaurus rex | Was bedeutet der Name Tyrannosaurus rex? | Tyrannenechsen-König |
+| 17 | Kalorie | Welche Einheit hat die Kalorie als offizielle Einheit der Energie abgelöst? | Joule |
+| 18 | Portugal | In welchem Land liegt der westlichste Punkt des europäischen Festlands? | Portugal |
+| 19 | Tutanchamun | Wer entdeckte 1922 das Grab des Pharaos Tutanchamun? | Howard Carter |
+| 20 | Fenster | Aus welcher Sprache stammt das deutsche Wort „Fenster“? | Latein |
+| 21 | Ada Lovelace | Für wessen Rechenmaschine schrieb Ada Lovelace 1843 das wohl erste Computerprogramm? | Charles Babbage |
+| 22 | Luftkissenboot | Welcher britische Ingenieur gilt als Erfinder des Luftkissenboots? | Christopher Cockerell |
+| 23 | Proxima Centauri | Wie lange braucht das Licht des Nachbarsterns Proxima Centauri bis zu uns? | Rund 4 Jahre |
 
 ## Folge 15 · 2026-11-28 · Wahr oder falsch? 30 Behauptungen über Tiere
 
@@ -332,34 +360,4 @@ Die neuesten 12 Folgen:
 | 22 | Astana | Welche Hauptstadt hieß von 2019 bis 2022 Nur-Sultan? | Astana |
 | 23 | Neu-Delhi | Welche Stadt war bis 1911 Hauptstadt von Britisch-Indien? | Kalkutta |
 | 24 | Bangkok | Wie nennen die Thailänder ihre Hauptstadt Bangkok im Alltag? | Krung Thep |
-
-## Folge 4 · 2026-11-16 · Allgemeinwissen-Quiz: 25 neue Fragen aus 12 Wissensgebieten
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Dutzend | Wie viele Stück sind ein Dutzend? | Zwölf |
-| 2 | Schneewittchen | Womit vergiftet die Königin Schneewittchen im Märchen der Brüder Grimm zuletzt? | Mit einem Apfel |
-| 3 | Adidas | Wonach ist die Sportmarke Adidas benannt? | Nach ihrem Gründer |
-| 4 | Euro-Münzen | Wie viele verschiedene Nennwerte haben die Euro-Münzen? | Acht |
-| 5 | Xylofon | Woraus bestehen die Klangstäbe eines Xylofons? | Aus Holz |
-| 6 | DIN A4 | Welches Papierformat ist genau doppelt so groß wie DIN A4? | DIN A3 |
-| 7 | Uhrzeiger | Welchen Winkel bilden die beiden Uhrzeiger um genau drei Uhr? | 90 Grad |
-| 8 | Gustav Klimt | Welcher Wiener Maler schuf um 1908 das Gemälde „Der Kuss“? | Gustav Klimt |
-| 9 | Fritz Walter | Wer war 1954 Kapitän der deutschen Fußball-Weltmeister? | Fritz Walter |
-| 10 | Giuseppe Verdi | Welche dieser Opern komponierte Giuseppe Verdi? | Aida |
-| 11 | Judo | Was bedeutet das japanische Wort Judo auf Deutsch? | Sanfter Weg |
-| 12 | Loreley | An welchem Fluss ragt der sagenumwobene Loreley-Felsen auf? | Am Rhein |
-| 13 | Lissabon | Welche europäische Hauptstadt liegt an der Mündung des Tejo? | Lissabon |
-| 14 | Jesse Owens | Wie viele Olympiasiege feierte der Leichtathlet Jesse Owens 1936 in Berlin? | Vier |
-| 15 | Beton | Woraus wird Beton angemischt? | Zement, Wasser, Sand, Kies |
-| 16 | Hefepilze | Welches Gas lässt einen Hefeteig aufgehen? | Kohlendioxid |
-| 17 | Eisen | Welches Metall ist der Hauptbestandteil von Stahl? | Eisen |
-| 18 | Zwerchfell | Welcher Muskel leistet beim Atmen die Hauptarbeit? | Das Zwerchfell |
-| 19 | Seemeile | Wie lang ist eine Seemeile? | 1.852 Meter |
-| 20 | Saturnringe | Woraus bestehen die Ringe des Saturn vor allem? | Aus Wassereis |
-| 21 | D-Mark | In welchem Jahr wurde in Westdeutschland die D-Mark eingeführt? | 1948 |
-| 22 | Hanse | Welche Stadt galt als „Königin der Hanse“? | Lübeck |
-| 23 | Kaffeefilter | Wer erfand 1908 den Kaffeefilter aus Papier? | Melitta Bentz |
-| 24 | Sigmund Jähn | Wer flog 1978 als erster Deutscher ins Weltall? | Sigmund Jähn |
-| 25 | Gelbe und Rote Karte | Bei welcher Fußball-WM wurden Gelbe und Rote Karten eingeführt? | 1970 in Mexiko |
 

@@ -1,0 +1,194 @@
+{
+ "id": "qz_016",
+ "nr": 16,
+ "datum": "2026-11-30",
+ "titel": "Allgemeinwissen-Quiz: 23 Fragen von Monopoly bis Pompeji",
+ "format": "quiz",
+ "thema": "Allgemeinwissen gemischt",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Mathematik",
+   "thema": "Römische Zahlen",
+   "q": "Für welche Zahl steht das römische Zahlzeichen C?",
+   "a": "100",
+   "fakt": "„Centum“ heißt auf Latein hundert. Daher stammen auch Cent und Zentimeter."
+  },
+  {
+   "n": 2,
+   "kat": "Sport",
+   "thema": "Monopoly",
+   "q": "Welche Straße ist im deutschen Monopoly die teuerste?",
+   "a": "Schlossallee",
+   "fakt": "Parker Brothers brachte Monopoly 1935 in den USA heraus. Die Idee geht auf ein Spiel von 1904 zurück."
+  },
+  {
+   "n": 3,
+   "kat": "Sprache",
+   "thema": "Der Apfel fällt nicht weit vom Stamm",
+   "q": "Wie endet das Sprichwort: „Der Apfel fällt nicht weit vom …“?",
+   "a": "Stamm",
+   "fakt": "Gemeint ist: Kinder ähneln ihren Eltern. Im Englischen fällt der Apfel übrigens nicht weit vom Baum."
+  },
+  {
+   "n": 4,
+   "kat": "Körper",
+   "thema": "Niere",
+   "q": "Welches Organ filtert das Blut und bildet den Urin?",
+   "a": "Niere",
+   "fakt": "Durch die beiden Nieren fließen täglich rund 1.800 Liter Blut. Daraus entstehen nur ein bis zwei Liter Urin."
+  },
+  {
+   "n": 5,
+   "kat": "Alltag",
+   "thema": "Sommerzeit",
+   "q": "Wie wird die Uhr im Frühjahr zum Beginn der Sommerzeit umgestellt?",
+   "a": "Eine Stunde vor",
+   "fakt": "Am letzten Sonntag im März springt die Uhr von 2 auf 3 Uhr. In Deutschland gilt die Sommerzeit wieder seit 1980."
+  },
+  {
+   "n": 6,
+   "kat": "Natur",
+   "thema": "Feuersalamander",
+   "q": "Welche Farben hat der Feuersalamander?",
+   "a": "Schwarz und Gelb",
+   "fakt": "Das auffällige Muster warnt Feinde: Seine Haut sondert ein Gift ab. Jedes Tier ist anders gemustert."
+  },
+  {
+   "n": 7,
+   "kat": "Musik",
+   "thema": "Cello",
+   "q": "Wie viele Saiten hat ein Cello?",
+   "a": "Vier",
+   "fakt": "Die Saiten sind auf C, G, D und A gestimmt. Der volle Name des Instruments lautet Violoncello."
+  },
+  {
+   "n": 8,
+   "kat": "Technik",
+   "thema": "Buchdruck",
+   "q": "Wer erfand um 1450 in Mainz den Buchdruck mit beweglichen Lettern?",
+   "a": "Johannes Gutenberg",
+   "fakt": "Sein Hauptwerk ist die 42-zeilige Gutenberg-Bibel. Laut Gutenberg-Museum sind heute noch 49 Exemplare erhalten."
+  },
+  {
+   "n": 9,
+   "kat": "Erdkunde",
+   "thema": "Riga",
+   "q": "Riga ist die Hauptstadt welches Landes?",
+   "a": "Lettland",
+   "fakt": "Rigas historisches Zentrum ist seit 1997 UNESCO-Welterbe – berühmt für seine vielen Jugendstil-Häuser."
+  },
+  {
+   "n": 10,
+   "kat": "Mathematik",
+   "thema": "Kreis",
+   "q": "Wie heißt die Strecke vom Mittelpunkt eines Kreises bis zur Kreislinie?",
+   "a": "Radius",
+   "fakt": "Radius ist lateinisch und bedeutet Stab oder Speiche. Der Durchmesser ist genau doppelt so lang."
+  },
+  {
+   "n": 11,
+   "kat": "Kultur",
+   "thema": "Karneval",
+   "q": "Mit welchem Tag endet der Karneval und beginnt die Fastenzeit?",
+   "a": "Aschermittwoch",
+   "fakt": "Die Fastenzeit dauert 40 Tage – die Sonntage zählen nicht mit. Los geht der Karneval am 11.11. um 11 Uhr 11."
+  },
+  {
+   "n": 12,
+   "kat": "Geschichte",
+   "thema": "Pompeji",
+   "q": "Welcher Vulkan verschüttete im Jahr 79 nach Christus die Stadt Pompeji?",
+   "a": "Vesuv",
+   "fakt": "Asche und Bimsstein begruben die Stadt meterhoch. Ausgegraben wird dort seit 1748 – bis heute."
+  },
+  {
+   "n": 13,
+   "kat": "Sport",
+   "thema": "Federball",
+   "q": "Unter welchem Namen ist Federball eine olympische Sportart?",
+   "a": "Badminton",
+   "fakt": "Der Name stammt vom englischen Landsitz Badminton House. Olympische Medaillen gibt es dafür seit 1992."
+  },
+  {
+   "n": 14,
+   "kat": "Körper",
+   "thema": "Knorpel",
+   "q": "Woraus besteht das stützende Gerüst der Ohrmuschel?",
+   "a": "Knorpel",
+   "fakt": "Knorpel ist fest und zugleich elastisch. Er hat kaum Blutgefäße und heilt deshalb nur schlecht."
+  },
+  {
+   "n": 15,
+   "kat": "Musik",
+   "thema": "Joseph Haydn",
+   "q": "Wer komponierte die Melodie der deutschen Nationalhymne?",
+   "a": "Joseph Haydn",
+   "fakt": "Haydn schrieb sie 1797 als Kaiserlied für Franz II. Den Text dichtete Hoffmann von Fallersleben 1841 auf Helgoland."
+  },
+  {
+   "n": 16,
+   "kat": "Wissenschaft",
+   "thema": "Tyrannosaurus rex",
+   "q": "Was bedeutet der Name Tyrannosaurus rex?",
+   "a": "Tyrannenechsen-König",
+   "fakt": "Er lebte am Ende der Kreidezeit im heutigen Nordamerika. Sein Schädel war rund 1,5 Meter lang."
+  },
+  {
+   "n": 17,
+   "kat": "Wissenschaft",
+   "thema": "Kalorie",
+   "q": "Welche Einheit hat die Kalorie als offizielle Einheit der Energie abgelöst?",
+   "a": "Joule",
+   "fakt": "Eine Kalorie entspricht rund 4,2 Joule. Auf Lebensmitteln stehen bis heute beide: Kilojoule und Kilokalorien."
+  },
+  {
+   "n": 18,
+   "kat": "Erdkunde",
+   "thema": "Portugal",
+   "q": "In welchem Land liegt der westlichste Punkt des europäischen Festlands?",
+   "a": "Portugal",
+   "fakt": "Es ist das Cabo da Roca, eine Klippe rund 140 Meter über dem Atlantik – mit Leuchtturm und Steinkreuz."
+  },
+  {
+   "n": 19,
+   "kat": "Geschichte",
+   "thema": "Tutanchamun",
+   "q": "Wer entdeckte 1922 das Grab des Pharaos Tutanchamun?",
+   "a": "Howard Carter",
+   "fakt": "Carter fand das Grab im Tal der Könige nach jahrelanger Suche. Es war weitgehend unversehrt und barg über 5.000 Gegenstände."
+  },
+  {
+   "n": 20,
+   "kat": "Sprache",
+   "thema": "Fenster",
+   "q": "Aus welcher Sprache stammt das deutsche Wort „Fenster“?",
+   "a": "Latein",
+   "fakt": "Aus „fenestra“ wurde Fenster. Auch der Ziegel ist ein Lehnwort – von lateinisch „tegula“."
+  },
+  {
+   "n": 21,
+   "kat": "Mathematik",
+   "thema": "Ada Lovelace",
+   "q": "Für wessen Rechenmaschine schrieb Ada Lovelace 1843 das wohl erste Computerprogramm?",
+   "a": "Charles Babbage",
+   "fakt": "Babbages „Analytical Engine“ wurde nie fertig gebaut. Ada Lovelace war die Tochter des Dichters Lord Byron."
+  },
+  {
+   "n": 22,
+   "kat": "Technik",
+   "thema": "Luftkissenboot",
+   "q": "Welcher britische Ingenieur gilt als Erfinder des Luftkissenboots?",
+   "a": "Christopher Cockerell",
+   "fakt": "Sein Hovercraft SR.N1 überquerte am 25. Juli 1959 den Ärmelkanal – genau 50 Jahre nach dem Flugpionier Louis Blériot."
+  },
+  {
+   "n": 23,
+   "kat": "Weltall",
+   "thema": "Proxima Centauri",
+   "q": "Wie lange braucht das Licht des Nachbarsterns Proxima Centauri bis zu uns?",
+   "a": "Rund 4 Jahre",
+   "fakt": "Proxima Centauri ist ein Roter Zwerg in 4,2 Lichtjahren Entfernung. Mit bloßem Auge ist er nicht zu sehen."
+  }
+ ]
+}
