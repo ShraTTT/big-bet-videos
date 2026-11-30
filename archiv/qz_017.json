@@ -1,0 +1,194 @@
+{
+ "id": "qz_017",
+ "nr": 17,
+ "datum": "2026-12-01",
+ "titel": "Reise-Quiz: 23 Fragen von Mallorca bis Galapagos",
+ "format": "quiz",
+ "thema": "Erdkunde: Länder, Flaggen und Reiseziele",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Erdkunde",
+   "thema": "Themse",
+   "q": "Durch welche Hauptstadt fließt die Themse?",
+   "a": "London",
+   "fakt": "Die Themse ist mehr als 300 Kilometer lang und mündet in die Nordsee. Über sie führt die Tower Bridge von 1894."
+  },
+  {
+   "n": 2,
+   "kat": "Erdkunde",
+   "thema": "Flagge Kanadas",
+   "q": "Welches Blatt zeigt die Flagge Kanadas?",
+   "a": "Ahornblatt",
+   "fakt": "Das rote Ahornblatt auf der Flagge hat elf Zacken. Offiziell eingeführt wurde sie erst im Jahr 1965."
+  },
+  {
+   "n": 3,
+   "kat": "Erdkunde",
+   "thema": "Mallorca",
+   "q": "Zu welcher Inselgruppe gehört Mallorca?",
+   "a": "Balearen",
+   "fakt": "Mallorca ist die größte Insel Spaniens. Zu den Balearen gehören auch Menorca, Ibiza und Formentera."
+  },
+  {
+   "n": 4,
+   "kat": "Erdkunde",
+   "thema": "Flagge der Schweiz",
+   "q": "Welche Form hat die Nationalflagge der Schweiz?",
+   "a": "Quadratisch",
+   "fakt": "Außer der Schweiz hat nur der Vatikanstaat eine quadratische Staatsflagge. Auf Schweizer Hochseeschiffen ist sie rechteckig."
+  },
+  {
+   "n": 5,
+   "kat": "Technik",
+   "thema": "Ärmelkanal",
+   "q": "Welche Länder verbindet der Eurotunnel unter dem Ärmelkanal?",
+   "a": "Frankreich und England",
+   "fakt": "Der Tunnel ist rund 50 Kilometer lang und seit 1994 in Betrieb. Etwa 38 Kilometer davon verlaufen unter dem Meer."
+  },
+  {
+   "n": 6,
+   "kat": "Erdkunde",
+   "thema": "Helgoland",
+   "q": "Welche Insel gilt als Deutschlands einzige Hochseeinsel?",
+   "a": "Helgoland",
+   "fakt": "Auf Helgoland sind Autofahren und sogar Radfahren grundsätzlich verboten. Wahrzeichen ist der Felsturm „Lange Anna“."
+  },
+  {
+   "n": 7,
+   "kat": "Kultur",
+   "thema": "Europaflagge",
+   "q": "Wie viele Sterne zeigt die Europaflagge?",
+   "a": "Zwölf",
+   "fakt": "Die Zwölf steht für Vollkommenheit – mit der Zahl der Mitgliedsländer hat sie nichts zu tun. Die Flagge gibt es seit 1955."
+  },
+  {
+   "n": 8,
+   "kat": "Erdkunde",
+   "thema": "Fuji",
+   "q": "Wie heißt der höchste Berg Japans?",
+   "a": "Fuji",
+   "fakt": "Der Fuji ist 3.776 Meter hoch und ein Vulkan. Zuletzt ausgebrochen ist er im Jahr 1707."
+  },
+  {
+   "n": 9,
+   "kat": "Erdkunde",
+   "thema": "Indien",
+   "q": "Welches Land hat seit 2023 die meisten Einwohner der Erde?",
+   "a": "Indien",
+   "fakt": "Nach Schätzung der Vereinten Nationen überholte Indien im April 2023 China. Beide haben rund 1,4 Milliarden Einwohner."
+  },
+  {
+   "n": 10,
+   "kat": "Erdkunde",
+   "thema": "Kilimandscharo",
+   "q": "In welchem Land steht der Kilimandscharo?",
+   "a": "Tansania",
+   "fakt": "Mit offiziell 5.895 Metern ist der Kilimandscharo der höchste Berg Afrikas. Er steht frei, nahe der Grenze zu Kenia."
+  },
+  {
+   "n": 11,
+   "kat": "Natur",
+   "thema": "Grand Canyon",
+   "q": "Welcher Fluss hat den Grand Canyon gegraben?",
+   "a": "Colorado",
+   "fakt": "Der Grand Canyon im US-Bundesstaat Arizona ist rund 450 Kilometer lang und im Schnitt etwa 1.600 Meter tief."
+  },
+  {
+   "n": 12,
+   "kat": "Erdkunde",
+   "thema": "Russland",
+   "q": "Wie viele Zeitzonen hat Russland?",
+   "a": "Elf",
+   "fakt": "Russland ist mit rund 17 Millionen Quadratkilometern das größte Land der Erde. Es reicht von der Ostsee bis an den Pazifik."
+  },
+  {
+   "n": 13,
+   "kat": "Sprache",
+   "thema": "Belgien",
+   "q": "Welche Sprache ist neben Niederländisch und Französisch Amtssprache in Belgien?",
+   "a": "Deutsch",
+   "fakt": "Im Osten Belgiens leben rund 80.000 Menschen in der Deutschsprachigen Gemeinschaft – mit eigenem Parlament in Eupen."
+  },
+  {
+   "n": 14,
+   "kat": "Erdkunde",
+   "thema": "Neuseeland",
+   "q": "Aus wie vielen Hauptinseln besteht Neuseeland?",
+   "a": "Zwei",
+   "fakt": "Nord- und Südinsel trennt die Cookstraße. Die viel kleinere Stewart-Insel gilt nicht als Hauptinsel. Maori-Name: Aotearoa."
+  },
+  {
+   "n": 15,
+   "kat": "Erdkunde",
+   "thema": "Nordkap",
+   "q": "In welchem Land liegt das Nordkap?",
+   "a": "Norwegen",
+   "fakt": "Das Nordkap liegt auf der Insel Magerøya. Der nördlichste Punkt des europäischen Festlands ist die Landspitze Kinnarodden."
+  },
+  {
+   "n": 16,
+   "kat": "Alltag",
+   "thema": "Złoty",
+   "q": "In welchem Land bezahlt man mit dem Złoty?",
+   "a": "Polen",
+   "fakt": "Ein Złoty hat 100 Groszy. Polen gehört seit 2004 zur Europäischen Union, den Euro hat es bisher aber nicht eingeführt."
+  },
+  {
+   "n": 17,
+   "kat": "Erdkunde",
+   "thema": "Galapagosinseln",
+   "q": "Zu welchem Land gehören die Galapagosinseln?",
+   "a": "Ecuador",
+   "fakt": "Die Inseln liegen rund 1.000 Kilometer vor der Küste im Pazifik. 1835 erforschte Charles Darwin hier die Tierwelt."
+  },
+  {
+   "n": 18,
+   "kat": "Erdkunde",
+   "thema": "Union Jack",
+   "q": "Welcher Landesteil ist auf der britischen Flagge, dem Union Jack, nicht vertreten?",
+   "a": "Wales",
+   "fakt": "Der Union Jack vereint die Kreuze Englands, Schottlands und Irlands. Wales war bei der ersten Fassung 1606 schon mit England vereint."
+  },
+  {
+   "n": 19,
+   "kat": "Erdkunde",
+   "thema": "Andorra",
+   "q": "Wer ist neben dem Bischof von Urgell Staatsoberhaupt von Andorra?",
+   "a": "Der Präsident Frankreichs",
+   "fakt": "Andorra in den Pyrenäen hat zwei Staatsoberhäupter, die Kofürsten. Die Regelung geht auf einen Vertrag von 1278 zurück."
+  },
+  {
+   "n": 20,
+   "kat": "Erdkunde",
+   "thema": "Victoriafälle",
+   "q": "An welchem Fluss liegen die Victoriafälle?",
+   "a": "Sambesi",
+   "fakt": "Die Fälle an der Grenze von Sambia und Simbabwe stürzen bis zu 108 Meter tief. Mosi-oa-Tunya heißt „donnernder Rauch“."
+  },
+  {
+   "n": 21,
+   "kat": "Erdkunde",
+   "thema": "Atacama",
+   "q": "In welchem Land liegt der größte Teil der Atacama-Wüste?",
+   "a": "Chile",
+   "fakt": "Die Atacama gilt als trockenste Wüste der Erde außerhalb der Polargebiete. Wegen der klaren Luft stehen dort große Sternwarten."
+  },
+  {
+   "n": 22,
+   "kat": "Natur",
+   "thema": "Marianengraben",
+   "q": "Wie tief ist die tiefste bekannte Stelle der Ozeane ungefähr?",
+   "a": "Rund 11.000 Meter",
+   "fakt": "Das Challengertief im Marianengraben im Pazifik liegt knapp 11.000 Meter unter dem Meeresspiegel. 1960 tauchten erstmals Menschen hinab."
+  },
+  {
+   "n": 23,
+   "kat": "Geschichte",
+   "thema": "Euphrat und Tigris",
+   "q": "Wie heißt das historische „Zweistromland“ zwischen Euphrat und Tigris?",
+   "a": "Mesopotamien",
+   "fakt": "Der Name ist griechisch und bedeutet „zwischen den Flüssen“. Das Gebiet liegt größtenteils im heutigen Irak."
+  }
+ ]
+}

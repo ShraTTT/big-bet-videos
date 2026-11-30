@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**16 Folgen, 398 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**17 Folgen, 421 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (1 Folgen, 23 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 17 · 2026-12-01 · Reise-Quiz: 23 Fragen von Mallorca bis Galapagos
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Themse | Durch welche Hauptstadt fließt die Themse? | London |
+| 2 | Flagge Kanadas | Welches Blatt zeigt die Flagge Kanadas? | Ahornblatt |
+| 3 | Mallorca | Zu welcher Inselgruppe gehört Mallorca? | Balearen |
+| 4 | Flagge der Schweiz | Welche Form hat die Nationalflagge der Schweiz? | Quadratisch |
+| 5 | Ärmelkanal | Welche Länder verbindet der Eurotunnel unter dem Ärmelkanal? | Frankreich und England |
+| 6 | Helgoland | Welche Insel gilt als Deutschlands einzige Hochseeinsel? | Helgoland |
+| 7 | Europaflagge | Wie viele Sterne zeigt die Europaflagge? | Zwölf |
+| 8 | Fuji | Wie heißt der höchste Berg Japans? | Fuji |
+| 9 | Indien | Welches Land hat seit 2023 die meisten Einwohner der Erde? | Indien |
+| 10 | Kilimandscharo | In welchem Land steht der Kilimandscharo? | Tansania |
+| 11 | Grand Canyon | Welcher Fluss hat den Grand Canyon gegraben? | Colorado |
+| 12 | Russland | Wie viele Zeitzonen hat Russland? | Elf |
+| 13 | Belgien | Welche Sprache ist neben Niederländisch und Französisch Amtssprache in Belgien? | Deutsch |
+| 14 | Neuseeland | Aus wie vielen Hauptinseln besteht Neuseeland? | Zwei |
+| 15 | Nordkap | In welchem Land liegt das Nordkap? | Norwegen |
+| 16 | Złoty | In welchem Land bezahlt man mit dem Złoty? | Polen |
+| 17 | Galapagosinseln | Zu welchem Land gehören die Galapagosinseln? | Ecuador |
+| 18 | Union Jack | Welcher Landesteil ist auf der britischen Flagge, dem Union Jack, nicht vertreten? | Wales |
+| 19 | Andorra | Wer ist neben dem Bischof von Urgell Staatsoberhaupt von Andorra? | Der Präsident Frankreichs |
+| 20 | Victoriafälle | An welchem Fluss liegen die Victoriafälle? | Sambesi |
+| 21 | Atacama | In welchem Land liegt der größte Teil der Atacama-Wüste? | Chile |
+| 22 | Marianengraben | Wie tief ist die tiefste bekannte Stelle der Ozeane ungefähr? | Rund 11.000 Meter |
+| 23 | Euphrat und Tigris | Wie heißt das historische „Zweistromland“ zwischen Euphrat und Tigris? | Mesopotamien |
 
 ## Folge 16 · 2026-11-30 · Allgemeinwissen-Quiz: 23 Fragen von Monopoly bis Pompeji
 
@@ -331,33 +359,4 @@ Die neuesten 12 Folgen:
 | 22 | Reichsgründung 1871 | Wo wurde 1871 das Deutsche Kaiserreich ausgerufen? | Im Schloss Versailles |
 | 23 | Erfurt | In welcher Stadt steht die Krämerbrücke, die ganz mit Häusern bebaut ist? | Erfurt |
 | 24 | Spreewald | Womit wird im Spreewalddorf Lehde seit 1897 im Sommerhalbjahr die Post gebracht? | Mit dem Kahn |
-
-## Folge 5 · 2026-11-17 · Erdkunde-Quiz: 24 Hauptstädte – wie viele kennst du?
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Wien | Wie heißt die Hauptstadt von Österreich? | Wien |
-| 2 | Rom | In welcher Hauptstadt liegt mit der Vatikanstadt ein eigener Staat? | Rom |
-| 3 | Kopenhagen | Wie heißt die Hauptstadt von Dänemark? | Kopenhagen |
-| 4 | Dublin | Dublin ist die Hauptstadt welches Landes? | Irland |
-| 5 | Prag | An welchem Fluss liegt die tschechische Hauptstadt Prag? | Moldau |
-| 6 | Amsterdam | Amsterdam ist die Hauptstadt der Niederlande. Wo sitzt die Regierung? | Den Haag |
-| 7 | Stockholm | Welche Hauptstadt ist auf 14 Inseln erbaut? | Stockholm |
-| 8 | Reykjavík | Welche ist die nördlichste Hauptstadt eines unabhängigen Staates? | Reykjavík |
-| 9 | Ottawa | Wie heißt die Hauptstadt von Kanada? | Ottawa |
-| 10 | Wellington | Wie heißt die Hauptstadt von Neuseeland? | Wellington |
-| 11 | Tokio | Wie hieß die japanische Hauptstadt Tokio bis 1868? | Edo |
-| 12 | Brasília | Welche Stadt löste 1960 Rio de Janeiro als Hauptstadt Brasiliens ab? | Brasília |
-| 13 | Rabat | Wie heißt die Hauptstadt von Marokko? | Rabat |
-| 14 | Addis Abeba | In welcher Hauptstadt hat die Afrikanische Union ihren Sitz? | Addis Abeba |
-| 15 | Buenos Aires | Was bedeutet der Name der argentinischen Hauptstadt Buenos Aires? | Gute Lüfte |
-| 16 | Nairobi | Nairobi ist die Hauptstadt welches Landes? | Kenia |
-| 17 | Oslo | Wie hieß die norwegische Hauptstadt Oslo bis 1924? | Kristiania |
-| 18 | Bratislava | Unter welchem deutschen Namen ist Bratislava bekannt? | Pressburg |
-| 19 | Valletta | Welcher Ritterorden gründete 1566 Maltas Hauptstadt Valletta? | Johanniter |
-| 20 | Vaduz | Welche Gemeinde in Liechtenstein hat mehr Einwohner als die Hauptstadt Vaduz? | Schaan |
-| 21 | Pretoria | Wie viele Hauptstädte hat Südafrika? | Drei |
-| 22 | Astana | Welche Hauptstadt hieß von 2019 bis 2022 Nur-Sultan? | Astana |
-| 23 | Neu-Delhi | Welche Stadt war bis 1911 Hauptstadt von Britisch-Indien? | Kalkutta |
-| 24 | Bangkok | Wie nennen die Thailänder ihre Hauptstadt Bangkok im Alltag? | Krung Thep |
 
