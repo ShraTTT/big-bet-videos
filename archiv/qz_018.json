@@ -1,0 +1,194 @@
+{
+ "id": "qz_018",
+ "nr": 18,
+ "datum": "2026-12-02",
+ "titel": "Geschichts-Quiz: 23 Fragen von Kleopatra bis Kolumbus",
+ "format": "quiz",
+ "thema": "Geschichte: Antike, Mittelalter und Neuzeit",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Geschichte",
+   "thema": "Julius Cäsar",
+   "q": "Welcher Monat ist nach Julius Cäsar benannt?",
+   "a": "Juli",
+   "fakt": "Bei den Römern hieß der Monat zuvor Quintilis, „der Fünfte“. Im Jahr 44 vor Christus wurde er zu Ehren Cäsars umbenannt."
+  },
+  {
+   "n": 2,
+   "kat": "Geschichte",
+   "thema": "Kleopatra",
+   "q": "Über welches Land herrschte Königin Kleopatra?",
+   "a": "Ägypten",
+   "fakt": "Kleopatra war eine makedonisch-griechische Ptolemäerin. Laut Plutarch lernte vor ihr kein König der Dynastie Ägyptisch."
+  },
+  {
+   "n": 3,
+   "kat": "Sport",
+   "thema": "Olympische Spiele der Antike",
+   "q": "In welchem Abstand fanden die Olympischen Spiele der Antike statt?",
+   "a": "Alle vier Jahre",
+   "fakt": "Die älteste Siegerliste beginnt 776 vor Christus. Den Zeitraum zwischen zwei Spielen nannten die Griechen Olympiade."
+  },
+  {
+   "n": 4,
+   "kat": "Geschichte",
+   "thema": "Kolosseum",
+   "q": "Wofür wurde das Kolosseum vor allem gebaut?",
+   "a": "Gladiatorenkämpfe",
+   "fakt": "Das Amphitheater wurde im Jahr 80 eingeweiht und fasste rund 50.000 Zuschauer. Wagenrennen fanden im Circus Maximus statt."
+  },
+  {
+   "n": 5,
+   "kat": "Geschichte",
+   "thema": "Sieben Weltwunder",
+   "q": "Welches der sieben Weltwunder der Antike ist bis heute erhalten?",
+   "a": "Pyramiden von Gizeh",
+   "fakt": "Die Pyramiden sind zugleich das älteste der sieben Weltwunder: Sie entstanden vor rund 4.500 Jahren."
+  },
+  {
+   "n": 6,
+   "kat": "Geschichte",
+   "thema": "Limes",
+   "q": "Was war der Limes?",
+   "a": "Grenze des Römischen Reichs",
+   "fakt": "Der Obergermanisch-Raetische Limes ist rund 550 Kilometer lang und seit 2005 UNESCO-Welterbe. Rund 900 Wachtürme sicherten ihn."
+  },
+  {
+   "n": 7,
+   "kat": "Geschichte",
+   "thema": "Alexander der Große",
+   "q": "Welcher Philosoph war der Lehrer Alexanders des Großen?",
+   "a": "Aristoteles",
+   "fakt": "Aristoteles unterrichtete den makedonischen Prinzen ab etwa 343 vor Christus. Alexander war damals rund 13 Jahre alt."
+  },
+  {
+   "n": 8,
+   "kat": "Geschichte",
+   "thema": "Troja",
+   "q": "Welcher deutsche Forscher grub ab 1871 nach dem antiken Troja?",
+   "a": "Heinrich Schliemann",
+   "fakt": "Schliemann grub am Hügel Hisarlık in der heutigen Türkei. Zur Archäologie kam der Kaufmann erst mit über 40."
+  },
+  {
+   "n": 9,
+   "kat": "Sprache",
+   "thema": "Friedrich Barbarossa",
+   "q": "Was bedeutet der Beiname „Barbarossa“ von Kaiser Friedrich I.?",
+   "a": "Rotbart",
+   "fakt": "Der Name ist italienisch. Der Sage nach schläft der Kaiser bis heute im Kyffhäuser und soll eines Tages zurückkehren."
+  },
+  {
+   "n": 10,
+   "kat": "Geschichte",
+   "thema": "Burgen",
+   "q": "Wie heißt der Hauptturm einer mittelalterlichen Burg?",
+   "a": "Bergfried",
+   "fakt": "Der Bergfried war Wehrturm und Zeichen der Macht, dauerhaft bewohnt wurde er meist nicht. Gewohnt wurde im Palas."
+  },
+  {
+   "n": 11,
+   "kat": "Geschichte",
+   "thema": "Johanna von Orléans",
+   "q": "Für welches Land kämpfte Johanna von Orléans?",
+   "a": "Frankreich",
+   "fakt": "Die Bauerntochter aus Domrémy führte 1429 französische Truppen bei Orléans zum Sieg. 1920 wurde sie heiliggesprochen."
+  },
+  {
+   "n": 12,
+   "kat": "Geschichte",
+   "thema": "Karl der Große",
+   "q": "Welche Stadt war die Lieblingsresidenz Karls des Großen?",
+   "a": "Aachen",
+   "fakt": "In Aachen liegt Karl auch begraben. Der Aachener Dom wurde 1978 als erstes deutsches Denkmal UNESCO-Welterbe."
+  },
+  {
+   "n": 13,
+   "kat": "Geschichte",
+   "thema": "Marco Polo",
+   "q": "Aus welcher Stadt stammte der Kaufmann Marco Polo?",
+   "a": "Venedig",
+   "fakt": "Seinen Reisebericht diktierte er in Gefangenschaft in Genua einem Mithäftling, dem Schriftsteller Rustichello da Pisa."
+  },
+  {
+   "n": 14,
+   "kat": "Geschichte",
+   "thema": "Dschingis Khan",
+   "q": "Welches Reich begründete Dschingis Khan?",
+   "a": "Mongolisches Reich",
+   "fakt": "Sein Geburtsname war Temüdschin. Den Titel Dschingis Khan erhielt er 1206 auf einer Versammlung der Stammesfürsten."
+  },
+  {
+   "n": 15,
+   "kat": "Geschichte",
+   "thema": "Magna Carta",
+   "q": "In welchem Land wurde 1215 die Magna Carta besiegelt?",
+   "a": "England",
+   "fakt": "König Johann Ohneland musste dem Adel darin Rechte zusichern. Vier Ausfertigungen von 1215 sind bis heute erhalten."
+  },
+  {
+   "n": 16,
+   "kat": "Geschichte",
+   "thema": "Hildegard von Bingen",
+   "q": "Welchem Orden gehörte Hildegard von Bingen an?",
+   "a": "Benediktiner",
+   "fakt": "Die Klostervorsteherin schrieb über Heilkunde und komponierte mehr als 70 Gesänge. 2012 wurde sie zur Kirchenlehrerin erhoben."
+  },
+  {
+   "n": 17,
+   "kat": "Geschichte",
+   "thema": "Christoph Kolumbus",
+   "q": "Wie hieß das Flaggschiff von Kolumbus auf seiner ersten Reise 1492?",
+   "a": "Santa María",
+   "fakt": "Die Santa María lief in der Weihnachtsnacht 1492 vor Hispaniola auf Grund. Aus ihrem Holz entstand die Festung La Navidad."
+  },
+  {
+   "n": 18,
+   "kat": "Erdkunde",
+   "thema": "Ferdinand Magellan",
+   "q": "Welchen Ozean benannte Ferdinand Magellan?",
+   "a": "Pazifik",
+   "fakt": "Er nannte ihn friedliches Meer. Magellan starb 1521 unterwegs; als einziges Schiff vollendete die Victoria 1522 die Weltumsegelung."
+  },
+  {
+   "n": 19,
+   "kat": "Geschichte",
+   "thema": "Martin Luther",
+   "q": "Auf welcher Burg übersetzte Martin Luther das Neue Testament?",
+   "a": "Wartburg",
+   "fakt": "Luther lebte dort als „Junker Jörg“ versteckt. Für die Übersetzung brauchte er im Winter 1521/22 nur elf Wochen."
+  },
+  {
+   "n": 20,
+   "kat": "Geschichte",
+   "thema": "Ludwig XIV.",
+   "q": "Mit wie vielen Jahren wurde Ludwig XIV. König von Frankreich?",
+   "a": "Mit 4 Jahren",
+   "fakt": "Er regierte von 1643 bis 1715, also 72 Jahre – länger als jeder andere König Frankreichs. Anfangs führte seine Mutter die Regentschaft."
+  },
+  {
+   "n": 21,
+   "kat": "Geschichte",
+   "thema": "Westfälischer Friede",
+   "q": "In welchen Städten wurde 1648 der Westfälische Friede geschlossen?",
+   "a": "Münster und Osnabrück",
+   "fakt": "Die Gesandten verhandelten rund fünf Jahre lang. Der Friede beendete den Dreißigjährigen Krieg."
+  },
+  {
+   "n": 22,
+   "kat": "Geschichte",
+   "thema": "Maria Theresia",
+   "q": "Wie viele Kinder brachte Maria Theresia zur Welt?",
+   "a": "16",
+   "fakt": "Zu den 16 Kindern gehörte Marie Antoinette, die spätere Königin von Frankreich. 1774 führte Maria Theresia die Unterrichtspflicht ein."
+  },
+  {
+   "n": 23,
+   "kat": "Geschichte",
+   "thema": "Französische Revolution",
+   "q": "Welches Ereignis vom 14. Juli 1789 gilt als symbolischer Beginn der Französischen Revolution?",
+   "a": "Sturm auf die Bastille",
+   "fakt": "In der Festung saßen an diesem Tag nur sieben Gefangene. Der 14. Juli ist heute Frankreichs Nationalfeiertag."
+  }
+ ]
+}

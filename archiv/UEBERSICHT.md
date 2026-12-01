@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**17 Folgen, 421 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**18 Folgen, 444 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (1 Folgen, 23 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (2 Folgen, 46 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 18 · 2026-12-02 · Geschichts-Quiz: 23 Fragen von Kleopatra bis Kolumbus
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Julius Cäsar | Welcher Monat ist nach Julius Cäsar benannt? | Juli |
+| 2 | Kleopatra | Über welches Land herrschte Königin Kleopatra? | Ägypten |
+| 3 | Olympische Spiele der Antike | In welchem Abstand fanden die Olympischen Spiele der Antike statt? | Alle vier Jahre |
+| 4 | Kolosseum | Wofür wurde das Kolosseum vor allem gebaut? | Gladiatorenkämpfe |
+| 5 | Sieben Weltwunder | Welches der sieben Weltwunder der Antike ist bis heute erhalten? | Pyramiden von Gizeh |
+| 6 | Limes | Was war der Limes? | Grenze des Römischen Reichs |
+| 7 | Alexander der Große | Welcher Philosoph war der Lehrer Alexanders des Großen? | Aristoteles |
+| 8 | Troja | Welcher deutsche Forscher grub ab 1871 nach dem antiken Troja? | Heinrich Schliemann |
+| 9 | Friedrich Barbarossa | Was bedeutet der Beiname „Barbarossa“ von Kaiser Friedrich I.? | Rotbart |
+| 10 | Burgen | Wie heißt der Hauptturm einer mittelalterlichen Burg? | Bergfried |
+| 11 | Johanna von Orléans | Für welches Land kämpfte Johanna von Orléans? | Frankreich |
+| 12 | Karl der Große | Welche Stadt war die Lieblingsresidenz Karls des Großen? | Aachen |
+| 13 | Marco Polo | Aus welcher Stadt stammte der Kaufmann Marco Polo? | Venedig |
+| 14 | Dschingis Khan | Welches Reich begründete Dschingis Khan? | Mongolisches Reich |
+| 15 | Magna Carta | In welchem Land wurde 1215 die Magna Carta besiegelt? | England |
+| 16 | Hildegard von Bingen | Welchem Orden gehörte Hildegard von Bingen an? | Benediktiner |
+| 17 | Christoph Kolumbus | Wie hieß das Flaggschiff von Kolumbus auf seiner ersten Reise 1492? | Santa María |
+| 18 | Ferdinand Magellan | Welchen Ozean benannte Ferdinand Magellan? | Pazifik |
+| 19 | Martin Luther | Auf welcher Burg übersetzte Martin Luther das Neue Testament? | Wartburg |
+| 20 | Ludwig XIV. | Mit wie vielen Jahren wurde Ludwig XIV. König von Frankreich? | Mit 4 Jahren |
+| 21 | Westfälischer Friede | In welchen Städten wurde 1648 der Westfälische Friede geschlossen? | Münster und Osnabrück |
+| 22 | Maria Theresia | Wie viele Kinder brachte Maria Theresia zur Welt? | 16 |
+| 23 | Französische Revolution | Welches Ereignis vom 14. Juli 1789 gilt als symbolischer Beginn der Französischen Revolution? | Sturm auf die Bastille |
 
 ## Folge 17 · 2026-12-01 · Reise-Quiz: 23 Fragen von Mallorca bis Galapagos
 
@@ -330,33 +358,4 @@ Die neuesten 12 Folgen:
 | 22 | Andromeda | Wie weit ist die Andromedagalaxie ungefähr von uns entfernt? | 2,5 Millionen Lichtjahre |
 | 23 | James-Webb-Teleskop | Wie weit ist das James-Webb-Teleskop von der Erde entfernt? | 1,5 Millionen Kilometer |
 | 24 | Urknall | Wie alt ist das Universum nach heutigem Wissensstand? | 13,8 Milliarden Jahre |
-
-## Folge 6 · 2026-11-18 · Deutschland-Quiz: 24 Fragen – wie gut kennst du dein Land?
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Kölner Dom | In welcher Stadt steht der Dom mit den zwei rund 157 Meter hohen Türmen? | Köln |
-| 2 | Schleswig-Holstein | Welches Bundesland liegt als einziges an Nordsee und Ostsee? | Schleswig-Holstein |
-| 3 | Deutsche Einheit | An welchem Datum wird der Tag der Deutschen Einheit gefeiert? | 3. Oktober |
-| 4 | Bremen | Welches Bundesland besteht aus zwei getrennten Städten? | Bremen |
-| 5 | Frankfurt am Main | Welche Stadt trägt wegen ihrer Hochhäuser den Spitznamen „Mainhattan“? | Frankfurt am Main |
-| 6 | Bundestag in Bonn | In welcher Stadt tagte der Bundestag, bevor er nach Berlin umzog? | Bonn |
-| 7 | Dresden | Welche Stadt wird wegen ihrer Kunstschätze „Elbflorenz“ genannt? | Dresden |
-| 8 | Rheinland-Pfalz | Aus welchem Bundesland kommt der meiste deutsche Wein? | Rheinland-Pfalz |
-| 9 | Saarland | Welches ist das kleinste Bundesland, wenn man die Stadtstaaten weglässt? | Saarland |
-| 10 | Brocken | Wie heißt der höchste Berg im Harz? | Brocken |
-| 11 | Schwebebahn Wuppertal | In welcher Stadt fährt seit 1901 eine Schwebebahn? | Wuppertal |
-| 12 | Berliner Luftbrücke | Wie nannten die Berliner die Flugzeuge der Luftbrücke 1948 und 1949? | Rosinenbomber |
-| 13 | Thüringen | Durch welches Bundesland führt der Wanderweg Rennsteig? | Thüringen |
-| 14 | Trier | In welcher Stadt steht das römische Stadttor Porta Nigra? | Trier |
-| 15 | Bundesliga | In welchem Jahr startete die Fußball-Bundesliga? | 1963 |
-| 16 | Usedom | Welche Ostseeinsel teilt sich Deutschland mit Polen? | Usedom |
-| 17 | Niedersachsen | Welches Bundesland grenzt an die meisten anderen Bundesländer? | Niedersachsen |
-| 18 | Reichstag | Welches Künstlerpaar verhüllte 1995 den Berliner Reichstag? | Christo und Jeanne-Claude |
-| 19 | Mecklenburg-Vorpommern | In welchem Bundesland liegt die Müritz? | Mecklenburg-Vorpommern |
-| 20 | Zuse Z3 | Wer stellte 1941 in Berlin den Rechner Z3 vor? | Konrad Zuse |
-| 21 | Eifel | Wie heißen die runden Vulkanseen der Eifel? | Maare |
-| 22 | Reichsgründung 1871 | Wo wurde 1871 das Deutsche Kaiserreich ausgerufen? | Im Schloss Versailles |
-| 23 | Erfurt | In welcher Stadt steht die Krämerbrücke, die ganz mit Häusern bebaut ist? | Erfurt |
-| 24 | Spreewald | Womit wird im Spreewalddorf Lehde seit 1897 im Sommerhalbjahr die Post gebracht? | Mit dem Kahn |
 
