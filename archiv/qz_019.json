@@ -1,0 +1,194 @@
+{
+ "id": "qz_019",
+ "nr": 19,
+ "datum": "2026-12-03",
+ "titel": "Körper-Quiz: 23 Fragen von Kopf bis Fuß",
+ "format": "quiz",
+ "thema": "Der menschliche Körper: Knochen, Organe und Sinne",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Körper",
+   "thema": "Herz",
+   "q": "Wie groß ist das Herz eines erwachsenen Menschen ungefähr?",
+   "a": "Wie eine Faust",
+   "fakt": "Das Herz wiegt nur rund 300 Gramm. Trotzdem schlägt es etwa 100.000-mal am Tag – ein Leben lang ohne Pause."
+  },
+  {
+   "n": 2,
+   "kat": "Körper",
+   "thema": "Haut",
+   "q": "Welches Organ gilt als das größte des menschlichen Körpers?",
+   "a": "Die Haut",
+   "fakt": "Die Haut eines Erwachsenen bedeckt anderthalb bis zwei Quadratmeter. Ihre oberste Schicht erneuert sich etwa alle vier Wochen."
+  },
+  {
+   "n": 3,
+   "kat": "Körper",
+   "thema": "Körpertemperatur",
+   "q": "Wie hoch ist die normale Körpertemperatur des Menschen ungefähr?",
+   "a": "37 Grad",
+   "fakt": "Der Richtwert geht auf den Leipziger Arzt Carl Wunderlich zurück. Er wertete im 19. Jahrhundert Messungen an rund 25.000 Patienten aus."
+  },
+  {
+   "n": 4,
+   "kat": "Körper",
+   "thema": "Wirbelsäule",
+   "q": "Welche Form hat die Wirbelsäule eines Erwachsenen von der Seite gesehen?",
+   "a": "Ein doppeltes S",
+   "fakt": "Durch die doppelte S-Form federt die Wirbelsäule Stöße beim Gehen und Springen ab – ähnlich wie eine Feder."
+  },
+  {
+   "n": 5,
+   "kat": "Körper",
+   "thema": "Fingerabdruck",
+   "q": "Was unterscheidet sogar eineiige Zwillinge voneinander?",
+   "a": "Der Fingerabdruck",
+   "fakt": "Die Rillen entstehen schon im Mutterleib – vom Zufall mitgeformt. Darum gleichen sich nicht einmal die Abdrücke eineiiger Zwillinge."
+  },
+  {
+   "n": 6,
+   "kat": "Körper",
+   "thema": "Blutmenge",
+   "q": "Wie viel Blut hat ein erwachsener Mensch ungefähr im Körper?",
+   "a": "5 bis 6 Liter",
+   "fakt": "Blut macht etwa sechs bis acht Prozent des Körpergewichts aus. Bei einer Blutspende wird rund ein halber Liter entnommen."
+  },
+  {
+   "n": 7,
+   "kat": "Körper",
+   "thema": "Rippen",
+   "q": "Wie viele Rippenpaare hat der Mensch in der Regel?",
+   "a": "Zwölf",
+   "fakt": "Zwölf Paare, also 24 Rippen. Die beiden untersten Paare enden frei und sind vorn nicht mit dem Brustbein verbunden."
+  },
+  {
+   "n": 8,
+   "kat": "Körper",
+   "thema": "Weiße Blutkörperchen",
+   "q": "Welche Aufgabe haben die weißen Blutkörperchen?",
+   "a": "Krankheitserreger abwehren",
+   "fakt": "Sie heißen auch Leukozyten und gehören zur Körperabwehr. Im Blut sind sie viel seltener als die roten Blutkörperchen."
+  },
+  {
+   "n": 9,
+   "kat": "Körper",
+   "thema": "Knochen eines Babys",
+   "q": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+   "a": "Rund 206",
+   "fakt": "Ein Neugeborenes hat noch deutlich mehr Einzelteile. Viele wachsen erst später zusammen – das Kreuzbein etwa aus fünf Wirbeln."
+  },
+  {
+   "n": 10,
+   "kat": "Körper",
+   "thema": "Leber",
+   "q": "Welches Organ kann nachwachsen, selbst wenn ein großer Teil entfernt wurde?",
+   "a": "Die Leber",
+   "fakt": "Die Leber wiegt rund anderthalb Kilogramm und ist das größte innere Organ. Täglich bildet sie über einen halben Liter Gallenflüssigkeit."
+  },
+  {
+   "n": 11,
+   "kat": "Körper",
+   "thema": "Gleichgewichtssinn",
+   "q": "Wo sitzt das Gleichgewichtsorgan des Menschen?",
+   "a": "Im Innenohr",
+   "fakt": "Drei Bogengänge voller Flüssigkeit melden jede Kopfdrehung. Nach dem Karussell strömt die Flüssigkeit weiter – uns wird schwindlig."
+  },
+  {
+   "n": 12,
+   "kat": "Körper",
+   "thema": "Muskeln",
+   "q": "Wie viele Muskeln zählt man beim Menschen ungefähr?",
+   "a": "Rund 650",
+   "fakt": "Muskeln können nur ziehen, nicht drücken. Deshalb arbeiten sie meist paarweise – wie Beuger und Strecker am Oberarm."
+  },
+  {
+   "n": 13,
+   "kat": "Wissenschaft",
+   "thema": "Geschmackssinn",
+   "q": "Wie heißt die fünfte Geschmacksrichtung neben süß, sauer, salzig und bitter?",
+   "a": "Umami",
+   "fakt": "Umami ist japanisch und bedeutet etwa „wohlschmeckend“. Der Chemiker Kikunae Ikeda beschrieb den Geschmack 1908."
+  },
+  {
+   "n": 14,
+   "kat": "Körper",
+   "thema": "Lunge",
+   "q": "Welcher Lungenflügel ist beim Menschen der kleinere?",
+   "a": "Der linke",
+   "fakt": "Links braucht das Herz Platz. Deshalb hat der linke Lungenflügel nur zwei Lappen, der rechte dagegen drei."
+  },
+  {
+   "n": 15,
+   "kat": "Körper",
+   "thema": "Achillessehne",
+   "q": "Wie heißt die stärkste Sehne des menschlichen Körpers?",
+   "a": "Achillessehne",
+   "fakt": "Sie verbindet die Wadenmuskeln mit dem Fersenbein. Beim Laufen hält sie ein Mehrfaches des Körpergewichts aus."
+  },
+  {
+   "n": 16,
+   "kat": "Körper",
+   "thema": "Körpergröße",
+   "q": "Zu welcher Tageszeit ist ein Mensch am größten?",
+   "a": "Am Morgen",
+   "fakt": "Im Liegen saugen sich die Bandscheiben über Nacht mit Flüssigkeit voll. Bis zum Abend schrumpfen wir um bis zu zwei Zentimeter."
+  },
+  {
+   "n": 17,
+   "kat": "Körper",
+   "thema": "Handknochen",
+   "q": "Aus wie vielen Knochen besteht eine menschliche Hand samt Handwurzel?",
+   "a": "27",
+   "fakt": "Acht Handwurzelknochen, fünf Mittelhandknochen und 14 Fingerknochen. Beide Hände zusammen: rund ein Viertel aller Knochen."
+  },
+  {
+   "n": 18,
+   "kat": "Körper",
+   "thema": "Bauchspeicheldrüse",
+   "q": "Welches Organ bildet das Hormon Insulin?",
+   "a": "Die Bauchspeicheldrüse",
+   "fakt": "Das Insulin entsteht in den Langerhans-Inseln. Beschrieben hat sie 1869 der Berliner Medizinstudent Paul Langerhans."
+  },
+  {
+   "n": 19,
+   "kat": "Körper",
+   "thema": "Blinder Fleck",
+   "q": "Wie heißt die Stelle im Auge, an der der Sehnerv die Netzhaut verlässt?",
+   "a": "Blinder Fleck",
+   "fakt": "Dort gibt es keine Sinneszellen. Das andere Auge und unsere Wahrnehmung füllen die Lücke – selbst einäugig sehen wir kein Loch."
+  },
+  {
+   "n": 20,
+   "kat": "Körper",
+   "thema": "Rote Blutkörperchen",
+   "q": "Wo entstehen beim Erwachsenen die roten Blutkörperchen?",
+   "a": "Im Knochenmark",
+   "fakt": "Jede Sekunde entstehen dort mehr als zwei Millionen neue. Jedes lebt nur etwa 120 Tage, dann wird es ersetzt."
+  },
+  {
+   "n": 21,
+   "kat": "Körper",
+   "thema": "Gänsehaut",
+   "q": "Was richtet bei Gänsehaut die Körperhaare auf?",
+   "a": "Winzige Muskeln",
+   "fakt": "An fast jedem Körperhaar sitzt ein winziger Muskel. Bei unseren behaarten Vorfahren hielt das aufgestellte Fell die Wärme besser."
+  },
+  {
+   "n": 22,
+   "kat": "Körper",
+   "thema": "Schädel",
+   "q": "Wie heißen die weichen Lücken zwischen den Schädelknochen eines Babys?",
+   "a": "Fontanellen",
+   "fakt": "Sie machen den Kopf bei der Geburt verformbar. Die große Fontanelle schließt sich oft erst mit ein bis zwei Jahren."
+  },
+  {
+   "n": 23,
+   "kat": "Wissenschaft",
+   "thema": "Blutgruppen",
+   "q": "Wer entdeckte 1901 die Blutgruppen A, B und 0?",
+   "a": "Karl Landsteiner",
+   "fakt": "Der Wiener Arzt erhielt dafür 1930 den Nobelpreis. Sein Geburtstag, der 14. Juni, ist heute Weltblutspendetag."
+  }
+ ]
+}

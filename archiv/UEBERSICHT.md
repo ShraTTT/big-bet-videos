@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**18 Folgen, 444 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**19 Folgen, 467 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (2 Folgen, 46 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (3 Folgen, 69 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 19 · 2026-12-03 · Körper-Quiz: 23 Fragen von Kopf bis Fuß
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Herz | Wie groß ist das Herz eines erwachsenen Menschen ungefähr? | Wie eine Faust |
+| 2 | Haut | Welches Organ gilt als das größte des menschlichen Körpers? | Die Haut |
+| 3 | Körpertemperatur | Wie hoch ist die normale Körpertemperatur des Menschen ungefähr? | 37 Grad |
+| 4 | Wirbelsäule | Welche Form hat die Wirbelsäule eines Erwachsenen von der Seite gesehen? | Ein doppeltes S |
+| 5 | Fingerabdruck | Was unterscheidet sogar eineiige Zwillinge voneinander? | Der Fingerabdruck |
+| 6 | Blutmenge | Wie viel Blut hat ein erwachsener Mensch ungefähr im Körper? | 5 bis 6 Liter |
+| 7 | Rippen | Wie viele Rippenpaare hat der Mensch in der Regel? | Zwölf |
+| 8 | Weiße Blutkörperchen | Welche Aufgabe haben die weißen Blutkörperchen? | Krankheitserreger abwehren |
+| 9 | Knochen eines Babys | Wie viele Knochen hat ein erwachsener Mensch ungefähr? | Rund 206 |
+| 10 | Leber | Welches Organ kann nachwachsen, selbst wenn ein großer Teil entfernt wurde? | Die Leber |
+| 11 | Gleichgewichtssinn | Wo sitzt das Gleichgewichtsorgan des Menschen? | Im Innenohr |
+| 12 | Muskeln | Wie viele Muskeln zählt man beim Menschen ungefähr? | Rund 650 |
+| 13 | Geschmackssinn | Wie heißt die fünfte Geschmacksrichtung neben süß, sauer, salzig und bitter? | Umami |
+| 14 | Lunge | Welcher Lungenflügel ist beim Menschen der kleinere? | Der linke |
+| 15 | Achillessehne | Wie heißt die stärkste Sehne des menschlichen Körpers? | Achillessehne |
+| 16 | Körpergröße | Zu welcher Tageszeit ist ein Mensch am größten? | Am Morgen |
+| 17 | Handknochen | Aus wie vielen Knochen besteht eine menschliche Hand samt Handwurzel? | 27 |
+| 18 | Bauchspeicheldrüse | Welches Organ bildet das Hormon Insulin? | Die Bauchspeicheldrüse |
+| 19 | Blinder Fleck | Wie heißt die Stelle im Auge, an der der Sehnerv die Netzhaut verlässt? | Blinder Fleck |
+| 20 | Rote Blutkörperchen | Wo entstehen beim Erwachsenen die roten Blutkörperchen? | Im Knochenmark |
+| 21 | Gänsehaut | Was richtet bei Gänsehaut die Körperhaare auf? | Winzige Muskeln |
+| 22 | Schädel | Wie heißen die weichen Lücken zwischen den Schädelknochen eines Babys? | Fontanellen |
+| 23 | Blutgruppen | Wer entdeckte 1901 die Blutgruppen A, B und 0? | Karl Landsteiner |
 
 ## Folge 18 · 2026-12-02 · Geschichts-Quiz: 23 Fragen von Kleopatra bis Kolumbus
 
@@ -329,33 +357,4 @@ Die neuesten 12 Folgen:
 | 21 | Bernhard Langer | Welches große Golfturnier gewann Bernhard Langer 1985 als erster Deutscher? | Masters in Augusta |
 | 22 | Compact Disc | Wo begann 1982 die weltweit erste Serienfertigung von CDs? | Langenhagen bei Hannover |
 | 23 | MTV | Von welcher Band stammte 1981 das erste Musikvideo beim Sender MTV? | The Buggles |
-
-## Folge 7 · 2026-11-19 · Weltall-Quiz: 24 Fragen von Mond bis Urknall
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Mars | Welcher Planet wird auch der Rote Planet genannt? | Mars |
-| 2 | Jupiter | Welcher ist der größte Planet unseres Sonnensystems? | Jupiter |
-| 3 | Ebbe und Flut | Welcher Himmelskörper verursacht vor allem Ebbe und Flut? | Der Mond |
-| 4 | Polarstern | Welche Himmelsrichtung zeigt der Polarstern an? | Norden |
-| 5 | Großer Wagen | Wie viele helle Sterne bilden den Großen Wagen? | Sieben |
-| 6 | Sputnik | Wie hieß der erste künstliche Satellit, der 1957 ins All startete? | Sputnik 1 |
-| 7 | Laika | Welches Tier war Laika, die 1957 als erstes Tier die Erde umkreiste? | Eine Hündin |
-| 8 | ISS | In welcher Höhe umkreist die Raumstation ISS ungefähr die Erde? | 400 Kilometer |
-| 9 | Mondphasen | Wie lange dauert es ungefähr von einem Vollmond bis zum nächsten? | 29,5 Tage |
-| 10 | Sternschnuppen | Wie heißt der Sternschnuppenstrom, der jedes Jahr im August zu sehen ist? | Perseiden |
-| 11 | Halleyscher Komet | Etwa alle wie viele Jahre kommt der Halleysche Komet in Sonnennähe? | Alle 76 Jahre |
-| 12 | Pluto | Seit welchem Jahr gilt Pluto als Zwergplanet statt als Planet? | 2006 |
-| 13 | Walentina Tereschkowa | Wer flog 1963 als erste Frau ins Weltall? | Walentina Tereschkowa |
-| 14 | Entfernung zum Mond | Wie weit ist der Mond im Durchschnitt von der Erde entfernt? | 384.000 Kilometer |
-| 15 | Venus | Welcher Planet wird auch Morgenstern oder Abendstern genannt? | Venus |
-| 16 | Sirius | Welcher Stern ist der hellste am Nachthimmel? | Sirius |
-| 17 | Saturn V | Mit welcher Rakete starteten die Apollo-Astronauten zum Mond? | Saturn V |
-| 18 | Apollo 13 | Welche Mondmission wurde 1970 nach einer Explosion an Bord abgebrochen? | Apollo 13 |
-| 19 | Neptun | Welcher Planet wurde 1846 erst berechnet und dann am Himmel gefunden? | Neptun |
-| 20 | Uranus | Welcher Planet läuft gewissermaßen auf der Seite liegend um die Sonne? | Uranus |
-| 21 | Mondgestein | Wie viel Mondgestein brachten die Apollo-Astronauten insgesamt zur Erde? | Rund 380 Kilogramm |
-| 22 | Andromeda | Wie weit ist die Andromedagalaxie ungefähr von uns entfernt? | 2,5 Millionen Lichtjahre |
-| 23 | James-Webb-Teleskop | Wie weit ist das James-Webb-Teleskop von der Erde entfernt? | 1,5 Millionen Kilometer |
-| 24 | Urknall | Wie alt ist das Universum nach heutigem Wissensstand? | 13,8 Milliarden Jahre |
 
