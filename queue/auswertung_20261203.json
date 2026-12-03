@@ -1,0 +1,29 @@
+{
+ "id": "auswertung_20261203",
+ "type": "analytics",
+ "von": "2026-11-11",
+ "bis": "2026-12-03",
+ "tage_von": "2026-08-01",
+ "fokus": [
+  "DDooJr8qvQ0",
+  "zl88o3ZFeRc",
+  "SmvnIIFQYII",
+  "vEcF0rx1KTo",
+  "j7ppjXkIJ0o",
+  "EnMfyyjFRLU",
+  "j7VJG-o4lqw",
+  "sG_2u6IjkHI",
+  "lOx1tCQGKPw",
+  "qzKoSgHrROE",
+  "e5kWGoEy9NI",
+  "pzaDVLs6HEQ",
+  "lCiBDOXT_XE",
+  "ea05K_xVgEg",
+  "foFSBdqUbNg",
+  "XIOaiJ3V6TM",
+  "sfdFdk9SkxA",
+  "WJPyVVo1IWQ"
+ ],
+ "pubkey": "-----BEGIN PUBLIC KEY-----\nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAhYxtcbLYQ/nb6vW8hqx0\nhWvR58aYc0Q96ebmjfUCCyugf/eJSrKeNx1kyp/7xOyaSdsMlNQePSBxbF+x4cEo\nWSdm30M778z8+WDk2WGg7v18sba0p8Kv9NI9uFNnBi/23fM4ha58moaoGOZ+IZcb\nYUdWZ6Wp2ciYEPdATG15ca+nSU6ZPw2saW5f54grGs2ieiAbUio9iH3IYHDu+883\ni0mMkMf7eD1tXvRSdYit7W0LEHYUAQL21yC28H6cLvytNJX7dLAnWlM2qFNripva\nAmlUk9RfNGINdFqiGU12lAVr46bbxA6I8JPnwGfhFqC8qWwDla6FzKKszerpQosr\nalGdmhJB5l0oF9+KYKq9Ydfi0ewT74RVPhMXdcqb0iVt8ZHb5oca4QyF7GTkbpAC\nBmd7u07uzJWPQZlYyt/IQNm75B6OA1J+qw/yBSkLO7AjpbQIhuz6Ytr10HY9+UNF\nD5ABE4tEVwXEiDemb/j3eW3PEB6pRM33gCLZL/Mr7SkRAgMBAAE=\n-----END PUBLIC KEY-----\n",
+ "note": "Zahlen des Kanals für die Auswertung lesen (nur lesend). Das Ergebnis wird verschlüsselt abgelegt."
+}

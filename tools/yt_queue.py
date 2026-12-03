@@ -11,16 +11,20 @@ Nur Vorschaubild setzen: {"id", "type": "thumbnail", "videoId", "branch", "thumb
 Fragen-Archiv: Zu jedem Video-Auftrag, der oeffentlich wird, muss archiv/<Folge>.json vorliegen (tools/quiz_archiv.py export).
   Der Eintrag wird vor dem Upload gegen alle frueheren Folgen geprueft; bei einer Dopplung wird nichts hochgeladen.
   Nur diese Pruefung, ohne Upload: {"id", "type": "archivprobe", "episode": "qz_NNN"} -> Ergebnis mit "archiv": "ok" oder "gesperrt" samt Grund.
+Zahlen des Kanals lesen (nur lesend): {"id", "type": "analytics", "von": "JJJJ-MM-TT", "bis": "JJJJ-MM-TT", "fokus": [Video-IDs], "pubkey": "<PEM>"}
+  Das Ergebnis wird nie im Klartext abgelegt (das Repository ist oeffentlich): Es wird mit dem mitgegebenen oeffentlichen Schluessel
+  verschluesselt, nur wer den privaten Schluessel hat, kann es lesen. Ohne "pubkey" wird nichts abgefragt.
 Ergebnis: results/<id>.json (Erfolg, wird nie zweimal hochgeladen) oder results/<id>.fehler.json (Grund des Fehlschlags).
 """
-import hashlib, json, os, re, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request
-from datetime import datetime, timezone
+import base64, hashlib, json, os, re, secrets, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 KANAL = "UCr0YDQrupcIcmU_y8vv67SA"      # Quiz um Fünf (@quizumfuenf) - es wird nur auf diesen Kanal hochgeladen
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 API = "https://youtube.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
+ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
 RAW = "https://raw.githubusercontent.com/" + os.environ.get("GITHUB_REPOSITORY", "ShraTTT/big-bet-videos")
 
 class Fehler(Exception):
@@ -158,6 +162,90 @@ def archiv_sperre(root, job):
         raise Fehler("Fragen-Archiv: " + str(len(fehler)) + " Dopplung(en) mit frueheren Folgen - nichts hochgeladen. " + " || ".join(fehler[:6]))
     print(f"{job['id']}: Fragen-Archiv ok")
 
+def bericht(tok, **p):
+    """Eine Abfrage an YouTube Analytics (nur lesend). -> {"spalten", "zeilen"} oder {"fehler"}; bricht nie ab."""
+    q = {"ids": "channel==MINE"}; q.update({k: v for k, v in p.items() if v not in (None, "")})
+    try:
+        j = json.loads(call(ANALYTICS + "?" + urllib.parse.urlencode(q), headers={"Authorization": f"Bearer {tok}"}))
+        return {"spalten": [h.get("name") for h in j.get("columnHeaders", [])], "zeilen": j.get("rows", [])}
+    except Exception as e:
+        return {"fehler": str(e)[:400]}
+
+def verschluesseln(klartext, pubkey):
+    """Verschluesselt mit dem oeffentlichen Schluessel des Auftraggebers (RSA-OAEP fuer ein Zufallskennwort, AES-256 fuer die Daten)."""
+    if "BEGIN PUBLIC KEY" not in str(pubkey): raise Fehler("Auswertung nur verschluesselt: im Auftrag fehlt ein oeffentlicher Schluessel (pubkey)")
+    d = Path(tempfile.mkdtemp())
+    (d / "pub.pem").write_text(pubkey); (d / "pw").write_text(secrets.token_hex(32)); (d / "klar").write_bytes(klartext)
+    for cmd in (["openssl", "pkeyutl", "-encrypt", "-pubin", "-inkey", "pub.pem", "-pkeyopt", "rsa_padding_mode:oaep", "-pkeyopt", "rsa_oaep_md:sha256", "-in", "pw", "-out", "pw.enc"],
+                ["openssl", "enc", "-aes-256-cbc", "-pbkdf2", "-iter", "100000", "-salt", "-in", "klar", "-out", "daten.enc", "-pass", "file:pw"]):
+        r = subprocess.run(cmd, cwd=d, capture_output=True, text=True)
+        if r.returncode != 0: raise Fehler("Verschluesselung fehlgeschlagen - nichts abgelegt")
+    out = base64.b64encode((d / "pw.enc").read_bytes()).decode(), base64.b64encode((d / "daten.enc").read_bytes()).decode()
+    for f in ("pw", "klar"): (d / f).unlink()
+    return out
+
+def auswertung(tok, job, uploads):
+    """Liest die Zahlen des Kanals (Data API + YouTube Analytics, nur lesend) und gibt sie verschluesselt zurueck."""
+    if "BEGIN PUBLIC KEY" not in str(job.get("pubkey")): raise Fehler("Auswertung nur verschluesselt: im Auftrag fehlt ein oeffentlicher Schluessel (pubkey)")
+    hdr = {"Authorization": f"Bearer {tok}"}; heute = datetime.now(timezone.utc).date()
+    datum = lambda v, ersatz: v if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(v or "")) else ersatz
+    bis = datum(job.get("bis"), heute.isoformat()); von = datum(job.get("von"), (heute - timedelta(days=28)).isoformat())
+    A = lambda **p: bericht(tok, startDate=von, endDate=bis, **p)
+    out = {"zeitraum": [von, bis], "abgerufen": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    ch = json.loads(call(f"{API}/channels?part=snippet,statistics,brandingSettings,status,topicDetails&mine=true", headers=hdr))["items"][0]
+    ch.get("snippet", {}).pop("thumbnails", None); out["kanal"] = ch
+    ids, page = [], ""
+    while len(ids) < 1000:
+        j = json.loads(call(f"{API}/playlistItems?part=contentDetails&maxResults=50&playlistId={uploads}" + (f"&pageToken={page}" if page else ""), headers=hdr))
+        ids += [it["contentDetails"]["videoId"] for it in j.get("items", [])]; page = j.get("nextPageToken")
+        if not page: break
+    videos = []
+    for k in range(0, len(ids), 50):
+        j = json.loads(call(f"{API}/videos?part=snippet,statistics,contentDetails,status&maxResults=50&id=" + ",".join(ids[k:k + 50]), headers=hdr))
+        for v in j.get("items", []):
+            sn = v.get("snippet", {}); st = v.get("status", {})
+            videos.append({"id": v["id"], "titel": sn.get("title"), "veroeffentlicht": sn.get("publishedAt"), "dauer": v.get("contentDetails", {}).get("duration"),
+                           "status": st.get("privacyStatus"), "publishAt": st.get("publishAt"), "sprache": sn.get("defaultAudioLanguage") or sn.get("defaultLanguage"),
+                           "kategorie": sn.get("categoryId"), "tags": (sn.get("tags") or [])[:20], "beschreibung": (sn.get("description") or "")[:300],
+                           "fuer_kinder": st.get("madeForKids"), "stat": v.get("statistics", {})})
+    out["videos"] = videos
+    M = "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage"
+    R = {"gesamt": A(metrics=M + ",subscribersGained,subscribersLost,likes,comments,shares"),
+         "gesamt_echte_aufrufe": A(metrics="views,engagedViews"),
+         "tage": bericht(tok, startDate=datum(job.get("tage_von"), von), endDate=bis, metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost", dimensions="day", sort="day"),
+         "videos": A(metrics=M + ",subscribersGained,subscribersLost,likes,comments,shares", dimensions="video", sort="-views", maxResults=200),
+         "videos_echte_aufrufe": A(metrics="views,engagedViews", dimensions="video", sort="-views", maxResults=200),
+         "quellen": A(metrics=M, dimensions="insightTrafficSourceType", sort="-views"),
+         "quellen_echte_aufrufe": A(metrics="views,engagedViews", dimensions="insightTrafficSourceType", sort="-views"),
+         "inhaltstyp": A(metrics="views,estimatedMinutesWatched,averageViewDuration", dimensions="creatorContentType"),
+         "abo_status": A(metrics=M, dimensions="subscribedStatus"),
+         "laender": A(metrics="views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost", dimensions="country", sort="-views", maxResults=40),
+         "alter_geschlecht": A(metrics="viewerPercentage", dimensions="ageGroup,gender"),
+         "geraete": A(metrics="views,estimatedMinutesWatched,averageViewDuration", dimensions="deviceType"),
+         "wiedergabeorte": A(metrics="views,estimatedMinutesWatched", dimensions="insightPlaybackLocationType"),
+         "klickrate": A(metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate", dimensions="video", sort="-videoThumbnailImpressions", maxResults=200),
+         "klickrate_gesamt": A(metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate"),
+         "jahr_langformat": bericht(tok, startDate=(heute - timedelta(days=365)).isoformat(), endDate=bis, metrics="views,estimatedMinutesWatched", dimensions="creatorContentType"),
+         "jahr_gesamt": bericht(tok, startDate=(heute - timedelta(days=365)).isoformat(), endDate=bis, metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost")}
+    for name, typ in (("suche", "YT_SEARCH"), ("werbung", "ADVERTISING"), ("extern", "EXT_URL"), ("vorschlaege", "RELATED_VIDEO"), ("kanalseiten", "YT_CHANNEL"), ("sonstige_seiten", "YT_OTHER_PAGE")):
+        R["detail_" + name] = A(metrics="views,estimatedMinutesWatched", dimensions="insightTrafficSourceDetail", filters=f"insightTrafficSourceType=={typ}", sort="-views", maxResults=25)
+    je = {}
+    for vid in [v for v in job.get("fokus", []) if re.fullmatch(r"[\w-]{11}", str(v))][:40]:
+        f = f"video=={vid}"
+        je[vid] = {"gesamt": A(metrics=M + ",subscribersGained,subscribersLost,likes,comments,shares", filters=f),
+                   "quellen": A(metrics=M, dimensions="insightTrafficSourceType", filters=f, sort="-views"),
+                   "abo_status": A(metrics=M, dimensions="subscribedStatus", filters=f),
+                   "tage": A(metrics="views,estimatedMinutesWatched,subscribersGained", dimensions="day", filters=f, sort="day"),
+                   "laender": A(metrics="views,estimatedMinutesWatched", dimensions="country", filters=f, sort="-views", maxResults=8),
+                   "kurve": A(metrics="audienceWatchRatio,relativeRetentionPerformance", dimensions="elapsedVideoTimeRatio", filters=f),
+                   "klickrate": A(metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate", filters=f)}
+    R["je_video"] = je; out["berichte"] = R
+    flach = [b for k, b in R.items() if k != "je_video"] + [b for v in je.values() for b in v.values()]
+    schluessel, daten = verschluesseln(json.dumps(out, ensure_ascii=False).encode("utf-8"), job["pubkey"])
+    return {"id": job["id"], "typ": "analytics", "verschluesselt": "RSA-OAEP-SHA256 (Kennwort) + AES-256-CBC, openssl enc -pbkdf2 -iter 100000",
+            "berichte": len(flach), "ohne_daten": sum(1 for b in flach if "fehler" in b), "videos": len(videos),
+            "at": out["abgerufen"], "schluessel": schluessel, "daten": daten}
+
 def main():
     root = Path("."); media = Path(tempfile.mkdtemp()); (root / "results").mkdir(exist_ok=True)
     jobs = [p for p in sorted((root / "queue").glob("*.json")) if not (root / "results" / p.name).exists()]
@@ -182,6 +270,12 @@ def main():
                 archiv_sperre(root, job)                 # vor jedem Kontakt zu YouTube: steht die Folge im Archiv, und ist nichts doppelt?
             if tok is None:
                 tok = token(); title, uploads, long_ok = kanal(tok); print(f"Kanal: {title}, lange Videos: {long_ok}")
+            if job.get("type") == "analytics":          # Zahlen des Kanals lesen (nur lesend); das Ergebnis wird nur verschluesselt abgelegt
+                res = auswertung(tok, job, uploads)
+                (root / "results" / p.name).write_text(json.dumps(res, ensure_ascii=False) + "\n")
+                if errfile.exists(): errfile.unlink()
+                print(f"{job['id']}: Auswertung verschluesselt abgelegt ({res['berichte']} Berichte, {res['ohne_daten']} ohne Daten, {res['videos']} Videos)")
+                continue
             if job.get("type") == "thumbnail":          # nur das Vorschaubild eines vorhandenen Videos (neu) setzen
                 media.mkdir(exist_ok=True)
                 res = {"id": job["id"], "videoId": job["videoId"], "url": f"https://www.youtube.com/watch?v={job['videoId']}",
