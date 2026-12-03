@@ -5,13 +5,15 @@ Auftrag: queue/<id>.json = {"id", "branch", "video", "thumb", "sha256", "when", 
   branch = Branch dieses Repositorys, in dem Video und Vorschaubild liegen (Standard: handoff-quiz)
   when = ISO-Zeit mit Versatz (wird zu diesem Termin oeffentlich; liegt sie schon in der Vergangenheit: sofort oeffentlich),
          "sofort" (sofort oeffentlich) oder "privat" (bleibt privat, fuer Tests)
-Die Mediendateien holt das Skript selbst aus dem genannten Branch. Nummerierte Branches (handoff-quiz-...) werden nach
-erfolgreichem Upload geloescht, damit das Repository klein bleibt.
+Die Mediendateien holt das Skript selbst aus dem genannten Branch. Nummerierte Branches (handoff-quiz-...) werden geloescht,
+sobald kein offener Auftrag mehr Dateien daraus braucht, damit das Repository klein bleibt. Eine Folge und ihre Quiz-Shorts
+(Auftraege qz_NNN, qz_NNN_s1, qz_NNN_s2 ...) liegen gemeinsam auf einem Branch; die Shorts gehoeren fuer das Fragen-Archiv zur Folge qz_NNN.
 Nur Vorschaubild setzen: {"id", "type": "thumbnail", "videoId", "branch", "thumb"}
 Fragen-Archiv: Zu jedem Video-Auftrag, der oeffentlich wird, muss archiv/<Folge>.json vorliegen (tools/quiz_archiv.py export).
   Der Eintrag wird vor dem Upload gegen alle frueheren Folgen geprueft; bei einer Dopplung wird nichts hochgeladen.
   Nur diese Pruefung, ohne Upload: {"id", "type": "archivprobe", "episode": "qz_NNN"} -> Ergebnis mit "archiv": "ok" oder "gesperrt" samt Grund.
 Zahlen des Kanals lesen (nur lesend): {"id", "type": "analytics", "von": "JJJJ-MM-TT", "bis": "JJJJ-MM-TT", "fokus": [Video-IDs], "pubkey": "<PEM>"}
+  (Auftrag schreiben und Ergebnis lesen: tools/quiz_zahlen.py)
   Das Ergebnis wird nie im Klartext abgelegt (das Repository ist oeffentlich): Es wird mit dem mitgegebenen oeffentlichen Schluessel
   verschluesselt, nur wer den privaten Schluessel hat, kann es lesen. Ohne "pubkey" wird nichts abgefragt.
 Oeffentliche Vergleichsdaten lesen (YouTube-Suche, fremde Videos und Kanaele; nur lesend, Ergebnis ebenfalls verschluesselt):
@@ -144,9 +146,23 @@ def hochladen(tok, job, media):
            "publishAt": status.get("publishAt"), "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "thumbnail": "keins"}
     if job.get("thumb"):
         res["thumbnail"] = vorschaubild(tok, vid, branch, job["thumb"], media)
-    if re.fullmatch(r"handoff-quiz-[\w\-]+", branch):     # nummerierter Branch: nach dem Upload entfernen
-        subprocess.run(["git", "push", "-q", "origin", "--delete", branch], capture_output=True)
     return res
+
+def branch_frei(root, branch, eigener):
+    """True, wenn kein anderer offener Auftrag (ohne Ergebnis) noch Dateien aus diesem Branch braucht."""
+    for q in (root / "queue").glob("*.json"):
+        if q.stem == eigener or (root / "results" / q.name).exists(): continue
+        try:
+            if json.loads(q.read_text()).get("branch", "handoff-quiz") == branch: return False
+        except Exception:
+            continue
+    return True
+
+def aufraeumen(root, job):
+    """Nummerierten Uebergabe-Branch entfernen, wenn ihn kein offener Auftrag mehr braucht (Folge und Shorts teilen sich einen Branch)."""
+    branch = job.get("branch", "handoff-quiz")
+    if re.fullmatch(r"handoff-quiz-[\w\-]+", branch) and branch_frei(root, branch, job["id"]):
+        subprocess.run(["git", "push", "-q", "origin", "--delete", branch], capture_output=True)
 
 def archiv_sperre(root, job):
     """Laesst nur Folgen durch, deren Fragen im Archiv stehen und dort mit keiner frueheren Folge kollidieren."""
@@ -225,8 +241,8 @@ def auswertung(tok, job, uploads):
          "alter_geschlecht": A(metrics="viewerPercentage", dimensions="ageGroup,gender"),
          "geraete": A(metrics="views,estimatedMinutesWatched,averageViewDuration", dimensions="deviceType"),
          "wiedergabeorte": A(metrics="views,estimatedMinutesWatched", dimensions="insightPlaybackLocationType"),
-         "klickrate": A(metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate", dimensions="video", sort="-videoThumbnailImpressions", maxResults=200),
-         "klickrate_gesamt": A(metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate"),
+         # Impressionen und Klickrate der Vorschaubilder liefert diese Schnittstelle nicht (03.12.2026 geprueft: "query is not supported") -
+         # die gibt es nur in YouTube Studio oder ueber die Sammelberichte der Reporting-API.
          "jahr_langformat": bericht(tok, startDate=(heute - timedelta(days=365)).isoformat(), endDate=bis, metrics="views,estimatedMinutesWatched", dimensions="creatorContentType"),
          "jahr_gesamt": bericht(tok, startDate=(heute - timedelta(days=365)).isoformat(), endDate=bis, metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost")}
     for name, typ in (("suche", "YT_SEARCH"), ("werbung", "ADVERTISING"), ("extern", "EXT_URL"), ("vorschlaege", "RELATED_VIDEO"), ("kanalseiten", "YT_CHANNEL"), ("sonstige_seiten", "YT_OTHER_PAGE")):
@@ -239,8 +255,7 @@ def auswertung(tok, job, uploads):
                    "abo_status": A(metrics=M, dimensions="subscribedStatus", filters=f),
                    "tage": A(metrics="views,estimatedMinutesWatched,subscribersGained", dimensions="day", filters=f, sort="day"),
                    "laender": A(metrics="views,estimatedMinutesWatched", dimensions="country", filters=f, sort="-views", maxResults=8),
-                   "kurve": A(metrics="audienceWatchRatio,relativeRetentionPerformance", dimensions="elapsedVideoTimeRatio", filters=f),
-                   "klickrate": A(metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate", filters=f)}
+                   "kurve": A(metrics="audienceWatchRatio,relativeRetentionPerformance", dimensions="elapsedVideoTimeRatio", filters=f)}
     R["je_video"] = je; out["berichte"] = R
     flach = [b for k, b in R.items() if k != "je_video"] + [b for v in je.values() for b in v.values()]
     schluessel, daten = verschluesseln(json.dumps(out, ensure_ascii=False).encode("utf-8"), job["pubkey"])
@@ -344,6 +359,7 @@ def main():
                 res = hochladen(tok, job, media)
             (root / "results" / p.name).write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n")
             if errfile.exists(): errfile.unlink()
+            aufraeumen(root, job)
             print(f"{job['id']}: {res['url']} ({res.get('privacy', '')}{', ' + res['publishAt'] if res.get('publishAt') else ''}; Vorschaubild: {res.get('thumbnail', '-')})")
         except Exception as e:
             bad += 1

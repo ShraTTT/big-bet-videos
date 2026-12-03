@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-15",
+ "stand": "2026-12-03",
  "hinweis": "Themen-Vorrat fuer Quiz um Fünf: Stichworte, zu denen sich gute Fragen schreiben lassen. 'tools/quiz_archiv.py plan' zieht daraus unbenutzte Stichworte. Ein Stichwort gilt als verbraucht, sobald es als Thema einer gesendeten Frage im Archiv steht. Neue Stichworte mit 'tools/quiz_archiv.py vorrat-neu <Kategorie> <Feld> \"A; B; C\"' ergaenzen (prueft Doppelte); die Kategorien entsprechen den Symbolen der Video-Vorlage.",
  "kategorien": {
   "Erdkunde": {
@@ -476,7 +476,16 @@
     "Rock ’n’ Roll",
     "Gastarbeiter",
     "Antibabypille",
-    "Sputnik-Schock"
+    "Sputnik-Schock",
+    "Musikbox",
+    "Rabattmarken",
+    "Lohntüte",
+    "Käseigel",
+    "Kalter Hund",
+    "Partykeller",
+    "Tütenlampe",
+    "Fernsehtruhe",
+    "Camping-Urlaub"
    ],
    "Die 70er und 80er Jahre": [
     "Ölkrise 1973",
@@ -495,7 +504,15 @@
     "Mauerfall",
     "Video-Recorder",
     "Pac-Man",
-    "Live Aid"
+    "Live Aid",
+    "Lavalampe",
+    "Prilblume",
+    "Schrankwand",
+    "Rollschuhdisco",
+    "Telespiel",
+    "Videorekorder",
+    "Fototapete",
+    "Flokati"
    ],
    "Die 90er und 2000er Jahre": [
     "Wiedervereinigung 1990",
@@ -1088,6 +1105,36 @@
     "Adidas",
     "Aldi",
     "WC"
+   ],
+   "Alte Wörter von früher": [
+    "Backfisch",
+    "Sommerfrische",
+    "Fernsprecher",
+    "Oheim",
+    "blümerant",
+    "Pantoffelheld",
+    "Lichtspielhaus",
+    "Fisimatenten",
+    "Mumpitz",
+    "Kokolores",
+    "Hagestolz",
+    "Schabernack",
+    "Firlefanz",
+    "Kladderadatsch",
+    "Sperenzchen",
+    "Stelldichein",
+    "Tausendsassa",
+    "Kinkerlitzchen",
+    "Muckefuck",
+    "Bandsalat",
+    "Groschen",
+    "Schlawiner",
+    "Dreikäsehoch",
+    "Hupfdohle",
+    "Gamaschen",
+    "Chaiselongue",
+    "Kaltmamsell",
+    "Lausbub"
    ]
   },
   "Kultur": {
@@ -1300,6 +1347,29 @@
     "Feuerzangenbowle",
     "Rauhnächte",
     "Jingle Bells"
+   ],
+   "Fernsehen von früher": [
+    "Am laufenden Band",
+    "Was bin ich?",
+    "Der große Preis",
+    "Einer wird gewinnen",
+    "ZDF-Hitparade",
+    "Augsburger Puppenkiste",
+    "Der Kommissar",
+    "Das Traumschiff",
+    "Raumpatrouille Orion",
+    "Testbild",
+    "Sendeschluss",
+    "Farbfernsehen",
+    "Mainzelmännchen",
+    "Das aktuelle Sportstudio",
+    "Beat-Club",
+    "Pumuckl",
+    "Lassie",
+    "Flipper",
+    "Bonanza",
+    "Dallas",
+    "Die Biene Maja"
    ]
   },
   "Sport": {
@@ -1535,6 +1605,35 @@
     "Leinen",
     "Nylon",
     "Zylinder"
+   ],
+   "Kindheit und Schule früher": [
+    "Schiefertafel",
+    "Griffel",
+    "Tintenfass",
+    "Füllfederhalter",
+    "Schulranzen",
+    "Poesiealbum",
+    "Sütterlinschrift",
+    "Murmeln",
+    "Gummitwist",
+    "Brummkreisel",
+    "Hula-Hoop-Reifen",
+    "Seifenkiste",
+    "Kaufmannsladen",
+    "Abzählreim",
+    "Stelzen",
+    "Himmel und Hölle (Hüpfspiel)",
+    "Bonanzarad",
+    "Klapprad",
+    "Kassettenrekorder",
+    "Tonbandgerät",
+    "Diaprojektor",
+    "Telefonzelle",
+    "Wählscheibe",
+    "Lochkarte",
+    "Lebertran",
+    "Henkelmann",
+    "Kolonialwarenladen"
    ]
   },
   "Technik": {
@@ -1638,6 +1737,27 @@
     "Fernsehturm",
     "Schleuse",
     "Deich"
+   ],
+   "Autos und Fahrzeuge von früher": [
+    "Citroën 2CV (Ente)",
+    "Goggomobil",
+    "Borgward Isabella",
+    "NSU Ro 80",
+    "Messerschmitt Kabinenroller",
+    "Opel Kadett",
+    "VW Bulli",
+    "Vespa",
+    "Kreidler Florett",
+    "Simson Schwalbe",
+    "Trans-Europ-Express",
+    "Winker",
+    "Choke",
+    "Zündapp",
+    "Lloyd (Auto)",
+    "Autokino",
+    "Schienenbus",
+    "Oberleitungsbus",
+    "Seitenwagen"
    ]
   },
   "Musik": {
@@ -1922,6 +2042,26 @@
     "Wasseranteil des Körpers",
     "Hornhaut",
     "Lachen"
+   ],
+   "Gehirn und Gedächtnis": [
+    "Kurzzeitgedächtnis",
+    "Langzeitgedächtnis",
+    "Hippocampus",
+    "Eselsbrücke",
+    "Vergessenskurve",
+    "Großhirn",
+    "Kleinhirn",
+    "Synapse",
+    "Nervenzelle",
+    "Hirnstamm",
+    "Sprachzentrum",
+    "Déjà-vu",
+    "Geruchsgedächtnis",
+    "Gedächtnispalast",
+    "Hirnhälften",
+    "Graue Substanz",
+    "Rückenmark",
+    "Reaktionszeit"
    ]
   },
   "Weltall": {

@@ -8,8 +8,12 @@ und führt das Fragen-Archiv, damit keine Frage zweimal gesendet wird.
 - `archiv/` – das Fragen-Archiv: jede gesendete Frage und Behauptung (`qz_NNN.json`), lesbar in
   [archiv/UEBERSICHT.md](archiv/UEBERSICHT.md), dazu der Themen-Vorrat (`vorrat.json`), aus dem neue Folgen ihre Themen ziehen.
 - `tools/quiz_archiv.py` – vergleicht jede neue Folge mit dem Archiv (auch umformulierte Fragen und Wahr-oder-falsch-Behauptungen).
-- `tools/yt_queue.py` – lädt hoch. Ohne Archiv-Eintrag und bestandene Prüfung wird nichts hochgeladen.
+- `archiv/folgen/` – die vollständigen Folgen (alle Antworten, Erklärungen, Grafikangaben), aus denen Quiz-Shorts und Sammelfolgen entstehen.
+- `tools/yt_queue.py` – lädt hoch. Ohne Archiv-Eintrag und bestandene Prüfung wird nichts hochgeladen. Eine Folge (`qz_NNN`) und ihre
+  Quiz-Shorts (`qz_NNN_s1`, `qz_NNN_s2` …) sind eigene Aufträge und teilen sich einen Übergabe-Branch.
+- `tools/quiz_zahlen.py` – Wochenzahlen des Kanals: stellt den Auftrag und liest das Ergebnis. Die Zahlen liegen hier nur verschlüsselt;
+  lesen kann sie allein, wer den Auftrag gestellt hat (der Schlüssel verlässt dessen Arbeitsbereich nie).
 - `docs/` – Startseite, Datenschutz und Nutzungsbedingungen (GitHub Pages).
-- Branches `handoff-…` – Übergabe der Videodateien; sie werden nach dem Upload entfernt.
+- Branches `handoff-…` – Übergabe der Videodateien; sie werden entfernt, sobald alle Aufträge daraus hochgeladen sind.
 
 Die Zugangsdaten zum Kanal liegen ausschließlich als verschlüsselte Secrets in den Repository-Einstellungen, nie in einer Datei.

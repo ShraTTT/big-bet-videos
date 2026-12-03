@@ -9,6 +9,8 @@ und lesbare Listen (UEBERSICHT.md, monate/JJJJ-MM.md). Es wird an drei Stellen b
   3. beim Einreichen:    python3 -I tools/quiz_archiv.py export <folge.json> --datum JJJJ-MM-TT
         -> schreibt archiv/<id>.json und die Listen. Ohne diesen Eintrag laedt tools/yt_queue.py nichts hoch,
            und yt_queue.py prueft den Eintrag vor dem Upload noch einmal gegen das Archiv (letzte Sperre).
+           Ausserdem wird die vollstaendige Folge (mit allen Antworten und Grafiken) nach archiv/folgen/<id>.json kopiert -
+           daraus entstehen spaeter Sammelfolgen ("100 Fragen") und weitere Shorts, ohne neu zu recherchieren.
 Weitere Befehle:
   suche <Wort> [<Wort> ...]                  alle gespeicherten Fragen zu einem Stichwort (findet auch Mehrzahl und Zusammensetzungen)
   vorrat-neu <Kategorie> <Feld> "A; B; C"    neue Stichworte in den Themen-Vorrat (Doppelte und schon Verbrauchte werden uebersprungen)
@@ -550,6 +552,8 @@ def main(argv):
                    "thema": ep.get("theme", ""), "fragen": neu}
         ordner.mkdir(exist_ok=True); (ordner / "monate").mkdir(exist_ok=True)
         ziel.write_text(json.dumps(eintrag, ensure_ascii=False, indent=1) + "\n")
+        (ordner / "folgen").mkdir(exist_ok=True)                      # vollstaendige Folge aufheben (fuer Sammelfolgen und spaetere Shorts)
+        (ordner / "folgen" / f"{eid}.json").write_text(Path(pos[0]).read_text())
         for pfad, text in listen(ordner).items(): (ordner / pfad).write_text(text)
         print(f"Archiv-Eintrag geschrieben: {ziel} ({len(neu)} Fragen). Jetzt zusammen mit dem Upload-Auftrag einreichen (git add archiv queue).")
         print("STAND " + json.dumps(stand(ordner), ensure_ascii=False)); return 0
