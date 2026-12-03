@@ -14,6 +14,8 @@ Fragen-Archiv: Zu jedem Video-Auftrag, der oeffentlich wird, muss archiv/<Folge>
 Zahlen des Kanals lesen (nur lesend): {"id", "type": "analytics", "von": "JJJJ-MM-TT", "bis": "JJJJ-MM-TT", "fokus": [Video-IDs], "pubkey": "<PEM>"}
   Das Ergebnis wird nie im Klartext abgelegt (das Repository ist oeffentlich): Es wird mit dem mitgegebenen oeffentlichen Schluessel
   verschluesselt, nur wer den privaten Schluessel hat, kann es lesen. Ohne "pubkey" wird nichts abgefragt.
+Oeffentliche Vergleichsdaten lesen (YouTube-Suche, fremde Videos und Kanaele; nur lesend, Ergebnis ebenfalls verschluesselt):
+  {"id", "type": "markt", "suchen": [{"name", "q", "order", "seit", "dauer"}], "videos": [IDs], "kommentare": [eigene Video-IDs], "pubkey"}
 Ergebnis: results/<id>.json (Erfolg, wird nie zweimal hochgeladen) oder results/<id>.fehler.json (Grund des Fehlschlags).
 """
 import base64, hashlib, json, os, re, secrets, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request
@@ -246,6 +248,51 @@ def auswertung(tok, job, uploads):
             "berichte": len(flach), "ohne_daten": sum(1 for b in flach if "fehler" in b), "videos": len(videos),
             "at": out["abgerufen"], "schluessel": schluessel, "daten": daten}
 
+def markt(tok, job):
+    """Oeffentliche Vergleichsdaten: Suchergebnisse, Videos und Kanaele (Data API, nur lesend). Jede Suche kostet 100 Kontingent-Einheiten."""
+    if "BEGIN PUBLIC KEY" not in str(job.get("pubkey")): raise Fehler("Vergleichsdaten nur verschluesselt: im Auftrag fehlt ein oeffentlicher Schluessel (pubkey)")
+    hdr = {"Authorization": f"Bearer {tok}"}
+    def G(pfad, **q):
+        try: return json.loads(call(f"{API}/{pfad}?" + urllib.parse.urlencode(q), headers=hdr))
+        except Exception as e: return {"fehler": str(e)[:300]}
+    def videos(ids):
+        out = []; ids = [i for i in dict.fromkeys(ids) if re.fullmatch(r"[\w-]{11}", str(i))]
+        for k in range(0, len(ids), 50):
+            for v in G("videos", part="snippet,statistics,contentDetails", maxResults=50, id=",".join(ids[k:k + 50])).get("items", []):
+                sn = v.get("snippet", {}); st = v.get("statistics", {})
+                out.append({"id": v["id"], "titel": sn.get("title"), "kanal": sn.get("channelTitle"), "kanal_id": sn.get("channelId"), "veroeffentlicht": sn.get("publishedAt"),
+                            "dauer": v.get("contentDetails", {}).get("duration"), "aufrufe": st.get("viewCount"), "likes": st.get("likeCount"), "kommentare": st.get("commentCount"),
+                            "sprache": sn.get("defaultAudioLanguage") or sn.get("defaultLanguage"), "tags": (sn.get("tags") or [])[:12]})
+        return out
+    out = {"abgerufen": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "nachschlagen": videos(job.get("videos", [])[:150]), "suchen": {}}
+    for s in job.get("suchen", [])[:16]:
+        q = {"part": "snippet", "type": "video", "maxResults": 25, "q": str(s.get("q", ""))[:100], "regionCode": "DE", "relevanceLanguage": "de", "order": s.get("order", "viewCount")}
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(s.get("seit", ""))): q["publishedAfter"] = s["seit"] + "T00:00:00Z"
+        if s.get("dauer") in ("medium", "long", "short"): q["videoDuration"] = s["dauer"]
+        r = G("search", **q)
+        out["suchen"][str(s.get("name") or s.get("q"))] = {"anfrage": q, "fehler": r.get("fehler"), "treffer_gesamt": (r.get("pageInfo") or {}).get("totalResults"),
+                                                         "videos": videos([it.get("id", {}).get("videoId") for it in r.get("items", [])])}
+    zahl = {}
+    for v in out["nachschlagen"] + [v for x in out["suchen"].values() for v in x["videos"]]:
+        if v.get("kanal_id") and v["kanal_id"] != KANAL: zahl[v["kanal_id"]] = zahl.get(v["kanal_id"], 0) + 1
+    kan = list(dict.fromkeys([k for k in job.get("kanaele", []) if re.fullmatch(r"UC[\w-]{22}", str(k))] + sorted(zahl, key=lambda k: -zahl[k])))[:int(job.get("kanaele_max", 16))]
+    out["kanaele"] = []
+    for k in range(0, len(kan), 50):
+        for c in G("channels", part="snippet,statistics,contentDetails", maxResults=50, id=",".join(kan[k:k + 50])).get("items", []):
+            sn = c.get("snippet", {}); st = c.get("statistics", {}); up = c.get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+            neu = G("playlistItems", part="contentDetails", maxResults=30, playlistId=up) if up else {}
+            out["kanaele"].append({"id": c["id"], "titel": sn.get("title"), "handle": sn.get("customUrl"), "seit": sn.get("publishedAt"), "land": sn.get("country"), "treffer": zahl.get(c["id"], 0),
+                                   "abos": st.get("subscriberCount"), "aufrufe": st.get("viewCount"), "videos": st.get("videoCount"), "beschreibung": (sn.get("description") or "")[:200],
+                                   "neueste": videos([it["contentDetails"]["videoId"] for it in neu.get("items", [])])})
+    out["kommentare"] = {}
+    for vid in [v for v in job.get("kommentare", []) if re.fullmatch(r"[\w-]{11}", str(v))][:25]:
+        r = G("commentThreads", part="snippet", videoId=vid, maxResults=30, order="time", textFormat="plainText")
+        out["kommentare"][vid] = r.get("fehler") or [{"text": (it["snippet"]["topLevelComment"]["snippet"].get("textDisplay") or "")[:500], "likes": it["snippet"]["topLevelComment"]["snippet"].get("likeCount"),
+                                                       "am": it["snippet"]["topLevelComment"]["snippet"].get("publishedAt")} for it in r.get("items", [])]
+    schluessel, daten = verschluesseln(json.dumps(out, ensure_ascii=False).encode("utf-8"), job["pubkey"])
+    return {"id": job["id"], "typ": "markt", "verschluesselt": "RSA-OAEP-SHA256 (Kennwort) + AES-256-CBC, openssl enc -pbkdf2 -iter 100000",
+            "suchen": len(out["suchen"]), "kanaele": len(out["kanaele"]), "at": out["abgerufen"], "schluessel": schluessel, "daten": daten}
+
 def main():
     root = Path("."); media = Path(tempfile.mkdtemp()); (root / "results").mkdir(exist_ok=True)
     jobs = [p for p in sorted((root / "queue").glob("*.json")) if not (root / "results" / p.name).exists()]
@@ -270,6 +317,12 @@ def main():
                 archiv_sperre(root, job)                 # vor jedem Kontakt zu YouTube: steht die Folge im Archiv, und ist nichts doppelt?
             if tok is None:
                 tok = token(); title, uploads, long_ok = kanal(tok); print(f"Kanal: {title}, lange Videos: {long_ok}")
+            if job.get("type") == "markt":              # oeffentliche Vergleichsdaten lesen (nur lesend); Ergebnis verschluesselt
+                res = markt(tok, job)
+                (root / "results" / p.name).write_text(json.dumps(res, ensure_ascii=False) + "\n")
+                if errfile.exists(): errfile.unlink()
+                print(f"{job['id']}: Vergleichsdaten verschluesselt abgelegt ({res['suchen']} Suchen, {res['kanaele']} Kanaele)")
+                continue
             if job.get("type") == "analytics":          # Zahlen des Kanals lesen (nur lesend); das Ergebnis wird nur verschluesselt abgelegt
                 res = auswertung(tok, job, uploads)
                 (root / "results" / p.name).write_text(json.dumps(res, ensure_ascii=False) + "\n")
