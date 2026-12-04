@@ -1,0 +1,250 @@
+{
+ "id": "qz_020",
+ "nr": 20,
+ "datum": "2026-12-05",
+ "titel": "Wahr oder falsch? Deutschland – durchschaust du alle 30?",
+ "format": "wahr_falsch",
+ "thema": "Wahr oder falsch – Deutschland",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Kultur",
+   "thema": "Brandenburger Tor",
+   "q": "Auf dem Brandenburger Tor in Berlin steht ein Wagen mit vier Pferden.",
+   "a": "wahr",
+   "fakt": "Das Gespann heißt Quadriga. 1806 wurde es als Kriegsbeute nach Paris gebracht, 1814 kam es zurück."
+  },
+  {
+   "n": 2,
+   "kat": "Erdkunde",
+   "thema": "Hamburg",
+   "q": "Hamburg liegt direkt an der Nordseeküste.",
+   "a": "falsch",
+   "fakt": "Hamburg liegt an der Elbe, rund 100 Kilometer von der Nordsee entfernt. Trotzdem hat es Deutschlands größten Seehafen."
+  },
+  {
+   "n": 3,
+   "kat": "Alltag",
+   "thema": "Spätzle",
+   "q": "Spätzle sind eine Spezialität aus Schwaben.",
+   "a": "wahr",
+   "fakt": "„Schwäbische Spätzle“ sind seit 2012 von der EU als regionale Spezialität geschützt."
+  },
+  {
+   "n": 4,
+   "kat": "Kultur",
+   "thema": "Oktoberfest",
+   "q": "Das Münchner Oktoberfest beginnt jedes Jahr im Oktober.",
+   "a": "falsch",
+   "fakt": "Es beginnt schon im September. Das erste Fest 1810 gehörte zur Hochzeitsfeier von Kronprinz Ludwig – im Oktober."
+  },
+  {
+   "n": 5,
+   "kat": "Sprache",
+   "thema": "Plattdeutsch",
+   "q": "Plattdeutsch wird vor allem in Süddeutschland gesprochen.",
+   "a": "falsch",
+   "fakt": "Plattdeutsch, auch Niederdeutsch genannt, ist im Norden zu Hause. Es ist als Regionalsprache anerkannt."
+  },
+  {
+   "n": 6,
+   "kat": "Kultur",
+   "thema": "Bremer Stadtmusikanten",
+   "q": "Die Bremer Stadtmusikanten sind Esel, Hund, Katze und Hahn.",
+   "a": "wahr",
+   "fakt": "Im Märchen der Brüder Grimm kommen die vier nie in Bremen an. Sie bleiben in einem Räuberhaus, das sie unterwegs entdecken."
+  },
+  {
+   "n": 7,
+   "kat": "Geschichte",
+   "thema": "Schloss Neuschwanstein",
+   "q": "Schloss Neuschwanstein stammt aus dem Mittelalter.",
+   "a": "falsch",
+   "fakt": "Der Grundstein wurde erst 1869 unter König Ludwig II. gelegt. Ganz fertig wurde das Märchenschloss nie."
+  },
+  {
+   "n": 8,
+   "kat": "Natur",
+   "thema": "Wattenmeer",
+   "q": "Das Wattenmeer an der Nordsee gehört zum Weltnaturerbe der UNESCO.",
+   "a": "wahr",
+   "fakt": "Seit 2009 steht das Wattenmeer auf der Welterbeliste. Jedes Jahr rasten dort Millionen von Zugvögeln."
+  },
+  {
+   "n": 9,
+   "kat": "Alltag",
+   "thema": "Kfz-Kennzeichen",
+   "q": "Das Autokennzeichen M steht für Mainz.",
+   "a": "falsch",
+   "fakt": "M steht für München, Mainz fährt mit MZ. Dieses System der Kennzeichen gibt es seit 1956."
+  },
+  {
+   "n": 10,
+   "kat": "Sport",
+   "thema": "Weltmeisterschaft 1974",
+   "q": "1974 wurde die Bundesrepublik im eigenen Land Fußball-Weltmeister.",
+   "a": "wahr",
+   "fakt": "Im Finale in München gewann sie 2:1 gegen die Niederlande. Das Siegtor schoss Gerd Müller."
+  },
+  {
+   "n": 11,
+   "kat": "Geschichte",
+   "thema": "Helmut Kohl",
+   "q": "Helmut Kohl war 16 Jahre lang Bundeskanzler.",
+   "a": "wahr",
+   "fakt": "Kohl regierte von 1982 bis 1998 – länger als jeder Bundeskanzler vor ihm."
+  },
+  {
+   "n": 12,
+   "kat": "Erdkunde",
+   "thema": "Sachsen-Anhalt",
+   "q": "Die Hauptstadt von Sachsen-Anhalt ist Halle an der Saale.",
+   "a": "falsch",
+   "fakt": "Die Hauptstadt ist Magdeburg. Halle war Hauptstadt des früheren Landes Sachsen-Anhalt, bis es 1952 aufgelöst wurde."
+  },
+  {
+   "n": 13,
+   "kat": "Musik",
+   "thema": "Ludwig van Beethoven",
+   "q": "Ludwig van Beethoven wurde in Österreich geboren.",
+   "a": "falsch",
+   "fakt": "Beethoven kam 1770 in Bonn zur Welt. Mit 21 Jahren zog er nach Österreich und blieb dort bis zu seinem Tod."
+  },
+  {
+   "n": 14,
+   "kat": "Alltag",
+   "thema": "Postleitzahl",
+   "q": "Seit 1993 haben Postleitzahlen in Deutschland fünf Ziffern.",
+   "a": "wahr",
+   "fakt": "Vorher hatten Ost und West je eigene vierstellige Nummern. Viele Postleitzahlen gab es deshalb doppelt."
+  },
+  {
+   "n": 15,
+   "kat": "Erdkunde",
+   "thema": "Sächsische Schweiz",
+   "q": "Die Sächsische Schweiz liegt an der Grenze zur Schweiz.",
+   "a": "falsch",
+   "fakt": "Sie liegt in Sachsen, im Elbsandsteingebirge. Der Name soll auf zwei Schweizer Künstler im 18. Jahrhundert zurückgehen."
+  },
+  {
+   "n": 16,
+   "kat": "Kultur",
+   "thema": "Schultüte",
+   "q": "Die Schultüte kam als Brauch aus den USA nach Deutschland.",
+   "a": "falsch",
+   "fakt": "Die Schultüte ist ein deutscher Brauch. Er stammt aus Sachsen und Thüringen und ist dort seit rund 200 Jahren belegt."
+  },
+  {
+   "n": 17,
+   "kat": "Geschichte",
+   "thema": "Heidelberg",
+   "q": "Die Universität Heidelberg wurde schon im 14. Jahrhundert gegründet.",
+   "a": "wahr",
+   "fakt": "Kurfürst Ruprecht I. gründete sie 1386. Sie gilt als älteste Universität im heutigen Deutschland."
+  },
+  {
+   "n": 18,
+   "kat": "Geschichte",
+   "thema": "Ruhrgebiet",
+   "q": "Im Ruhrgebiet wird bis heute Steinkohle gefördert.",
+   "a": "falsch",
+   "fakt": "Die letzte Zeche, Prosper-Haniel in Bottrop, schloss Ende 2018. Damit endete der deutsche Steinkohlebergbau."
+  },
+  {
+   "n": 19,
+   "kat": "Kultur",
+   "thema": "Martinstag",
+   "q": "Der Martinstag wird am 11. November gefeiert.",
+   "a": "wahr",
+   "fakt": "Der Tag erinnert an den heiligen Martin von Tours. Der Legende nach teilte er seinen Mantel mit einem Bettler."
+  },
+  {
+   "n": 20,
+   "kat": "Sprache",
+   "thema": "Aldi",
+   "q": "Der Name „Aldi“ ist eine Abkürzung für „Albrecht-Diskont“.",
+   "a": "wahr",
+   "fakt": "Die Brüder Karl und Theo Albrecht übernahmen den elterlichen Laden in Essen. Heute gibt es Aldi Nord und Aldi Süd."
+  },
+  {
+   "n": 21,
+   "kat": "Erdkunde",
+   "thema": "Görlitz",
+   "q": "Görlitz gilt als östlichste Stadt Deutschlands.",
+   "a": "wahr",
+   "fakt": "Görlitz liegt an der Neiße. Am anderen Ufer des Flusses beginnt Polen."
+  },
+  {
+   "n": 22,
+   "kat": "Kultur",
+   "thema": "Karl May",
+   "q": "Karl May bereiste den Wilden Westen, bevor er „Winnetou“ schrieb.",
+   "a": "falsch",
+   "fakt": "Karl May reiste erst 1908 nach Amerika – und nur in den Osten. Den Wilden Westen sah er nie."
+  },
+  {
+   "n": 23,
+   "kat": "Technik",
+   "thema": "Fahrrad",
+   "q": "Der Vorläufer des Fahrrads wurde 1817 in Mannheim erfunden.",
+   "a": "wahr",
+   "fakt": "Karl Drais erfand die Laufmaschine ohne Pedale. Auf der ersten Fahrt schaffte er rund 14 Kilometer in knapp einer Stunde."
+  },
+  {
+   "n": 24,
+   "kat": "Erdkunde",
+   "thema": "Baden-Württemberg",
+   "q": "Baden-Württemberg besteht seit der Gründung der Bundesrepublik 1949.",
+   "a": "falsch",
+   "fakt": "Das Land entstand erst 1952 – aus Baden, Württemberg-Baden und Württemberg-Hohenzollern."
+  },
+  {
+   "n": 25,
+   "kat": "Erdkunde",
+   "thema": "Rügen",
+   "q": "Sylt ist die größte deutsche Insel.",
+   "a": "falsch",
+   "fakt": "Die größte ist Rügen mit rund 930 Quadratkilometern – etwa neunmal so groß wie Sylt."
+  },
+  {
+   "n": 26,
+   "kat": "Natur",
+   "thema": "Buche",
+   "q": "Die Buche ist der häufigste Laubbaum in Deutschlands Wäldern.",
+   "a": "wahr",
+   "fakt": "Die Buche wächst auf rund 17 Prozent der Waldfläche. Häufiger sind nur die Nadelbäume Kiefer und Fichte."
+  },
+  {
+   "n": 27,
+   "kat": "Technik",
+   "thema": "Otto Lilienthal",
+   "q": "Otto Lilienthal baute das erste Flugzeug mit Motor.",
+   "a": "falsch",
+   "fakt": "Lilienthal flog ab 1891 mit Gleitern ohne Motor. Der erste anerkannte Motorflug gelang 1903 den Brüdern Wright."
+  },
+  {
+   "n": 28,
+   "kat": "Technik",
+   "thema": "MP3",
+   "q": "Das Musikformat MP3 wurde in Deutschland entwickelt.",
+   "a": "wahr",
+   "fakt": "Entwickelt wurde MP3 maßgeblich am Fraunhofer-Institut in Erlangen. Den Namen trägt es seit 1995."
+  },
+  {
+   "n": 29,
+   "kat": "Erdkunde",
+   "thema": "Rhein",
+   "q": "Der Rhein entspringt in Deutschland.",
+   "a": "falsch",
+   "fakt": "Der Rhein entspringt in der Schweiz, im Kanton Graubünden. In die Nordsee mündet er in den Niederlanden."
+  },
+  {
+   "n": 30,
+   "kat": "Alltag",
+   "thema": "Gummibärchen",
+   "q": "Die Gummibärchen wurden in Bonn erfunden.",
+   "a": "wahr",
+   "fakt": "Hans Riegel erfand 1922 den „Tanzbären“, den Vorläufer des Goldbären. Haribo steht für Hans Riegel, Bonn."
+  }
+ ]
+}

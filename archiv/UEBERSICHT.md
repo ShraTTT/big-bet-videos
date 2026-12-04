@@ -1,12 +1,47 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**19 Folgen, 467 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**20 Folgen, 497 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (3 Folgen, 69 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (4 Folgen, 99 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 20 · 2026-12-05 · Wahr oder falsch? Deutschland – durchschaust du alle 30?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Brandenburger Tor | Auf dem Brandenburger Tor in Berlin steht ein Wagen mit vier Pferden. | wahr |
+| 2 | Hamburg | Hamburg liegt direkt an der Nordseeküste. | falsch |
+| 3 | Spätzle | Spätzle sind eine Spezialität aus Schwaben. | wahr |
+| 4 | Oktoberfest | Das Münchner Oktoberfest beginnt jedes Jahr im Oktober. | falsch |
+| 5 | Plattdeutsch | Plattdeutsch wird vor allem in Süddeutschland gesprochen. | falsch |
+| 6 | Bremer Stadtmusikanten | Die Bremer Stadtmusikanten sind Esel, Hund, Katze und Hahn. | wahr |
+| 7 | Schloss Neuschwanstein | Schloss Neuschwanstein stammt aus dem Mittelalter. | falsch |
+| 8 | Wattenmeer | Das Wattenmeer an der Nordsee gehört zum Weltnaturerbe der UNESCO. | wahr |
+| 9 | Kfz-Kennzeichen | Das Autokennzeichen M steht für Mainz. | falsch |
+| 10 | Weltmeisterschaft 1974 | 1974 wurde die Bundesrepublik im eigenen Land Fußball-Weltmeister. | wahr |
+| 11 | Helmut Kohl | Helmut Kohl war 16 Jahre lang Bundeskanzler. | wahr |
+| 12 | Sachsen-Anhalt | Die Hauptstadt von Sachsen-Anhalt ist Halle an der Saale. | falsch |
+| 13 | Ludwig van Beethoven | Ludwig van Beethoven wurde in Österreich geboren. | falsch |
+| 14 | Postleitzahl | Seit 1993 haben Postleitzahlen in Deutschland fünf Ziffern. | wahr |
+| 15 | Sächsische Schweiz | Die Sächsische Schweiz liegt an der Grenze zur Schweiz. | falsch |
+| 16 | Schultüte | Die Schultüte kam als Brauch aus den USA nach Deutschland. | falsch |
+| 17 | Heidelberg | Die Universität Heidelberg wurde schon im 14. Jahrhundert gegründet. | wahr |
+| 18 | Ruhrgebiet | Im Ruhrgebiet wird bis heute Steinkohle gefördert. | falsch |
+| 19 | Martinstag | Der Martinstag wird am 11. November gefeiert. | wahr |
+| 20 | Aldi | Der Name „Aldi“ ist eine Abkürzung für „Albrecht-Diskont“. | wahr |
+| 21 | Görlitz | Görlitz gilt als östlichste Stadt Deutschlands. | wahr |
+| 22 | Karl May | Karl May bereiste den Wilden Westen, bevor er „Winnetou“ schrieb. | falsch |
+| 23 | Fahrrad | Der Vorläufer des Fahrrads wurde 1817 in Mannheim erfunden. | wahr |
+| 24 | Baden-Württemberg | Baden-Württemberg besteht seit der Gründung der Bundesrepublik 1949. | falsch |
+| 25 | Rügen | Sylt ist die größte deutsche Insel. | falsch |
+| 26 | Buche | Die Buche ist der häufigste Laubbaum in Deutschlands Wäldern. | wahr |
+| 27 | Otto Lilienthal | Otto Lilienthal baute das erste Flugzeug mit Motor. | falsch |
+| 28 | MP3 | Das Musikformat MP3 wurde in Deutschland entwickelt. | wahr |
+| 29 | Rhein | Der Rhein entspringt in Deutschland. | falsch |
+| 30 | Gummibärchen | Die Gummibärchen wurden in Bonn erfunden. | wahr |
 
 ## Folge 19 · 2026-12-03 · Körper-Quiz: 23 Fragen von Kopf bis Fuß
 
@@ -329,32 +364,4 @@ Die neuesten 12 Folgen:
 | 28 | Margarine | Die Margarine wurde in Frankreich erfunden. | wahr |
 | 29 | Paprika | Eine Zitrone enthält mehr Vitamin C als eine rote Paprika. | falsch |
 | 30 | Salz | Das Wort „Salär“ für Gehalt geht auf das lateinische Wort für Salz zurück. | wahr |
-
-## Folge 8 · 2026-11-20 · 80er-Quiz: 23 Fragen von Zauberwürfel bis MTV
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Zauberwürfel | Wie viele verschiedene Farben hat ein klassischer Zauberwürfel? | Sechs |
-| 2 | 99 Luftballons | Welche Sängerin landete 1983 mit „99 Luftballons“ einen Welthit? | Nena |
-| 3 | Zurück in die Zukunft | Welches Auto dient im Film „Zurück in die Zukunft“ als Zeitmaschine? | DeLorean |
-| 4 | Boris Becker in Wimbledon | Wie alt war Boris Becker bei seinem ersten Wimbledon-Sieg 1985? | 17 Jahre |
-| 5 | Video-Recorder | Welches Videosystem setzte sich in den 80ern gegen Betamax durch? | VHS |
-| 6 | Die unendliche Geschichte | Wer schrieb den Roman „Die unendliche Geschichte“? | Michael Ende |
-| 7 | Dirty Dancing | Wer spielte 1987 in „Dirty Dancing“ den Tanzlehrer Johnny? | Patrick Swayze |
-| 8 | Pac-Man | Welches Essen brachte den Erfinder von Pac-Man nach eigener Aussage auf die Form der Figur? | Eine angeschnittene Pizza |
-| 9 | E.T. – Der Außerirdische | Wer führte 1982 Regie bei „E.T. – Der Außerirdische“? | Steven Spielberg |
-| 10 | Neue Deutsche Welle | Welche Band der Neuen Deutschen Welle sang 1982 „Da Da Da“? | Trio |
-| 11 | Nicole (Ein bisschen Frieden) | In welchem Jahr gewann Nicole mit „Ein bisschen Frieden“ den Grand Prix Eurovision? | 1982 |
-| 12 | Apple Macintosh | Welches Eingabegerät machte der Apple Macintosh ab 1984 allgemein bekannt? | Maus |
-| 13 | Tetris | In welchem Land wurde das Computerspiel Tetris erfunden? | Sowjetunion |
-| 14 | Glasnost und Perestroika | Was bedeutet das russische Wort „Glasnost“? | Offenheit |
-| 15 | Aerobic | Welche Schauspielerin löste 1982 mit ihrem Fitness-Video einen Aerobic-Boom aus? | Jane Fonda |
-| 16 | Ozonloch | Über welcher Region wurde 1985 das Ozonloch nachgewiesen? | Antarktis |
-| 17 | Privatfernsehen | Welcher Privatsender ging am 1. Januar 1984 unter dem Namen PKS auf Sendung? | Sat.1 |
-| 18 | Live Aid | In welchen zwei Städten fand 1985 das Benefizkonzert Live Aid statt? | London und Philadelphia |
-| 19 | Commodore 64 | Wofür steht die Zahl im Namen des Heimcomputers Commodore 64? | 64 Kilobyte Speicher |
-| 20 | Solidarność | In welcher Stadt entstand 1980 die polnische Gewerkschaft Solidarność? | Danzig |
-| 21 | Bernhard Langer | Welches große Golfturnier gewann Bernhard Langer 1985 als erster Deutscher? | Masters in Augusta |
-| 22 | Compact Disc | Wo begann 1982 die weltweit erste Serienfertigung von CDs? | Langenhagen bei Hannover |
-| 23 | MTV | Von welcher Band stammte 1981 das erste Musikvideo beim Sender MTV? | The Buggles |
 

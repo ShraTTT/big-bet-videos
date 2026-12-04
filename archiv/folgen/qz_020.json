@@ -1,0 +1,688 @@
+{
+ "id": "qz_020",
+ "format": "wahr_falsch",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Wahr oder falsch? Deutschland – durchschaust du alle 30?",
+ "theme": "Wahr oder falsch – Deutschland",
+ "think_seconds": 5,
+ "shorts": {
+  "kopf": "Wahr oder falsch?",
+  "hook": [
+   "Wahr oder falsch? Fünf Behauptungen über Deutschland.",
+   "Wie gut kennst du Deutschland? Wahr oder falsch?",
+   "Stimmt das? Fünf Behauptungen über Deutschland."
+  ],
+  "titel": [
+   "Wahr oder falsch? 5 Behauptungen über Deutschland",
+   "Wie gut kennst du Deutschland? Wahr oder falsch?",
+   "Stimmt das? Deutschland im Schnelltest – wahr oder falsch?"
+  ],
+  "fragen": [
+   [
+    2,
+    9,
+    13,
+    14,
+    25
+   ],
+   [
+    4,
+    3,
+    12,
+    20,
+    30
+   ],
+   [
+    6,
+    5,
+    18,
+    16,
+    22
+   ]
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wahr oder <em>falsch</em>?",
+  "headline": "Wahr oder falsch?",
+  "sub": "Quiz um Fünf · Wochenend-Spezial",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "30 Behauptungen",
+    "s": "über Deutschland, in 3 Runden"
+   },
+   {
+    "ic": "⏱️",
+    "t": "5 Sekunden",
+    "s": "pro Behauptung – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Auflösung",
+    "s": "und Erklärung zu jeder Behauptung"
+   }
+  ],
+  "say": [
+   "Wahr oder falsch?",
+   "Dreißig Behauptungen über Deutschland, fünf Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Zehn sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es kniffliger.",
+   "questions": [
+    {
+     "cat": "Kultur",
+     "thema": "Brandenburger Tor",
+     "q": "Auf dem Brandenburger Tor in Berlin steht ein Wagen mit vier Pferden.",
+     "answer": true,
+     "fact": "Das Gespann heißt Quadriga. 1806 wurde es als Kriegsbeute nach Paris gebracht, 1814 kam es zurück.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐎"
+     },
+     "sources": [
+      "https://berlin.de/sehenswuerdigkeiten/3560266-3558930-brandenburger-tor.html",
+      "https://www.planet-wissen.de/geschichte/deutsche_geschichte/geteilte_stadt_berlin/das-brandenburger-tor-100.html"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Hamburg",
+     "q": "Hamburg liegt direkt an der Nordseeküste.",
+     "answer": false,
+     "fact": "Hamburg liegt an der Elbe, rund 100 Kilometer von der Nordsee entfernt. Trotzdem hat es Deutschlands größten Seehafen.",
+     "visual": {
+      "type": "number",
+      "v": 100,
+      "suffix": " km",
+      "label": "bis zur See"
+     },
+     "sources": [
+      "https://maps.adac.de/ort/hamburg-hamburg/der-hamburger-hafen-groesster-seehafen-deutschlands",
+      "https://www.hamburg-tourism.de/sehen-erleben/routen-touren/elbeinfahrt-vom-meer-in-die-city/"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Spätzle",
+     "q": "Spätzle sind eine Spezialität aus Schwaben.",
+     "answer": true,
+     "fact": "„Schwäbische Spätzle“ sind seit 2012 von der EU als regionale Spezialität geschützt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍝"
+     },
+     "sources": [
+      "https://www.legislation.gov.uk/eur/2012/186/data.html",
+      "https://www.lebensmittelzeitung.net/industrie/nachrichten/EU-Stellt-Schwaebische-Spaetzle-unter-Schutz-92316"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Oktoberfest",
+     "q": "Das Münchner Oktoberfest beginnt jedes Jahr im Oktober.",
+     "answer": false,
+     "fact": "Es beginnt schon im September. Das erste Fest 1810 gehörte zur Hochzeitsfeier von Kronprinz Ludwig – im Oktober.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎡"
+     },
+     "sources": [
+      "https://www.muenchen.de/veranstaltungen/oktoberfest/geschichte",
+      "https://www.historisches-lexikon-bayerns.de/Lexikon/EN:Oktoberfest",
+      "https://www.oktoberfest.de/magazin/tradition/die-geschichte-des-oktoberfests"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Plattdeutsch",
+     "q": "Plattdeutsch wird vor allem in Süddeutschland gesprochen.",
+     "answer": false,
+     "fact": "Plattdeutsch, auch Niederdeutsch genannt, ist im Norden zu Hause. Es ist als Regionalsprache anerkannt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🗣️"
+     },
+     "sources": [
+      "https://www.mk.niedersachsen.de/startseite/schule/schulerinnen_und_schuler_eltern/plattdeutsch_und_saterfriesisch_in_der_schule/niederdeutsch-und-saterfriesisch-in-der-schule-150271.html",
+      "https://rm.coe.int/germanypr7-de/1680a38524"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Bremer Stadtmusikanten",
+     "q": "Die Bremer Stadtmusikanten sind Esel, Hund, Katze und Hahn.",
+     "answer": true,
+     "fact": "Im Märchen der Brüder Grimm kommen die vier nie in Bremen an. Sie bleiben in einem Räuberhaus, das sie unterwegs entdecken.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐓"
+     },
+     "sources": [
+      "https://projekt-gutenberg.org/authors/brueder-grimm/books/kinder-und-hausmaerchen/chapter/30",
+      "https://www.goethe.de/lrn/prj/mlg/mad/gri/de9114374.htm"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Schloss Neuschwanstein",
+     "q": "Schloss Neuschwanstein stammt aus dem Mittelalter.",
+     "answer": false,
+     "fact": "Der Grundstein wurde erst 1869 unter König Ludwig II. gelegt. Ganz fertig wurde das Märchenschloss nie.",
+     "visual": {
+      "type": "number",
+      "v": 1869,
+      "plain": true,
+      "anim": "none",
+      "label": "Grundstein"
+     },
+     "sources": [
+      "https://www.neuschwanstein.de/englisch/palace/history.htm",
+      "https://www.historisches-lexikon-bayerns.de/Lexikon/EN:Neuschwanstein_Castle"
+     ],
+     "say_fact": "Der Grundstein wurde erst 1869 unter König Ludwig dem Zweiten gelegt. Ganz fertig wurde das Märchenschloss nie."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Wattenmeer",
+     "q": "Das Wattenmeer an der Nordsee gehört zum Weltnaturerbe der UNESCO.",
+     "answer": true,
+     "fact": "Seit 2009 steht das Wattenmeer auf der Welterbeliste. Jedes Jahr rasten dort Millionen von Zugvögeln.",
+     "visual": {
+      "type": "number",
+      "v": 2009,
+      "plain": true,
+      "anim": "none",
+      "label": "Welterbe seit"
+     },
+     "sources": [
+      "https://www.auswaertiges-amt.de/de/newsroom/090626-wattenmeerunesco-221486",
+      "https://www.deutschland.de/de/topic/leben/mobilitaet-und-reise/weltnaturerbe-wattenmeer",
+      "https://www.nabu.de/natur-und-landschaft/meere/wattenmeer/index.html"
+     ],
+     "say_q": "Das Wattenmeer an der Nordsee gehört zum Weltnaturerbe der Unesko."
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Kfz-Kennzeichen",
+     "q": "Das Autokennzeichen M steht für Mainz.",
+     "answer": false,
+     "fact": "M steht für München, Mainz fährt mit MZ. Dieses System der Kennzeichen gibt es seit 1956.",
+     "visual": {
+      "type": "tile",
+      "v": "M"
+     },
+     "sources": [
+      "https://www.wissen.de/die-geschichte-und-bedeutung-von-autokennzeichen-deutschland",
+      "https://www.mobile.de/magazin/artikel/kennzeichen-deutschland",
+      "https://www.muenchen.de/verkehr/aktuell/muc-kennzeichen-fuer-muenchner-fahrzeuge"
+     ],
+     "say_q": "Das Autokennzeichen Emm steht für Mainz.",
+     "say_fact": "Emm steht für München, Mainz fährt mit Emm Zett. Dieses System der Kennzeichen gibt es seit 1956."
+    },
+    {
+     "cat": "Sport",
+     "thema": "Weltmeisterschaft 1974",
+     "q": "1974 wurde die Bundesrepublik im eigenen Land Fußball-Weltmeister.",
+     "answer": true,
+     "fact": "Im Finale in München gewann sie 2:1 gegen die Niederlande. Das Siegtor schoss Gerd Müller.",
+     "visual": {
+      "type": "number",
+      "v": 1974,
+      "plain": true,
+      "anim": "none",
+      "label": "Weltmeister"
+     },
+     "sources": [
+      "https://www.dfb.de/news/detail/zwei-elfer-und-ein-mueller-der-spielfilm-des-wm-finales-1974-262946",
+      "https://www.planet-wissen.de/gesellschaft/sport/fussball_weltmeisterschaft_vierundsiebzig/index.html"
+     ],
+     "say_fact": "Im Finale in München gewann sie zwei zu eins gegen die Niederlande. Das Siegtor schoss Gerd Müller."
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Für Deutschland-Kenner",
+   "level": 2,
+   "say": "Runde zwei. Für Deutschland-Kenner.",
+   "score_say": "Zwanzig Behauptungen liegen hinter dir. Zum Schluss kommen die kniffligsten.",
+   "score_text": "Runde 2 geschafft!",
+   "score_sub": "Jetzt kommen die kniffligsten.",
+   "questions": [
+    {
+     "cat": "Geschichte",
+     "thema": "Helmut Kohl",
+     "q": "Helmut Kohl war 16 Jahre lang Bundeskanzler.",
+     "answer": true,
+     "fact": "Kohl regierte von 1982 bis 1998 – länger als jeder Bundeskanzler vor ihm.",
+     "visual": {
+      "type": "number",
+      "v": 16,
+      "label": "Jahre"
+     },
+     "sources": [
+      "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/helmut-kohl-427532",
+      "https://www.kas.de/web/geschichte-der-cdu/personen/biogramm-detail/-/content/helmut-kohl-v2",
+      "https://www.planet-wissen.de/geschichte/persoenlichkeiten/helmut_kohl/index.html"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Sachsen-Anhalt",
+     "q": "Die Hauptstadt von Sachsen-Anhalt ist Halle an der Saale.",
+     "answer": false,
+     "fact": "Die Hauptstadt ist Magdeburg. Halle war Hauptstadt des früheren Landes Sachsen-Anhalt, bis es 1952 aufgelöst wurde.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏛️"
+     },
+     "sources": [
+      "https://www.volksstimme.de/lokal/magdeburg/magdeburg-triumphiert-gegen-halle-2007579",
+      "https://www.berliner-zeitung.de/article/314726",
+      "https://www.landtag.sachsen-anhalt.de/en/historical-facts/from-province-to-federal-state"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "Ludwig van Beethoven",
+     "q": "Ludwig van Beethoven wurde in Österreich geboren.",
+     "answer": false,
+     "fact": "Beethoven kam 1770 in Bonn zur Welt. Mit 21 Jahren zog er nach Österreich und blieb dort bis zu seinem Tod.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎹"
+     },
+     "sources": [
+      "https://www.bonn.de/service-bieten/aktuelles-zahlen-fakten/beethoven-und-bonn.php",
+      "https://www.beethoven.de/en/g/Zeittafel-Beethoven-in-Bonn",
+      "https://www.derstandard.at/story/2000115395230/der-junge-beethoven-ein-bonner-migrant-in-wien"
+     ],
+     "say_q": "Ludwig fan Beethoven wurde in Österreich geboren."
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Postleitzahl",
+     "q": "Seit 1993 haben Postleitzahlen in Deutschland fünf Ziffern.",
+     "answer": true,
+     "fact": "Vorher hatten Ost und West je eigene vierstellige Nummern. Viele Postleitzahlen gab es deshalb doppelt.",
+     "visual": {
+      "type": "number",
+      "v": 5,
+      "label": "Ziffern"
+     },
+     "sources": [
+      "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/die-einfuehrung-der-fuenfstelligen-postleitzahlen/",
+      "https://group.dhl.com/de/presse/pressemitteilungen/2018/25-jahre-fuenfstellige-postleitzahlen-in-deutschland.html"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Sächsische Schweiz",
+     "q": "Die Sächsische Schweiz liegt an der Grenze zur Schweiz.",
+     "answer": false,
+     "fact": "Sie liegt in Sachsen, im Elbsandsteingebirge. Der Name soll auf zwei Schweizer Künstler im 18. Jahrhundert zurückgehen.",
+     "visual": {
+      "type": "emoji",
+      "v": "⛰️"
+     },
+     "sources": [
+      "https://blog.nationalmuseum.ch/en/2026/01/inventing-saxon-switzerland/",
+      "https://www.saechsische-schweiz.de/malerweg/kunst-geschichte?type=1773135491"
+     ],
+     "say_fact": "Sie liegt in Sachsen, im Elbsandsteingebirge. Der Name soll auf zwei Schweizer Künstler im achtzehnten Jahrhundert zurückgehen."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Schultüte",
+     "q": "Die Schultüte kam als Brauch aus den USA nach Deutschland.",
+     "answer": false,
+     "fact": "Die Schultüte ist ein deutscher Brauch. Er stammt aus Sachsen und Thüringen und ist dort seit rund 200 Jahren belegt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎒"
+     },
+     "sources": [
+      "https://www.wissen.de/begleiter-aller-erstklaessler-die-geschichte-der-schultuete",
+      "https://www.volksstimme.de/leben/familie/zuckertuete-schultuete-ostdeutschland-einschulung-tradition-schulbeginn-3891325"
+     ],
+     "say_q": "Die Schultüte kam als Brauch aus den U S A nach Deutschland."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Heidelberg",
+     "q": "Die Universität Heidelberg wurde schon im 14. Jahrhundert gegründet.",
+     "answer": true,
+     "fact": "Kurfürst Ruprecht I. gründete sie 1386. Sie gilt als älteste Universität im heutigen Deutschland.",
+     "visual": {
+      "type": "number",
+      "v": 1386,
+      "plain": true,
+      "anim": "none",
+      "label": "gegründet"
+     },
+     "sources": [
+      "https://www.uni-heidelberg.de/de/universitaet/geschichte",
+      "https://www.goethe.de/prj/ger/de/wow/studieren-in-historischer-kuli.html",
+      "https://www.uni-heidelberg.de/de/universitaet/geschichte/chronologie"
+     ],
+     "say_fact": "Kurfürst Ruprecht der Erste gründete sie 1386. Sie gilt als älteste Universität im heutigen Deutschland.",
+     "say_q": "Die Universität Heidelberg wurde schon im vierzehnten Jahrhundert gegründet."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Ruhrgebiet",
+     "q": "Im Ruhrgebiet wird bis heute Steinkohle gefördert.",
+     "answer": false,
+     "fact": "Die letzte Zeche, Prosper-Haniel in Bottrop, schloss Ende 2018. Damit endete der deutsche Steinkohlebergbau.",
+     "visual": {
+      "type": "number",
+      "v": 2018,
+      "plain": true,
+      "anim": "none",
+      "label": "letzte Zeche"
+     },
+     "sources": [
+      "https://www.bundesregierung.de/breg-de/aktuelles/steinkohlebergbau-ist-geschichte-1563902",
+      "https://www.land.nrw/de/pressemitteilung/bewegender-besuch-der-zeche-prosper-haniel-ministerpraesident-armin-laschet"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Martinstag",
+     "q": "Der Martinstag wird am 11. November gefeiert.",
+     "answer": true,
+     "fact": "Der Tag erinnert an den heiligen Martin von Tours. Der Legende nach teilte er seinen Mantel mit einem Bettler.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏮"
+     },
+     "sources": [
+      "https://www.zdfheute.de/panorama/st-martin-martingstag-bedeutung-bettler-100.html",
+      "https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Gut-zu-wissen/Glossar-Feste-und-Feiertage/Warum-und-wie-Hannover-den-Martinstag-feiert"
+     ],
+     "say_fact": "Der Tag erinnert an den heiligen Martin von Tuhr. Der Legende nach teilte er seinen Mantel mit einem Bettler."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Aldi",
+     "q": "Der Name „Aldi“ ist eine Abkürzung für „Albrecht-Diskont“.",
+     "answer": true,
+     "fact": "Die Brüder Karl und Theo Albrecht übernahmen den elterlichen Laden in Essen. Heute gibt es Aldi Nord und Aldi Süd.",
+     "visual": {
+      "type": "emoji",
+      "v": "🛒"
+     },
+     "sources": [
+      "https://www.ftd.de/unternehmen/handel-und-dienstleister/albrecht-diskont-die-geschichte-hinter-aldi/",
+      "https://www.evangelisch.de/index%2ephp/inhalte/100977/28-07-2010",
+      "https://newstime.joyn.de/themen/aldi/aldi-erben-120525",
+      "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Durchblicker",
+   "level": 3,
+   "say": "Runde drei. Für Durchblicker.",
+   "questions": [
+    {
+     "cat": "Erdkunde",
+     "thema": "Görlitz",
+     "q": "Görlitz gilt als östlichste Stadt Deutschlands.",
+     "answer": true,
+     "fact": "Görlitz liegt an der Neiße. Am anderen Ufer des Flusses beginnt Polen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🧭"
+     },
+     "sources": [
+      "https://www.travelbook.de/ziele/staedte/dinge-die-goerlitz-so-besonders-machen",
+      "https://www.deutschland.de/de/topic/leben/deutschland-polen-zwillingsstaedte-goerlitz-und-zgorzelec",
+      "https://www.goerlitz.de/Die-Stadt-Goerlitz.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Karl May",
+     "q": "Karl May bereiste den Wilden Westen, bevor er „Winnetou“ schrieb.",
+     "answer": false,
+     "fact": "Karl May reiste erst 1908 nach Amerika – und nur in den Osten. Den Wilden Westen sah er nie.",
+     "visual": {
+      "type": "emoji",
+      "v": "🤠"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/kultur/literatur/karl_may/index.html",
+      "https://www.karl-may-gesellschaft.de/kmg/seklit/aarchiv/artikel/A-2325.pdf",
+      "https://www.karl-may-wiki.de/index.php/Amerikareise"
+     ],
+     "say_q": "Karl Mai bereiste den Wilden Westen, bevor er Winnetou schrieb.",
+     "say_fact": "Karl Mai reiste erst 1908 nach Amerika, und nur in den Osten. Den Wilden Westen sah er nie."
+    },
+    {
+     "cat": "Technik",
+     "thema": "Fahrrad",
+     "q": "Der Vorläufer des Fahrrads wurde 1817 in Mannheim erfunden.",
+     "answer": true,
+     "fact": "Karl Drais erfand die Laufmaschine ohne Pedale. Auf der ersten Fahrt schaffte er rund 14 Kilometer in knapp einer Stunde.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚲"
+     },
+     "sources": [
+      "https://www.tagesspiegel.de/heute-vor-206-jahren-als-die-pferde-starben-das-erste-fahrrad-9955986.html",
+      "https://beteiligungsportal.baden-wuerttemberg.de/fileadmin/redaktion/m-mvi/intern/Dateien/PDF/PM_Anhang/161021_Fahrrad_Jubilaeum_Geschichtlicher_Hintergrund.pdf",
+      "https://www.deutschland.de/de/topic/leben/sport-freizeit/200-jahre-fahrrad"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Baden-Württemberg",
+     "q": "Baden-Württemberg besteht seit der Gründung der Bundesrepublik 1949.",
+     "answer": false,
+     "fact": "Das Land entstand erst 1952 – aus Baden, Württemberg-Baden und Württemberg-Hohenzollern.",
+     "visual": {
+      "type": "number",
+      "v": 1952,
+      "plain": true,
+      "anim": "none",
+      "label": "gegründet"
+     },
+     "sources": [
+      "https://www.baden-wuerttemberg.de/de/unser-land/geschichte/entstehung-des-suedweststaats",
+      "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/133168/jubilaeum-im-suedwesten-60-jahre-baden-wuerttemberg/"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Rügen",
+     "q": "Sylt ist die größte deutsche Insel.",
+     "answer": false,
+     "fact": "Die größte ist Rügen mit rund 930 Quadratkilometern – etwa neunmal so groß wie Sylt.",
+     "visual": {
+      "type": "number",
+      "v": 930,
+      "suffix": " km²",
+      "label": "Rügen"
+     },
+     "sources": [
+      "https://www.wissen.de/lexikon/insel-laenderkunde",
+      "https://www.worldatlas.com/articles/the-ten-largest-islands-of-germany.html",
+      "https://www.nordkurier.de/regional/ruegen/ruegen-verzeichnet-die-meisten-gaeste-unter-deutschen-inseln-1736142"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Buche",
+     "q": "Die Buche ist der häufigste Laubbaum in Deutschlands Wäldern.",
+     "answer": true,
+     "fact": "Die Buche wächst auf rund 17 Prozent der Waldfläche. Häufiger sind nur die Nadelbäume Kiefer und Fichte.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌳"
+     },
+     "sources": [
+      "https://www.thuenen.de/media/institute/wo/Waldmonitoring/THG/Dokumente/BWI-2022_Broschuere_bf-neu.pdf",
+      "https://thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2024/2024-10-08_Bundeswaldinventur_2022/2024-10-08_PM_BWI.pdf",
+      "https://www.wko.at/stmk/industrie/holzindustrie/bundeswaldinventur-deutschland"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Otto Lilienthal",
+     "q": "Otto Lilienthal baute das erste Flugzeug mit Motor.",
+     "answer": false,
+     "fact": "Lilienthal flog ab 1891 mit Gleitern ohne Motor. Der erste anerkannte Motorflug gelang 1903 den Brüdern Wright.",
+     "visual": {
+      "type": "number",
+      "v": 1891,
+      "plain": true,
+      "anim": "none",
+      "label": "erste Flüge"
+     },
+     "sources": [
+      "https://www.dlr.de/de/aktuelles/nachrichten/2016/20160512_125-jahre-menschenflug-dlr-und-bmwi-wuerdigen-otto-lilienthal_17784",
+      "https://www.britannica.com/print/article/649596",
+      "https://newsdesk.si.edu/factsheets/first-flight-still-wrights"
+     ],
+     "say_fact": "Lilienthal flog ab 1891 mit Gleitern ohne Motor. Der erste anerkannte Motorflug gelang 1903 den Brüdern Reit."
+    },
+    {
+     "cat": "Technik",
+     "thema": "MP3",
+     "q": "Das Musikformat MP3 wurde in Deutschland entwickelt.",
+     "answer": true,
+     "fact": "Entwickelt wurde MP3 maßgeblich am Fraunhofer-Institut in Erlangen. Den Namen trägt es seit 1995.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎧"
+     },
+     "sources": [
+      "https://idw-online.de/de/news121083",
+      "https://www.zdfheute.de/panorama/30-jahre-mp3-format-musik-geschichte-100.html"
+     ],
+     "say_q": "Das Musikformat Emm Pe drei wurde in Deutschland entwickelt.",
+     "say_fact": "Entwickelt wurde Emm Pe drei maßgeblich am Fraunhofer-Institut in Erlangen. Den Namen trägt es seit 1995."
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Rhein",
+     "q": "Der Rhein entspringt in Deutschland.",
+     "answer": false,
+     "fact": "Der Rhein entspringt in der Schweiz, im Kanton Graubünden. In die Nordsee mündet er in den Niederlanden.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏔️"
+     },
+     "sources": [
+      "https://diercke.de/node/3614",
+      "https://www.merian.de/europa/schweiz/auf-der-suche-nach-der-rheinquelle",
+      "https://www.bpb.de/themen/europaeische-geschichte/geschichte-im-fluss/135700/das-tor-zur-welt"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Gummibärchen",
+     "q": "Die Gummibärchen wurden in Bonn erfunden.",
+     "answer": true,
+     "fact": "Hans Riegel erfand 1922 den „Tanzbären“, den Vorläufer des Goldbären. Haribo steht für Hans Riegel, Bonn.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐻"
+     },
+     "sources": [
+      "https://www.haribo.com/en/about-us/history",
+      "https://www.kuladig.de/Objektansicht/Drucken/O-52516-20120807-3",
+      "https://www.smithsonianmag.com/history/the-colorful-history-of-haribo-goldbears-the-worlds-first-gummy-bears-180980094/"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du durchschaut?",
+  "tiers": [
+   {
+    "range": "0–15",
+    "label": "Gut geraten",
+    "sub": "Das schafft auch der Zufall",
+    "ic": "🎲"
+   },
+   {
+    "range": "16–21",
+    "label": "Gutes Gespür",
+    "sub": "Mehr gewusst als geraten",
+    "ic": "👍"
+   },
+   {
+    "range": "22–26",
+    "label": "Landeskenner",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "27–30",
+    "label": "Durchblicker",
+    "sub": "Dir macht keiner etwas vor",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreißig Behauptungen über Deutschland. Wie viele hast du durchschaut?",
+   "Null bis fünfzehn: Das schafft auch der Zufall. Sechzehn bis einundzwanzig: gutes Gespür. Zweiundzwanzig bis sechsundzwanzig: Landeskenner. Und ab siebenundzwanzig bist du ein echter Durchblicker.",
+   "Schreib dein Ergebnis in die Kommentare. Und verrate uns: Welche Behauptung über Deutschland hat dich am meisten überrascht?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-04",
+  "by": "drei Rechercheläufe (je Behauptung mindestens zwei geöffnete Quellen) und ein getrennter Prüflauf ohne Kenntnis der Auflösungen (nur WebSearch/WebFetch)",
+  "changed": [
+   "B4, B6, B7, B12, B14, B15, B16, B20, B22, B23, B27, B30: Erklärungen nach der Recherche genauer oder vorsichtiger gefasst",
+   "B17: Behauptung neu gefasst (Gründung im 14. Jahrhundert statt Superlativ), 'ohne Unterbrechung' gestrichen",
+   "B10: 'Bundesrepublik' statt 'Deutschland'",
+   "B21: 'gilt als'"
+  ]
+ },
+ "desc_intro": "Wahr oder falsch? 30 Behauptungen über Deutschland – über Städte, Bundesländer, Bräuche, Erfindungen und Geschichte. Du hast fünf Sekunden, dann kommt die Auflösung mit Erklärung. Ein Quiz zum Mitraten für alle, die ihr Allgemeinwissen über Deutschland testen wollen.",
+ "hashtags": [
+  "#WahrOderFalsch",
+  "#Quiz",
+  "#Deutschland"
+ ],
+ "tags": [
+  "Wahr oder falsch",
+  "Wahr oder falsch Quiz",
+  "Deutschland Quiz",
+  "Quiz",
+  "Allgemeinwissen Quiz",
+  "Quiz deutsch",
+  "Wissensquiz",
+  "Gedächtnistraining",
+  "Allgemeinbildung",
+  "Quiz mit Antworten",
+  "Gehirnjogging",
+  "Bundesländer Quiz"
+ ]
+}
