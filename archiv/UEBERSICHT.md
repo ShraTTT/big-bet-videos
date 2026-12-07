@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**20 Folgen, 497 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**21 Folgen, 520 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (4 Folgen, 99 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (5 Folgen, 122 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 21 · 2026-12-08 · Weißt du es noch? 23 Fragen zum Fernsehen von früher
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Sandmännchen | Was streut das Sandmännchen den Kindern am Abend in die Augen? | Schlafsand |
+| 2 | Die Sendung mit der Maus | Welche Farbe hat die Maus aus der „Sendung mit der Maus“? | Orange |
+| 3 | Tagesschau | Um wie viel Uhr beginnt die Hauptausgabe der „Tagesschau“? | Um 20 Uhr |
+| 4 | Mainzelmännchen | Zu welchem Fernsehsender gehören die Mainzelmännchen? | ZDF |
+| 5 | Lassie | Zu welcher Hunderasse gehört die Fernsehhündin Lassie? | Collie |
+| 6 | Tatort | An welchem Wochentag läuft der „Tatort“ traditionell im Ersten? | Am Sonntag |
+| 7 | Pumuckl | Welche Haarfarbe hat der Kobold Pumuckl? | Rot |
+| 8 | Das aktuelle Sportstudio | Worauf schießen die Gäste im „aktuellen Sportstudio“ des ZDF? | Auf die Torwand |
+| 9 | Dalli Dalli | Welcher Ausruf gehörte in „Dalli Dalli“ zum Luftsprung von Hans Rosenthal? | „Das war Spitze!“ |
+| 10 | Was bin ich? | Was mussten die Ratenden in Robert Lembkes „Was bin ich?“ herausfinden? | Den Beruf des Gastes |
+| 11 | ZDF-Hitparade | Wer moderierte von 1969 bis 1984 die „ZDF-Hitparade“? | Dieter Thomas Heck |
+| 12 | Sesamstraße | Welche zwei Freunde teilen sich in der „Sesamstraße“ eine Wohnung? | Ernie und Bert |
+| 13 | Augsburger Puppenkiste | Wie heißt die Lokomotive von Lukas dem Lokomotivführer in der Augsburger Puppenkiste? | Emma |
+| 14 | Bonanza | Wie heißt die Ranch der Familie Cartwright in der Westernserie „Bonanza“? | Ponderosa |
+| 15 | Wetten, dass..? | Wer moderierte 1981 die erste Ausgabe von „Wetten, dass..?“? | Frank Elstner |
+| 16 | Dallas | Wie heißt der Bösewicht der Serie „Dallas“, gespielt von Larry Hagman? | J. R. Ewing |
+| 17 | Derrick | Wie heißt der Assistent von Oberinspektor Derrick mit Vornamen? | Harry |
+| 18 | Am laufenden Band | Wer moderierte in den 70er-Jahren die Show „Am laufenden Band“? | Rudi Carrell |
+| 19 | Loriot | Welcher Humorist schuf den Hund Wum aus der Sendung „Der große Preis“? | Loriot |
+| 20 | Raumpatrouille Orion | Welches Haushaltsgerät gehörte in „Raumpatrouille Orion“ zum Steuerpult? | Ein Bügeleisen |
+| 21 | Einer wird gewinnen | Wer moderierte die Quizshow „Einer wird gewinnen“, kurz „EWG“? | Hans-Joachim Kulenkampff |
+| 22 | Lindenstraße | In welcher Stadt spielt die Fernsehserie „Lindenstraße“? | München |
+| 23 | Der blaue Bock | Welches Getränk wurde in der Sendung „Zum Blauen Bock“ ausgeschenkt? | Apfelwein |
 
 ## Folge 20 · 2026-12-05 · Wahr oder falsch? Deutschland – durchschaust du alle 30?
 
@@ -329,39 +357,4 @@ Die neuesten 12 Folgen:
 | 21 | Strichcode | Welches Produkt wurde 1974 als erstes mit Strichcode an einer Kasse gescannt? | Kaugummi |
 | 22 | Aluminium | Welches Metall kommt in der Erdkruste am häufigsten vor? | Aluminium |
 | 23 | Neutronenstern | Wie groß ist der Durchmesser eines Neutronensterns ungefähr? | 20 Kilometer |
-
-## Folge 9 · 2026-11-21 · Wahr oder falsch? 30 Behauptungen über Essen und Trinken
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Reis | Reis ist ein Getreide. | wahr |
-| 2 | Ananas | Ananas wachsen an Palmen. | falsch |
-| 3 | Zucker | In Deutschland wird Zucker vor allem aus Zuckerrohr gewonnen. | falsch |
-| 4 | Käse | Der Emmentaler stammt aus der Schweiz. | wahr |
-| 5 | Gurke | Gurken bestehen zu mehr als 90 Prozent aus Wasser. | wahr |
-| 6 | Labskaus | Labskaus ist ein typisches Gericht aus Süddeutschland. | falsch |
-| 7 | Schwarzwälder Kirschtorte | In eine Schwarzwälder Kirschtorte gehört Kirschwasser. | wahr |
-| 8 | Rhabarber | Rhabarber ist ein Obst. | falsch |
-| 9 | Trüffel | Trüffel wachsen unter der Erde. | wahr |
-| 10 | Senf | Senf wird aus den Samenkörnern einer Pflanze hergestellt. | wahr |
-| 11 | Tee | Grüner und schwarzer Tee stammen von derselben Pflanze. | wahr |
-| 12 | Olivenöl | Das meiste Olivenöl der Welt kommt aus Italien. | falsch |
-| 13 | Pizza Margherita | Die Farben der Pizza Margherita entsprechen der italienischen Flagge. | wahr |
-| 14 | Sushi | Das japanische Wort „Sushi“ bedeutet „roher Fisch“. | falsch |
-| 15 | Paella | Die Paella stammt aus der spanischen Region Andalusien. | falsch |
-| 16 | Reinheitsgebot | Das Reinheitsgebot für Bier stammt aus dem Jahr 1516. | wahr |
-| 17 | Butter | Für ein Kilogramm Butter braucht man etwa fünf Liter Milch. | falsch |
-| 18 | Zimt | Zimt wird aus der Rinde eines Baumes gewonnen. | wahr |
-| 19 | Sauerkraut | Sauerkraut wird mit Essig sauer gemacht. | falsch |
-| 20 | Brezel | Die Brezel ist das Zunftzeichen der Bäcker. | wahr |
-| 21 | Kaffeepflanze | Kaffeebohnen sind die Samen einer Frucht, der Kaffeekirsche. | wahr |
-| 22 | Nudeln | Marco Polo brachte die Nudeln aus China nach Italien. | falsch |
-| 23 | Mehl | Die Typenzahl auf der Mehlpackung gibt an, wie fein das Mehl gemahlen ist. | falsch |
-| 24 | Pumpernickel | Echter Pumpernickel bleibt mindestens 16 Stunden im Ofen. | wahr |
-| 25 | Fondue | Der Name „Fondue“ kommt vom französischen Wort für „geschmolzen“. | wahr |
-| 26 | Steinpilz | Steinpilze werden wie Champignons in großen Hallen gezüchtet. | falsch |
-| 27 | Hühnerei | Die Farbe eines Hühnereis hängt von der Farbe der Federn ab. | falsch |
-| 28 | Margarine | Die Margarine wurde in Frankreich erfunden. | wahr |
-| 29 | Paprika | Eine Zitrone enthält mehr Vitamin C als eine rote Paprika. | falsch |
-| 30 | Salz | Das Wort „Salär“ für Gehalt geht auf das lateinische Wort für Salz zurück. | wahr |
 

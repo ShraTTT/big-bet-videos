@@ -1,0 +1,194 @@
+{
+ "id": "qz_021",
+ "nr": 21,
+ "datum": "2026-12-08",
+ "titel": "Weißt du es noch? 23 Fragen zum Fernsehen von früher",
+ "format": "quiz",
+ "thema": "Weißt du es noch? Fernsehen von früher (Shows, Serien, Kindersendungen)",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Kultur",
+   "thema": "Sandmännchen",
+   "q": "Was streut das Sandmännchen den Kindern am Abend in die Augen?",
+   "a": "Schlafsand",
+   "fakt": "Im DDR-Fernsehen lief das Sandmännchen erstmals am 22. November 1959. Das Sandmännchen im Westen folgte wenige Tage später."
+  },
+  {
+   "n": 2,
+   "kat": "Kultur",
+   "thema": "Die Sendung mit der Maus",
+   "q": "Welche Farbe hat die Maus aus der „Sendung mit der Maus“?",
+   "a": "Orange",
+   "fakt": "Die Sendung startete 1971 als „Lach- und Sachgeschichten für Fernsehanfänger“. Die Maus selbst spricht bis heute kein Wort."
+  },
+  {
+   "n": 3,
+   "kat": "Kultur",
+   "thema": "Tagesschau",
+   "q": "Um wie viel Uhr beginnt die Hauptausgabe der „Tagesschau“?",
+   "a": "Um 20 Uhr",
+   "fakt": "Die erste „Tagesschau“ lief am 26. Dezember 1952. Anfangs kam sie nur dreimal in der Woche."
+  },
+  {
+   "n": 4,
+   "kat": "Kultur",
+   "thema": "Mainzelmännchen",
+   "q": "Zu welchem Fernsehsender gehören die Mainzelmännchen?",
+   "a": "ZDF",
+   "fakt": "Die sechs Mainzelmännchen heißen Anton, Berti, Conni, Det, Edi und Fritzchen. Im ZDF sind sie seit April 1963 zu sehen."
+  },
+  {
+   "n": 5,
+   "kat": "Kultur",
+   "thema": "Lassie",
+   "q": "Zu welcher Hunderasse gehört die Fernsehhündin Lassie?",
+   "a": "Collie",
+   "fakt": "Lassie ist eine Hündin, im ersten Film spielte sie aber ein Rüde. Er hieß Pal."
+  },
+  {
+   "n": 6,
+   "kat": "Kultur",
+   "thema": "Tatort",
+   "q": "An welchem Wochentag läuft der „Tatort“ traditionell im Ersten?",
+   "a": "Am Sonntag",
+   "fakt": "Der erste „Tatort“ hieß „Taxi nach Leipzig“ und lief am 29. November 1970. Der Vorspann ist seitdem fast unverändert."
+  },
+  {
+   "n": 7,
+   "kat": "Kultur",
+   "thema": "Pumuckl",
+   "q": "Welche Haarfarbe hat der Kobold Pumuckl?",
+   "a": "Rot",
+   "fakt": "Ellis Kaut erfand den Pumuckl 1962 für das Radio. Im Fernsehen neckte er ab 1982 den Schreinermeister Eder."
+  },
+  {
+   "n": 8,
+   "kat": "Sport",
+   "thema": "Das aktuelle Sportstudio",
+   "q": "Worauf schießen die Gäste im „aktuellen Sportstudio“ des ZDF?",
+   "a": "Auf die Torwand",
+   "fakt": "Geschossen wird dreimal unten und dreimal oben. Der Rekord an der Torwand liegt bei fünf Treffern."
+  },
+  {
+   "n": 9,
+   "kat": "Kultur",
+   "thema": "Dalli Dalli",
+   "q": "Welcher Ausruf gehörte in „Dalli Dalli“ zum Luftsprung von Hans Rosenthal?",
+   "a": "„Das war Spitze!“",
+   "fakt": "Mit Hans Rosenthal lief „Dalli Dalli“ von 1971 bis 1986 im ZDF. Beim Sprung wurde das Fernsehbild für einen Moment angehalten."
+  },
+  {
+   "n": 10,
+   "kat": "Kultur",
+   "thema": "Was bin ich?",
+   "q": "Was mussten die Ratenden in Robert Lembkes „Was bin ich?“ herausfinden?",
+   "a": "Den Beruf des Gastes",
+   "fakt": "Für jedes „Nein“ wanderten fünf Mark ins Sparschwein. Vorher fragte Lembke: „Welches Schweinderl hätten S’ denn gern?“"
+  },
+  {
+   "n": 11,
+   "kat": "Musik",
+   "thema": "ZDF-Hitparade",
+   "q": "Wer moderierte von 1969 bis 1984 die „ZDF-Hitparade“?",
+   "a": "Dieter Thomas Heck",
+   "fakt": "Heck war für sein schnelles Sprechen bekannt. Die erste Hitparade kam am 18. Januar 1969 aus Berlin."
+  },
+  {
+   "n": 12,
+   "kat": "Kultur",
+   "thema": "Sesamstraße",
+   "q": "Welche zwei Freunde teilen sich in der „Sesamstraße“ eine Wohnung?",
+   "a": "Ernie und Bert",
+   "fakt": "Die deutsche „Sesamstraße“ startete im Januar 1973. Das amerikanische Vorbild lief seit 1969."
+  },
+  {
+   "n": 13,
+   "kat": "Kultur",
+   "thema": "Augsburger Puppenkiste",
+   "q": "Wie heißt die Lokomotive von Lukas dem Lokomotivführer in der Augsburger Puppenkiste?",
+   "a": "Emma",
+   "fakt": "Das Meer rund um Lummerland bestand in der Puppenkiste aus Plastikfolie. Das Theater gibt es seit 1948."
+  },
+  {
+   "n": 14,
+   "kat": "Kultur",
+   "thema": "Bonanza",
+   "q": "Wie heißt die Ranch der Familie Cartwright in der Westernserie „Bonanza“?",
+   "a": "Ponderosa",
+   "fakt": "„Bonanza“ lief ab 1959 und gilt als erster Western, der in Farbe gesendet wurde. Vater Ben Cartwright hatte drei Söhne."
+  },
+  {
+   "n": 15,
+   "kat": "Kultur",
+   "thema": "Wetten, dass..?",
+   "q": "Wer moderierte 1981 die erste Ausgabe von „Wetten, dass..?“?",
+   "a": "Frank Elstner",
+   "fakt": "Elstner hatte die Idee zur Show selbst. Die erste Sendung kam am 14. Februar 1981 aus Düsseldorf."
+  },
+  {
+   "n": 16,
+   "kat": "Kultur",
+   "thema": "Dallas",
+   "q": "Wie heißt der Bösewicht der Serie „Dallas“, gespielt von Larry Hagman?",
+   "a": "J. R. Ewing",
+   "fakt": "In „Dallas“ dreht sich alles um die Ölfamilie Ewing auf der Southfork Ranch. In Deutschland lief die Serie ab 1981."
+  },
+  {
+   "n": 17,
+   "kat": "Kultur",
+   "thema": "Derrick",
+   "q": "Wie heißt der Assistent von Oberinspektor Derrick mit Vornamen?",
+   "a": "Harry",
+   "fakt": "Fritz Wepper spielte Harry Klein. Der berühmte Satz „Harry, hol schon mal den Wagen“ fiel so in der Serie nie."
+  },
+  {
+   "n": 18,
+   "kat": "Kultur",
+   "thema": "Am laufenden Band",
+   "q": "Wer moderierte in den 70er-Jahren die Show „Am laufenden Band“?",
+   "a": "Rudi Carrell",
+   "fakt": "Am Schluss zogen Preise auf einem Fließband vorbei. Was sich der Sieger davon merken konnte, durfte er behalten."
+  },
+  {
+   "n": 19,
+   "kat": "Kultur",
+   "thema": "Loriot",
+   "q": "Welcher Humorist schuf den Hund Wum aus der Sendung „Der große Preis“?",
+   "a": "Loriot",
+   "fakt": "Loriot hieß eigentlich Vicco von Bülow. Sein Künstlername ist das französische Wort für den Pirol, das Wappentier der Familie."
+  },
+  {
+   "n": 20,
+   "kat": "Kultur",
+   "thema": "Raumpatrouille Orion",
+   "q": "Welches Haushaltsgerät gehörte in „Raumpatrouille Orion“ zum Steuerpult?",
+   "a": "Ein Bügeleisen",
+   "fakt": "Die Serie lief 1966 in nur sieben Folgen und in Schwarz-Weiß. Vieles in der Kulisse stammte aus dem Haushalt."
+  },
+  {
+   "n": 21,
+   "kat": "Kultur",
+   "thema": "Einer wird gewinnen",
+   "q": "Wer moderierte die Quizshow „Einer wird gewinnen“, kurz „EWG“?",
+   "a": "Hans-Joachim Kulenkampff",
+   "fakt": "Acht Kandidaten aus acht Ländern traten an. Am Ende brachte Butler Martin dem Moderator den Mantel."
+  },
+  {
+   "n": 22,
+   "kat": "Kultur",
+   "thema": "Lindenstraße",
+   "q": "In welcher Stadt spielt die Fernsehserie „Lindenstraße“?",
+   "a": "München",
+   "fakt": "Gedreht wurde die „Lindenstraße“ allerdings in Köln. Die Serie lief vom 8. Dezember 1985 bis März 2020."
+  },
+  {
+   "n": 23,
+   "kat": "Kultur",
+   "thema": "Der blaue Bock",
+   "q": "Welches Getränk wurde in der Sendung „Zum Blauen Bock“ ausgeschenkt?",
+   "a": "Apfelwein",
+   "fakt": "Die Gäste der Sendung bekamen einen Bembel geschenkt. So heißt der Krug für den Apfelwein."
+  }
+ ]
+}

@@ -1,0 +1,701 @@
+{
+ "id": "qz_021",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Weißt du es noch? 23 Fragen zum Fernsehen von früher",
+ "theme": "Weißt du es noch? Fernsehen von früher (Shows, Serien, Kindersendungen)",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Fernsehen von früher",
+  "hook": [
+   "Weißt du es noch? Fernsehen von früher.",
+   "Kennst du das Fernsehen von früher?",
+   "Fünf Fragen zum Fernsehen von früher."
+  ],
+  "titel": [
+   "Fernsehen von früher: Weißt du diese 5 Dinge noch?",
+   "Kennst du das Fernsehen von früher? 5 schnelle Fragen",
+   "Sandmännchen, Tatort, Dalli Dalli – weißt du es noch?"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Weißt du es <em>noch</em>?",
+  "headline": "Fernsehen von früher",
+  "sub": "Quiz um Fünf · Folge 21",
+  "bullets": [
+   {
+    "ic": "📺",
+    "t": "23 Fragen",
+    "s": "Shows, Serien, Kindersendungen"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jeder Antwort"
+   }
+  ],
+  "say": [
+   "Weißt du es noch?",
+   "Dreiundzwanzig Fragen zum Fernsehen von früher, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Einstieg",
+   "level": 1,
+   "say": "Runde eins. Zum Einstieg.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's mit den großen Shows und Serien.",
+   "questions": [
+    {
+     "cat": "Kultur",
+     "thema": "Sandmännchen",
+     "q": "Was streut das Sandmännchen den Kindern am Abend in die Augen?",
+     "opts": [
+      "Sternenstaub",
+      "Schlafsand",
+      "Puderzucker",
+      "Blütenpollen"
+     ],
+     "answer": 1,
+     "fact": "Im DDR-Fernsehen lief das Sandmännchen erstmals am 22. November 1959. Das Sandmännchen im Westen folgte wenige Tage später.",
+     "visual": {
+      "type": "number",
+      "v": 1959,
+      "anim": "none",
+      "plain": true,
+      "label": "Sendestart"
+     },
+     "sources": [
+      "https://www.bpb.de/system/files/dokument_pdf/PuF_K_29_UnserSandmaennchen.pdf",
+      "https://www.fernsehserien.de/sandmaennchen",
+      "https://wissen.de/artikel/65-jubilaeum-vom-sandmaennchen"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Die Sendung mit der Maus",
+     "q": "Welche Farbe hat die Maus aus der „Sendung mit der Maus“?",
+     "opts": [
+      "Orange",
+      "Blau",
+      "Grau",
+      "Gelb"
+     ],
+     "answer": 0,
+     "fact": "Die Sendung startete 1971 als „Lach- und Sachgeschichten für Fernsehanfänger“. Die Maus selbst spricht bis heute kein Wort.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐭"
+     },
+     "sources": [
+      "https://www.wissen.de/die-maus-wird-50-jubilaeum-der-sendung-mit-der-maus",
+      "https://www.dpma.de/entdecken/meilensteine/marken-mit-geschichten/sendung-mit-der-maus",
+      "https://www.t-online.de/unterhaltung/tv/id_89603876/sachgeschichten-welterklaerer-in-orange-die-maus-wird-50.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Tagesschau",
+     "q": "Um wie viel Uhr beginnt die Hauptausgabe der „Tagesschau“?",
+     "opts": [
+      "Um 17 Uhr",
+      "Um 18 Uhr",
+      "Um 19 Uhr",
+      "Um 20 Uhr"
+     ],
+     "answer": 3,
+     "fact": "Die erste „Tagesschau“ lief am 26. Dezember 1952. Anfangs kam sie nur dreimal in der Woche.",
+     "visual": {
+      "type": "number",
+      "v": 20,
+      "label": "Hauptausgabe",
+      "suffix": " Uhr"
+     },
+     "sources": [
+      "https://www.bpb.de/themen/medien-journalismus/deutsche-fernsehgeschichte-in-ost-und-west/245391/fernseh-nachrichtensendungen/",
+      "https://www.fernsehserien.de/news/die-tagesschau-wird-70-jahre-alt",
+      "https://www.planet-wissen.de/geschichte/deutsche_geschichte/ddr/ddr-nachrichtensendungen-in-ost-und-west-100.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Mainzelmännchen",
+     "q": "Zu welchem Fernsehsender gehören die Mainzelmännchen?",
+     "opts": [
+      "Das Erste",
+      "Bayerischer Rundfunk",
+      "ZDF",
+      "Hessischer Rundfunk"
+     ],
+     "answer": 2,
+     "fact": "Die sechs Mainzelmännchen heißen Anton, Berti, Conni, Det, Edi und Fritzchen. Im ZDF sind sie seit April 1963 zu sehen.",
+     "visual": {
+      "type": "number",
+      "v": 6,
+      "label": "Figuren"
+     },
+     "sources": [
+      "https://www.zdf.de/unternehmen/organisation/finanzen/werbung-mainzelmaennchen-108.html",
+      "https://www.fernsehserien.de/mainzelmaennchen",
+      "https://www.berliner-zeitung.de/article/60-jahre-guud-n-aamd-mainzelmannchen-feiern-geburtstag-333934"
+     ],
+     "say_opts": [
+      null,
+      null,
+      "Z D F",
+      null
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Lassie",
+     "q": "Zu welcher Hunderasse gehört die Fernsehhündin Lassie?",
+     "opts": [
+      "Collie",
+      "Schäferhund",
+      "Bernhardiner",
+      "Pudel"
+     ],
+     "answer": 0,
+     "fact": "Lassie ist eine Hündin, im ersten Film spielte sie aber ein Rüde. Er hieß Pal.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐕"
+     },
+     "sources": [
+      "https://www.spektrum.de/news/filmhuendin-lassie-machte-collies-beliebt/1308515",
+      "https://entertainment.time.com/2011/12/28/from-rin-tin-tin-to-snowy-in-tintin-hollywoods-most-memorable-movie-dogs/slide/lassie/",
+      "https://www.tvmovie.de/news/lassie-43046"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Tatort",
+     "q": "An welchem Wochentag läuft der „Tatort“ traditionell im Ersten?",
+     "opts": [
+      "Am Freitag",
+      "Am Samstag",
+      "Am Sonntag",
+      "Am Montag"
+     ],
+     "answer": 2,
+     "fact": "Der erste „Tatort“ hieß „Taxi nach Leipzig“ und lief am 29. November 1970. Der Vorspann ist seitdem fast unverändert.",
+     "visual": {
+      "type": "number",
+      "v": 1970,
+      "anim": "none",
+      "plain": true,
+      "label": "erster Tatort"
+     },
+     "sources": [
+      "https://wissen.de/artikel/der-tatort-feiert-jubilaeum-seit-50-jahren-den-taetern-auf-der-spur",
+      "https://www.abendzeitung-muenchen.de/tv/50-jahre-tatort-warum-wir-das-verbrechen-so-lieben-art-686905",
+      "https://www.lto.de/recht/feuilleton/f/ard-erster-tatort-leipzig-bundesrepublik-ddr-stasi-schoenfelder-kommissar-krimi"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Pumuckl",
+     "q": "Welche Haarfarbe hat der Kobold Pumuckl?",
+     "opts": [
+      "Grün",
+      "Rot",
+      "Blau",
+      "Schwarz"
+     ],
+     "answer": 1,
+     "fact": "Ellis Kaut erfand den Pumuckl 1962 für das Radio. Im Fernsehen neckte er ab 1982 den Schreinermeister Eder.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔨"
+     },
+     "sources": [
+      "https://orf.at/stories/3248171/",
+      "https://www.srf.ch/kultur/gesellschaft-religion/60-jahre-pumuckl-der-rothaarige-rebell-feiert-geburtstag",
+      "https://www.t-online.de/leben/aktuelles/id_54145846/pumuckl-wird-50-jahre-alt.html"
+     ]
+    },
+    {
+     "cat": "Sport",
+     "thema": "Das aktuelle Sportstudio",
+     "q": "Worauf schießen die Gäste im „aktuellen Sportstudio“ des ZDF?",
+     "opts": [
+      "Auf Kegel",
+      "Auf eine Zielscheibe",
+      "Auf Blechdosen",
+      "Auf die Torwand"
+     ],
+     "answer": 3,
+     "fact": "Geschossen wird dreimal unten und dreimal oben. Der Rekord an der Torwand liegt bei fünf Treffern.",
+     "visual": {
+      "type": "emoji",
+      "v": "⚽"
+     },
+     "sources": [
+      "https://www.zdf.de/sport/das-aktuelle-sportstudio/torwand-torwandschiessen-bewerben-sportstudio-100.html",
+      "https://www.blick.ch/sport/fussball/die-besten-anekdoten-zu-60-jahren-sportstudio-kaputte-kamera-und-streit-zwischen-hoeness-und-daum-id18872587.html",
+      "https://www.leinetal24.de/sport/fussball/zdf-sportstudio-torwand-schiessen-begeistert-zuschauer-neuer-rekord-zr-13109412.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Shows und Serien",
+   "level": 2,
+   "say": "Runde zwei. Shows und Serien.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt kommt das Finale.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Im Finale warten die Fragen für Kenner.",
+   "questions": [
+    {
+     "cat": "Kultur",
+     "thema": "Dalli Dalli",
+     "q": "Welcher Ausruf gehörte in „Dalli Dalli“ zum Luftsprung von Hans Rosenthal?",
+     "opts": [
+      "„Das war Klasse!“",
+      "„Das war Wahnsinn!“",
+      "„Das war Spitze!“",
+      "„Das war Zucker!“"
+     ],
+     "answer": 2,
+     "fact": "Mit Hans Rosenthal lief „Dalli Dalli“ von 1971 bis 1986 im ZDF. Beim Sprung wurde das Fernsehbild für einen Moment angehalten.",
+     "visual": {
+      "type": "emoji",
+      "v": "🤸"
+     },
+     "sources": [
+      "https://www.juedische-allgemeine.de/kultur/vor-50-jahren-lief-zum-ersten-mal-dalli-dalli",
+      "https://www.fernsehserien.de/dalli-dalli",
+      "https://www.t-online.de/unterhaltung/tv/id_46318066/40-jahre-dalli-dalli-das-war-spitze-.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Was bin ich?",
+     "q": "Was mussten die Ratenden in Robert Lembkes „Was bin ich?“ herausfinden?",
+     "opts": [
+      "Den Beruf des Gastes",
+      "Das Alter des Gastes",
+      "Den Wohnort des Gastes",
+      "Das Hobby des Gastes"
+     ],
+     "answer": 0,
+     "fact": "Für jedes „Nein“ wanderten fünf Mark ins Sparschwein. Vorher fragte Lembke: „Welches Schweinderl hätten S’ denn gern?“",
+     "visual": {
+      "type": "emoji",
+      "v": "🐷"
+     },
+     "sources": [
+      "https://www.wunschliste.de/2354",
+      "https://www.prisma.de/news/tv/Robert-Lembke-Wer-bin-ich-Infos-zur-ARD-Doku-ueber-die-TV-Legende,52208588",
+      "https://www.stuttgarter-zeitung.de/kultur/erinnerung-an-robert-lembke-der-hoechstgewinn-liegt-bei-fuenfzig-mark-78889989.html"
+     ],
+     "say_q": "Was mussten die Ratenden in Robert Lembkes Sendung Was bin ich herausfinden?",
+     "say_fact": "Für jedes Nein wanderten fünf Mark ins Sparschwein. Vorher fragte Lembke: Welches Schweinderl hättens denn gern?"
+    },
+    {
+     "cat": "Musik",
+     "thema": "ZDF-Hitparade",
+     "q": "Wer moderierte von 1969 bis 1984 die „ZDF-Hitparade“?",
+     "opts": [
+      "Ilja Richter",
+      "Dieter Thomas Heck",
+      "Peter Frankenfeld",
+      "Chris Howland"
+     ],
+     "answer": 1,
+     "fact": "Heck war für sein schnelles Sprechen bekannt. Die erste Hitparade kam am 18. Januar 1969 aus Berlin.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎤"
+     },
+     "sources": [
+      "https://www.srf.ch/radio-srf-musikwelle/schlager/schlager-50-jahre-jubilaeum-der-zdf-hitparade",
+      "https://www.volksstimme.de/deutschland-und-welt/tv-klassiker-zdf-hitparade-startete-vor-50-jahren-950296",
+      "https://www.fernsehserien.de/die-zdf-hitparade?serie=3961"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Sesamstraße",
+     "q": "Welche zwei Freunde teilen sich in der „Sesamstraße“ eine Wohnung?",
+     "opts": [
+      "Max und Moritz",
+      "Tom und Jerry",
+      "Plisch und Plum",
+      "Ernie und Bert"
+     ],
+     "answer": 3,
+     "fact": "Die deutsche „Sesamstraße“ startete im Januar 1973. Das amerikanische Vorbild lief seit 1969.",
+     "visual": {
+      "type": "number",
+      "v": 1973,
+      "anim": "none",
+      "plain": true,
+      "label": "in Deutschland"
+     },
+     "sources": [
+      "https://www.deutsche-kinemathek.de/de/besuch/ausstellungen/40-jahre-sesamstrasse",
+      "https://www.planet-wissen.de/kultur/theater/geschichte_des_figurentheaters/sesamstrasse-kinder-sendung-100.html",
+      "https://www.berliner-zeitung.de/article/ernie-und-bert-wohnen-und-baden-zusammen-und-sind-trotzdem-nicht-schwul-395516"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Augsburger Puppenkiste",
+     "q": "Wie heißt die Lokomotive von Lukas dem Lokomotivführer in der Augsburger Puppenkiste?",
+     "opts": [
+      "Emma",
+      "Berta",
+      "Frieda",
+      "Paula"
+     ],
+     "answer": 0,
+     "fact": "Das Meer rund um Lummerland bestand in der Puppenkiste aus Plastikfolie. Das Theater gibt es seit 1948.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚂"
+     },
+     "sources": [
+      "https://www.fernsehserien.de/jim-knopf-und-lukas-der-lokomotivfuehrer-1976",
+      "https://www.stuttgarter-zeitung.de/kultur/urmel-jim-knopf-und-co-die-7-ulkigsten-figuren-der-augsburger-puppenkiste-79025021.html",
+      "https://web.de/magazine/reise/augsburger-puppenkiste-31992944"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Bonanza",
+     "q": "Wie heißt die Ranch der Familie Cartwright in der Westernserie „Bonanza“?",
+     "opts": [
+      "Santa Fe",
+      "El Dorado",
+      "Rio Bravo",
+      "Ponderosa"
+     ],
+     "answer": 3,
+     "fact": "„Bonanza“ lief ab 1959 und gilt als erster Western, der in Farbe gesendet wurde. Vater Ben Cartwright hatte drei Söhne.",
+     "visual": {
+      "type": "emoji",
+      "v": "🤠"
+     },
+     "sources": [
+      "https://www.britannica.com/topic/Bonanza",
+      "https://www.fernsehserien.de/bonanza",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/bonanza-becomes-american-television-classic",
+      "https://www.tvinsider.com/1105048/bonanza-tv-trivia-history/"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Wetten, dass..?",
+     "q": "Wer moderierte 1981 die erste Ausgabe von „Wetten, dass..?“?",
+     "opts": [
+      "Thomas Gottschalk",
+      "Frank Elstner",
+      "Wolfgang Lippert",
+      "Joachim Fuchsberger"
+     ],
+     "answer": 1,
+     "fact": "Elstner hatte die Idee zur Show selbst. Die erste Sendung kam am 14. Februar 1981 aus Düsseldorf.",
+     "visual": {
+      "type": "number",
+      "v": 1981,
+      "anim": "none",
+      "plain": true,
+      "label": "erste Sendung"
+     },
+     "sources": [
+      "https://www.zdfheute.de/panorama/wetten-dass-frank-elstner-100.html",
+      "https://www.fernsehserien.de/wetten-dass",
+      "https://www.t-online.de/unterhaltung/tv/id_89467030/wetten-stars-skandale-legendaerer-show-klassiker-40-jahre-wetten-dass-.html"
+     ],
+     "say_q": "Wer moderierte neunzehnhunderteinundachtzig die erste Ausgabe von Wetten, dass?"
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Dallas",
+     "q": "Wie heißt der Bösewicht der Serie „Dallas“, gespielt von Larry Hagman?",
+     "opts": [
+      "Bobby Ewing",
+      "Cliff Barnes",
+      "J. R. Ewing",
+      "Blake Carrington"
+     ],
+     "answer": 2,
+     "fact": "In „Dallas“ dreht sich alles um die Ölfamilie Ewing auf der Southfork Ranch. In Deutschland lief die Serie ab 1981.",
+     "visual": {
+      "type": "emoji",
+      "v": "💰"
+     },
+     "sources": [
+      "https://www.evangelisch.de/inhalte/105406/29-06-2011",
+      "https://www.volksstimme.de/kultur/40-jahre-dallas-im-deutschen-fernsehen-3197165",
+      "https://www.britannica.com/EBchecked/topic/1033204/Dallas"
+     ],
+     "say_opts": [
+      null,
+      null,
+      "Dschäi Ar Juing",
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Kenner",
+   "level": 3,
+   "say": "Runde drei. Für Kenner.",
+   "questions": [
+    {
+     "cat": "Kultur",
+     "thema": "Derrick",
+     "q": "Wie heißt der Assistent von Oberinspektor Derrick mit Vornamen?",
+     "opts": [
+      "Fritz",
+      "Harry",
+      "Erwin",
+      "Walter"
+     ],
+     "answer": 1,
+     "fact": "Fritz Wepper spielte Harry Klein. Der berühmte Satz „Harry, hol schon mal den Wagen“ fiel so in der Serie nie.",
+     "visual": {
+      "type": "number",
+      "v": 281,
+      "label": "Folgen"
+     },
+     "sources": [
+      "https://www.fernsehserien.de/derrick",
+      "https://www.blick.ch/people-tv/tv/der-deutsche-schauspieler-fritz-wepper-ist-82-jaehrig-gestorben-dank-derrick-zur-tv-ikone-geworden-id19523692.html",
+      "https://www.tt.com/artikel/30867019/vor-25-jahren-der-letzte-fall-von-oberinspektor-derrick"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Am laufenden Band",
+     "q": "Wer moderierte in den 70er-Jahren die Show „Am laufenden Band“?",
+     "opts": [
+      "Peter Alexander",
+      "Harald Juhnke",
+      "Michael Schanze",
+      "Rudi Carrell"
+     ],
+     "answer": 3,
+     "fact": "Am Schluss zogen Preise auf einem Fließband vorbei. Was sich der Sieger davon merken konnte, durfte er behalten.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎁"
+     },
+     "sources": [
+      "https://www.fernsehserien.de/am-laufenden-band",
+      "https://www.t-online.de/unterhaltung/tv/id_69126646/40-jahre-am-laufenden-band-.html"
+     ],
+     "say_q": "Wer moderierte in den Siebzigerjahren die Show Am laufenden Band?"
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Loriot",
+     "q": "Welcher Humorist schuf den Hund Wum aus der Sendung „Der große Preis“?",
+     "opts": [
+      "Loriot",
+      "Heinz Erhardt",
+      "Otto Waalkes",
+      "Dieter Hallervorden"
+     ],
+     "answer": 0,
+     "fact": "Loriot hieß eigentlich Vicco von Bülow. Sein Künstlername ist das französische Wort für den Pirol, das Wappentier der Familie.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐶"
+     },
+     "sources": [
+      "https://www.deutsche-biographie.de/dbo095174.html",
+      "https://www.evangelisch.de/inhalte/223063/12-11-2023/vor-100-jahren-geboren-loriot-inbegriff-des-feinsinnigen-humoristen",
+      "https://www.fernsehserien.de/der-grosse-preis"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Raumpatrouille Orion",
+     "q": "Welches Haushaltsgerät gehörte in „Raumpatrouille Orion“ zum Steuerpult?",
+     "opts": [
+      "Ein Toaster",
+      "Ein Staubsauger",
+      "Ein Bügeleisen",
+      "Ein Handmixer"
+     ],
+     "answer": 2,
+     "fact": "Die Serie lief 1966 in nur sieben Folgen und in Schwarz-Weiß. Vieles in der Kulisse stammte aus dem Haushalt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚀"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/kultur/medien/fernsehgeschichte_in_deutschland/pwiewissensfrage672.html",
+      "https://www.fernsehserien.de/raumpatrouille",
+      "https://www.kino.de/serie/raumpatrouille-orion-1966/"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Einer wird gewinnen",
+     "q": "Wer moderierte die Quizshow „Einer wird gewinnen“, kurz „EWG“?",
+     "opts": [
+      "Wim Thoelke",
+      "Lou van Burg",
+      "Vico Torriani",
+      "Hans-Joachim Kulenkampff"
+     ],
+     "answer": 3,
+     "fact": "Acht Kandidaten aus acht Ländern traten an. Am Ende brachte Butler Martin dem Moderator den Mantel.",
+     "visual": {
+      "type": "number",
+      "v": 8,
+      "label": "Kandidaten"
+     },
+     "sources": [
+      "https://www.fernsehserien.de/einer-wird-gewinnen",
+      "https://www.prisma.de/news/stars/Hans-Joachim-Kulenkampff-waere-heute-100-geworden,29599402",
+      "https://www.nau.ch/people/welt/conferencier-der-brd-kuli-wurde-100-65914662"
+     ],
+     "say_q": "Wer moderierte die Quiz-Show Einer wird gewinnen, kurz E W G?"
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Lindenstraße",
+     "q": "In welcher Stadt spielt die Fernsehserie „Lindenstraße“?",
+     "opts": [
+      "München",
+      "Köln",
+      "Stuttgart",
+      "Düsseldorf"
+     ],
+     "answer": 0,
+     "fact": "Gedreht wurde die „Lindenstraße“ allerdings in Köln. Die Serie lief vom 8. Dezember 1985 bis März 2020.",
+     "visual": {
+      "type": "number",
+      "v": 1758,
+      "label": "Folgen"
+     },
+     "sources": [
+      "https://www.bpb.de/system/files/dokument_pdf/PuF_FS_34_Lindenstrasse.pdf",
+      "https://www.abendzeitung-muenchen.de/kultur/ende-einer-tv-aera-zum-letzten-mal-lindenstrasse-art-608332",
+      "https://www.evangelisch.de/inhalte/167726/27-03-2020/letzte-folge-der-lindenstrasse-wird-ausgestrahlt"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Der blaue Bock",
+     "q": "Welches Getränk wurde in der Sendung „Zum Blauen Bock“ ausgeschenkt?",
+     "opts": [
+      "Bier",
+      "Weißwein",
+      "Apfelwein",
+      "Kräuterlikör"
+     ],
+     "answer": 2,
+     "fact": "Die Gäste der Sendung bekamen einen Bembel geschenkt. So heißt der Krug für den Apfelwein.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍎"
+     },
+     "sources": [
+      "https://www.hessenschau.de/kultur/zum-blauen-bock-100-geburtstag-von-kult-moderator-heinz-schenk--v1,heinz-schenk-geburtstag-100.html",
+      "https://www.fernsehserien.de/zum-blauen-bock",
+      "https://hessen.museum-digital.de/pdf/object/111944.pdf?lang=de"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du geschafft?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Weiter so",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Gut dabei",
+    "sub": "Vieles ist noch da",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "TV-Kenner",
+    "sub": "Stark erinnert",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Fernseh-Ass",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du geschafft?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: gut dabei. Sechzehn bis zwanzig: Fernseh-Kenner. Und ab einundzwanzig bist du ein Fernseh-Ass.",
+   "Schreib dein Ergebnis in die Kommentare, und welche Sendung von früher du am liebsten gesehen hast.",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-07",
+  "by": "drei Rechercheläufe (je Frage mindestens zwei geöffnete Quellen) und ein getrennter Prüflauf ohne Kenntnis der Entstehung",
+  "changed": [
+   1,
+   4,
+   5,
+   8,
+   9,
+   14,
+   19,
+   20,
+   21,
+   23
+  ]
+ },
+ "desc_intro": "Weißt du es noch? 23 Fragen zum Fernsehen von früher – von Sandmännchen und Tagesschau über Dalli Dalli und Bonanza bis Derrick und Lindenstraße. Ein Quiz zum Mitraten und als Gedächtnistraining: Pro Frage hast du 7 Sekunden Zeit, und zu jeder Antwort gibt es eine kurze Erklärung – Allgemeinwissen aus der Fernsehzeit von früher.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#FernsehenVonFrüher"
+ ],
+ "tags": [
+  "Quiz",
+  "Quiz deutsch",
+  "Fernsehen von früher",
+  "Fernsehquiz",
+  "Weißt du es noch",
+  "Allgemeinwissen Quiz",
+  "Gedächtnistraining",
+  "Quiz mit Antworten",
+  "Quiz für Senioren",
+  "Nostalgie Quiz",
+  "Kultserien",
+  "früher"
+ ]
+}
