@@ -1,0 +1,705 @@
+{
+ "id": "qz_022",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Tier-Quiz: Wie gut kennst du unsere heimischen Tiere?",
+ "theme": "Tiere bei uns: heimische Tiere in Garten, Hof und Wald",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Tier-Quiz",
+  "hook": [
+   "Wie gut kennst du unsere Tiere?",
+   "Fünf Fragen zu Tieren bei uns."
+  ],
+  "titel": [
+   "Kennst du unsere heimischen Tiere? 5 schnelle Fragen",
+   "Tiere in Garten und Wald: Wie viele von 5 weißt du?",
+   "Tier-Quiz in einer Minute: Schaffst du alle 5 Fragen?"
+  ],
+  "fragen": [
+   [
+    1,
+    8,
+    13,
+    14,
+    21
+   ],
+   [
+    4,
+    6,
+    11,
+    17,
+    22
+   ]
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wie gut kennst du <em>unsere Tiere</em>?",
+  "headline": "Tier-Quiz",
+  "sub": "Quiz um Fünf · Folge 22",
+  "bullets": [
+   {
+    "ic": "🦔",
+    "t": "23 Fragen",
+    "s": "Garten, Hof und Wald"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jeder Antwort"
+   }
+  ],
+  "say": [
+   "Wie gut kennst du unsere Tiere?",
+   "Dreiundzwanzig Fragen, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Im Garten",
+   "level": 1,
+   "say": "Runde eins. Im Garten.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – auf den Hof und ans Wasser.",
+   "questions": [
+    {
+     "cat": "Natur",
+     "thema": "Maulwurf",
+     "q": "Welches Tier wirft im Garten kleine Erdhügel auf?",
+     "opts": [
+      "Maulwurf",
+      "Igel",
+      "Marder",
+      "Siebenschläfer"
+     ],
+     "answer": 0,
+     "fact": "Der Maulwurf sieht kaum etwas. Seine Vorderpfoten sind dafür kräftige Grabschaufeln.",
+     "visual": {
+      "type": "emoji",
+      "v": "🕳️"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/beim-maulwurf-zu-besuch",
+      "https://umweltbundesamt.de/print/70953"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Spatz",
+     "q": "Wie heißt der Spatz mit richtigem Namen?",
+     "opts": [
+      "Hausrotschwanz",
+      "Feldlerche",
+      "Haussperling",
+      "Buchfink"
+     ],
+     "answer": 2,
+     "fact": "Der Haussperling lebt seit Jahrtausenden in der Nähe des Menschen. Gern nimmt er ein Bad im Staub.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐦"
+     },
+     "sources": [
+      "https://www.wien.gv.at/pdf/ma22/sperlinge.pdf",
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/haussperling",
+      "https://www.deutschewildtierstiftung.de/media/pages/presse/8505dddad8-1771509456/20022026_nistkasten-fur-spatzen.pdf"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Amsel",
+     "q": "Welche Farbe hat der Schnabel eines Amselmännchens?",
+     "opts": [
+      "Schwarz",
+      "Gelb-orange",
+      "Rot",
+      "Grau"
+     ],
+     "answer": 1,
+     "fact": "Das Männchen ist schwarz mit gelbem Schnabel, das Weibchen braun. Früher war die Amsel ein scheuer Waldvogel.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎶"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/amsel",
+      "https://www.berchtesgaden.de/nationalpark/tiere/die-amsel"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Eichhörnchen",
+     "q": "Wie nennt man das Nest des Eichhörnchens?",
+     "opts": [
+      "Horst",
+      "Bau",
+      "Sasse",
+      "Kobel"
+     ],
+     "answer": 3,
+     "fact": "Der Kobel ist eine Kugel aus Zweigen, innen weich gepolstert. Meist hat ein Eichhörnchen mehrere davon.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐿️"
+     },
+     "sources": [
+      "https://www.sdw.de/fileadmin/Bundesverband/01_Dateien/Infobl%C3%A4tter/Tierfaltblatt_Eichh%C3%B6rnchen.pdf",
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/das-eichhoernchen-im-portraet"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Wespe",
+     "q": "Woraus bauen Wespen ihr Nest?",
+     "opts": [
+      "Aus Wachs",
+      "Aus zerkautem Holz",
+      "Aus Harz",
+      "Aus Spinnfäden"
+     ],
+     "answer": 1,
+     "fact": "Wespen zerkauen Holzfasern zu einer Art Papier. Ein Wespenstaat lebt nur einen Sommer.",
+     "visual": {
+      "type": "number",
+      "v": 1,
+      "label": "Sommer"
+     },
+     "sources": [
+      "https://www.maerkischer-kreis.de/fileadmin/user_upload/Downloads/FB4/Artenschutz_Wespen_Wissenswertes.pdf",
+      "https://www.adac.de/rund-ums-haus/wohnen/haushalt/wespennest-entfernen/",
+      "https://www.wiesbaden.de/leben-wohnen/umwelt-natur-klima/natur-landschaft/wespen"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Igel",
+     "q": "Wie viele Stacheln trägt ein erwachsener Igel ungefähr?",
+     "opts": [
+      "Rund 6.000",
+      "Rund 600",
+      "Rund 60",
+      "Rund 60.000"
+     ],
+     "answer": 0,
+     "fact": "Meist werden 6.000 bis 8.000 Stacheln genannt. Bei Gefahr rollt sich der Igel zur Kugel ein.",
+     "visual": {
+      "type": "number",
+      "v": 8000,
+      "label": "Stacheln (bis zu)"
+     },
+     "sources": [
+      "https://www.nabu.de/tiere-und-pflanzen/saeugetiere/sonstige-saeugetiere/10302.html",
+      "https://www.anl.bayern.de/projekte/tierelive/doc/003_igel_ges_ba.pdf"
+     ],
+     "say_opts": [
+      "Rund sechstausend",
+      "Rund sechshundert",
+      "Rund sechzig",
+      "Rund sechzigtausend"
+     ],
+     "say_fact": "Meist werden sechstausend bis achttausend Stacheln genannt. Bei Gefahr rollt sich der Igel zur Kugel ein."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Weinbergschnecke",
+     "q": "Womit verschließt die Weinbergschnecke im Winter ihr Haus?",
+     "opts": [
+      "Mit Laub",
+      "Mit Erde",
+      "Mit Moos",
+      "Mit einem Kalkdeckel"
+     ],
+     "answer": 3,
+     "fact": "Den Kalkdeckel bildet die Schnecke selbst aus einem Sekret. Die Art ist in Deutschland geschützt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐌"
+     },
+     "sources": [
+      "https://www.anl.bayern.de/projekte/tierelive/doc/012_schnecken_ges_ba.pdf",
+      "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/nacktschnecken-umweltfreundlich-abwehren",
+      "https://www.ph-weingarten.de/media/9443/download/Information%20zur%20Weinbergschnecke.pdf"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Glühwürmchen",
+     "q": "Was ist ein Glühwürmchen in Wirklichkeit?",
+     "opts": [
+      "Ein Wurm",
+      "Eine Motte",
+      "Ein Käfer",
+      "Eine Fliege"
+     ],
+     "answer": 2,
+     "fact": "Es ist ein Leuchtkäfer. Weil er um den Johannistag am 24. Juni leuchtet, heißt er auch Johanniswürmchen.",
+     "visual": {
+      "type": "number",
+      "v": 24,
+      "suffix": ".",
+      "label": "Juni",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.oekotest.de/freizeit-technik/warum-sie-gluehwuermchen-in-den-garten-locken-und-schuetzen-sollten_15601_1.html",
+      "https://www.travelbook.de/natur/tiere/wo-und-wann-gluehwuermchen-deutschland"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Auf dem Hof und am Wasser",
+   "level": 2,
+   "say": "Runde zwei. Auf dem Hof und am Wasser.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt geht es in den Wald.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Zum Schluss geht es in den Wald.",
+   "questions": [
+    {
+     "cat": "Alltag",
+     "thema": "Schaf",
+     "q": "Wie heißt das Wollfett des Schafs, das in vielen Hautcremes steckt?",
+     "opts": [
+      "Glyzerin",
+      "Paraffin",
+      "Lanolin",
+      "Kasein"
+     ],
+     "answer": 2,
+     "fact": "Lanolin wird aus der geschorenen Wolle gewaschen. Dem Schaf hilft es, Nässe abzuhalten.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐑"
+     },
+     "sources": [
+      "https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/wollwachs-natuerlicher-schutz-fuer-die-haut/",
+      "https://www.planet-wissen.de/technik/werkstoffe/wolle/index.html"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Schwalbe",
+     "q": "Welcher Vogel klebt sein Nest aus Lehm außen an Hauswände?",
+     "opts": [
+      "Mehlschwalbe",
+      "Kohlmeise",
+      "Star",
+      "Bachstelze"
+     ],
+     "answer": 0,
+     "fact": "Mehlschwalben bauen außen am Haus, Rauchschwalben drinnen im Stall. Beide galten früher als Glücksbringer.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏠"
+     },
+     "sources": [
+      "https://www.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/schwalbenfreundliches-haus/22148.html",
+      "https://www.oekotest.de/bauen-wohnen/schwalbennest-am-haus-was-sie-als-hausbesitzer-wissen-muessen_15806_1.html",
+      "https://sachsen-anhalt.nabu.de/imperia/md/content/sachsen-anhalt/schwalben-flyer_sachsen-anhalt.pdf"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Storch",
+     "q": "Wie begrüßen sich Störche am Nest?",
+     "opts": [
+      "Mit lautem Gesang",
+      "Mit schrillen Pfiffen",
+      "Mit Flügelschlagen",
+      "Mit Schnabelklappern"
+     ],
+     "answer": 3,
+     "fact": "Störche haben kaum Stimme, deshalb klappern sie. Im Spätsommer ziehen viele bis zu 10.000 Kilometer nach Afrika.",
+     "visual": {
+      "type": "number",
+      "v": 10000,
+      "suffix": " km",
+      "label": "Zugweg (bis zu)"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/natur/voegel/stoerche/pwiewissensfragen122.html",
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/weissstorch",
+      "https://www.bundesumweltministerium.de/kids/wissen/herbst-spezial/zugvoegel-in-deutschland"
+     ],
+     "say_fact": "Störche haben kaum Stimme, deshalb klappern sie. Im Spätsommer ziehen viele bis zu zehntausend Kilometer nach Afrika."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Huhn",
+     "q": "Wie lange brütet eine Henne, bis die Küken schlüpfen?",
+     "opts": [
+      "Etwa 10 Tage",
+      "Etwa 21 Tage",
+      "Etwa 40 Tage",
+      "Etwa 60 Tage"
+     ],
+     "answer": 1,
+     "fact": "Nach rund drei Wochen schlüpfen die Küken. Die Henne wendet die Eier dabei regelmäßig.",
+     "visual": {
+      "type": "number",
+      "v": 21,
+      "label": "Tage"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/natur/haustiere/huehner/die-glucke-100.html",
+      "https://www.anl.bayern.de/projekte/tierelive/doc/13_huehner_a3.pdf",
+      "https://static.klett.de/projekte/natura_nrw/SB-Auszug-Haushuhn.pdf"
+     ],
+     "say_opts": [
+      "Etwa zehn Tage",
+      "Etwa einundzwanzig Tage",
+      "Etwa vierzig Tage",
+      "Etwa sechzig Tage"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Kaninchen",
+     "q": "Wie kommen junge Kaninchen zur Welt?",
+     "opts": [
+      "Nackt und blind",
+      "Mit dichtem Fell",
+      "Mit offenen Augen",
+      "Sofort lauffähig"
+     ],
+     "answer": 0,
+     "fact": "Kaninchen werden nackt und blind im Nest geboren. Junge Feldhasen haben dagegen schon Fell und offene Augen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐇"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/natur/haustiere/hasen_und_kaninchen/feldhase-in-deutschland-100.html",
+      "https://naturschutzbund.at/files/projekte_aktionen/Mensch&Natur/HaseKaninchenFactsheet.pdf",
+      "https://www.wissen.de/feldhasen-die-echten-vorbilder-des-osterhasen"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Ente",
+     "q": "Wie heißt die männliche Ente?",
+     "opts": [
+      "Ganter",
+      "Keiler",
+      "Erpel",
+      "Bock"
+     ],
+     "answer": 2,
+     "fact": "Der Erpel der Stockente trägt im Prachtkleid einen grün schimmernden Kopf. Das Weibchen ist braun getarnt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🦆"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Erpel",
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/stockente",
+      "https://www.planet-wissen.de/natur/voegel/entenvoegel/pwiediestockente100.html"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Libelle",
+     "q": "Wo wachsen die Larven der Libellen heran?",
+     "opts": [
+      "In morschem Holz",
+      "Im Wasser",
+      "In der Erde",
+      "Auf Blättern"
+     ],
+     "answer": 1,
+     "fact": "Libellenlarven leben im Wasser, manche Arten mehrere Jahre. Libellen gab es schon vor rund 300 Millionen Jahren.",
+     "visual": {
+      "type": "number",
+      "v": 300,
+      "suffix": " Mio.",
+      "label": "Jahre alt"
+     },
+     "sources": [
+      "https://www.spektrum.de/news/libellen-perfekte-flieger-mit-unsicherer-zukunft/2052804",
+      "https://www.wwf.at/wwf-referat_libellen"
+     ],
+     "say_fact": "Libellenlarven leben im Wasser, manche Arten mehrere Jahre. Libellen gab es schon vor rund dreihundert Millionen Jahren."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Erdkröte",
+     "q": "Wohin wandern Erdkröten jedes Frühjahr?",
+     "opts": [
+      "In höhere Lagen",
+      "In trockene Wälder",
+      "Auf sonnige Wiesen",
+      "Zu ihrem Laichgewässer"
+     ],
+     "answer": 3,
+     "fact": "Erdkröten laichen meist in dem Gewässer, in dem sie selbst geschlüpft sind. An Straßen helfen Krötenzäune.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐸"
+     },
+     "sources": [
+      "https://www.bodensee-stiftung.org/wp-content/uploads/Steckbrief_Kroeten.pdf",
+      "https://www.nabu.de/natur-und-artenwissen/amphibien-und-reptilien/portraets-amphibien-und-reptilien/die-erdkroete",
+      "https://dght.de/wp-content/uploads/2026/06/2012-Erdkroete_Broschuere.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Im Wald",
+   "level": 3,
+   "say": "Runde drei. Im Wald.",
+   "questions": [
+    {
+     "cat": "Natur",
+     "thema": "Wildschwein",
+     "q": "Wie nennt man junge Wildschweine?",
+     "opts": [
+      "Kitze",
+      "Frischlinge",
+      "Welpen",
+      "Lämmer"
+     ],
+     "answer": 1,
+     "fact": "Frischlinge tragen helle Streifen als Tarnung. Nach etwa drei Monaten verblassen die Streifen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐗"
+     },
+     "sources": [
+      "https://www.nabu.de/tiere-und-pflanzen/saeugetiere/sonstige-saeugetiere/28522.html",
+      "https://www.lwf.bayern.de/mam/cms04/service/dateien/a35_schwarzwild_in_bayern.pdf",
+      "https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Kultur-Freizeit-Meldungen-bis-2020/Neugierige-Frischlinge-erkunden-das-Wisentgehege",
+      "https://www.zh.ch/mcs3redirect/4-118243015158-cx96R4dTbBJFMnQlNoeyrqgm1Bc="
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Rothirsch",
+     "q": "Wie heißt die Paarungszeit der Hirsche im Herbst?",
+     "opts": [
+      "Balz",
+      "Ranz",
+      "Mauser",
+      "Brunft"
+     ],
+     "answer": 3,
+     "fact": "In der Brunft röhren die Hirsche weithin hörbar. Ihr Geweih werfen sie jedes Jahr ab, und es wächst neu.",
+     "visual": {
+      "type": "emoji",
+      "v": "🦌"
+     },
+     "sources": [
+      "https://www.waldwissen.net/de/lebensraum-wald/wald-und-wild/wildoekologie/der-rothirsch-cervus-elaphus",
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/der-rothirsch-ist-wildtier-des-jahres-2026"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Specht",
+     "q": "Wozu trommelt der Buntspecht im Frühjahr auf Äste und Stämme?",
+     "opts": [
+      "Um sein Revier zu markieren",
+      "Um den Schnabel zu schärfen",
+      "Um Insekten zu betäuben",
+      "Um Regen anzulocken"
+     ],
+     "answer": 0,
+     "fact": "Das Trommeln ersetzt den Gesang: Es markiert das Revier und lockt Partner an.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌳"
+     },
+     "sources": [
+      "https://www.spektrum.de/frage/warum-bekommt-der-specht-beim-haemmern-kein-kopfweh/781937",
+      "https://www.planet-wissen.de/natur/tierwelt/tiere_im_wald/pwie-klopfende-spechte-100.html",
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelwissen-und-verhalten/hoch-in-der-luft-oder-aus-der-vollen-deckung"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Dachs",
+     "q": "Wie heißt der Dachs in der Fabel?",
+     "opts": [
+      "Isegrim",
+      "Adebar",
+      "Grimbart",
+      "Meister Petz"
+     ],
+     "answer": 2,
+     "fact": "Der Dachs lebt in weit verzweigten Bauen. Manche werden über viele Generationen bewohnt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🦡"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/der-dachs",
+      "https://www.berchtesgaden.de/nationalpark/tiere/der-dachs"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Hirschkäfer",
+     "q": "Was ist das „Geweih“ des Hirschkäfers in Wirklichkeit?",
+     "opts": [
+      "Zwei lange Fühler",
+      "Ein Paar Vorderbeine",
+      "Verhärtete Flügel",
+      "Vergrößerte Oberkiefer"
+     ],
+     "answer": 3,
+     "fact": "Nur die Männchen tragen das Geweih. Die Larven fressen bis zu acht Jahre lang morsches Holz.",
+     "visual": {
+      "type": "number",
+      "v": 8,
+      "label": "Jahre als Larve"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/brummender-geweihtraeger-mit-vorliebe-fuer-eichensaft",
+      "https://www.waldwissen.net/de/lebensraum-wald/tiere-im-wald/insekten-wirbellose/lwf-merkblatt-nr-61-hirschkaefer-erkennen-und-schuetzen"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Blindschleiche",
+     "q": "Was ist die Blindschleiche?",
+     "opts": [
+      "Eine Echse ohne Beine",
+      "Eine kleine Schlange",
+      "Ein großer Wurm",
+      "Ein Lurch"
+     ],
+     "answer": 0,
+     "fact": "Die Blindschleiche wird bis zu 50 Zentimeter lang und ist nicht blind. Bei Gefahr wirft sie den Schwanz ab.",
+     "visual": {
+      "type": "number",
+      "v": 50,
+      "suffix": " cm",
+      "label": "Länge (bis zu)"
+     },
+     "sources": [
+      "https://www.nabu.de/tiere-und-pflanzen/amphibien-und-reptilien/reptilien/11331.html",
+      "https://www.waldwissen.net/de/lebensraum-wald/tiere-im-wald/reptilien-amphibien/die-blindschleiche",
+      "https://www.wissen.de/bildwb/sind-blindschleichen-tatsaechlich-blind",
+      "https://dght.de/wp-content/uploads/2026/06/2017-Blindschleiche-Broschuere-1.pdf"
+     ],
+     "say_fact": "Die Blindschleiche wird bis zu fünfzig Zentimeter lang und ist nicht blind. Bei Gefahr wirft sie den Schwanz ab."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Luchs",
+     "q": "Welche ist die größte wild lebende Katze Europas?",
+     "opts": [
+      "Wildkatze",
+      "Luchs",
+      "Ozelot",
+      "Serval"
+     ],
+     "answer": 1,
+     "fact": "Den Luchs erkennt man an Pinselohren und Stummelschwanz. Im Harz wurde er ab 2000 wieder angesiedelt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐈"
+     },
+     "sources": [
+      "https://www.bafu.admin.ch/de/der-luchs-die-groesste-wildkatze-europas",
+      "https://www.lfu.bayern.de/natur/wildtiermanagement_grosse_beutegreifer/luchs/faq_luchs/index.htm",
+      "https://www.planet-wissen.de/natur/wildtiere/raubkatzen/pwiederluchsdiegroessteraubkatzeeuropas100.html"
+     ],
+     "say_fact": "Den Luchs erkennt man an Pinselohren und Stummelschwanz. Im Harz wurde er ab dem Jahr zweitausend wieder angesiedelt."
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du geschafft?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Nächstes Mal mehr",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Tierfreund",
+    "sub": "Gut beobachtet",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "Tierkenner",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Naturprofi",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du geschafft?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: Tierfreund. Sechzehn bis zwanzig: Tierkenner. Und ab einundzwanzig bist du Naturprofi.",
+   "Schreib dein Ergebnis in die Kommentare, und welches Tier du zuletzt im Garten gesehen hast.",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-09",
+  "by": "drei Recherche-Läufe (je Frage mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf nur mit Websuche",
+  "changed": [
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12,
+   13,
+   17,
+   21,
+   22
+  ]
+ },
+ "desc_intro": "Tier-Quiz mit 23 Fragen zu heimischen Tieren in Garten, Hof und Wald – vom Igel bis zum Luchs. Pro Frage hast du 7 Sekunden Zeit, und zu jeder Antwort gibt es eine kurze Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten, allein oder mit der ganzen Familie.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#Tiere"
+ ],
+ "tags": [
+  "Quiz",
+  "Tier-Quiz",
+  "Tierquiz",
+  "heimische Tiere",
+  "Allgemeinwissen Quiz",
+  "Quiz deutsch",
+  "Quizfragen",
+  "Gedächtnistraining",
+  "Quiz mit Antworten",
+  "Tiere Quiz",
+  "Gehirnjogging",
+  "Quiz für Senioren"
+ ]
+}

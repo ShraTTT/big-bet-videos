@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**21 Folgen, 520 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**22 Folgen, 543 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (5 Folgen, 122 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (6 Folgen, 145 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 22 · 2026-12-10 · Tier-Quiz: Wie gut kennst du unsere heimischen Tiere?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Maulwurf | Welches Tier wirft im Garten kleine Erdhügel auf? | Maulwurf |
+| 2 | Spatz | Wie heißt der Spatz mit richtigem Namen? | Haussperling |
+| 3 | Amsel | Welche Farbe hat der Schnabel eines Amselmännchens? | Gelb-orange |
+| 4 | Eichhörnchen | Wie nennt man das Nest des Eichhörnchens? | Kobel |
+| 5 | Wespe | Woraus bauen Wespen ihr Nest? | Aus zerkautem Holz |
+| 6 | Igel | Wie viele Stacheln trägt ein erwachsener Igel ungefähr? | Rund 6.000 |
+| 7 | Weinbergschnecke | Womit verschließt die Weinbergschnecke im Winter ihr Haus? | Mit einem Kalkdeckel |
+| 8 | Glühwürmchen | Was ist ein Glühwürmchen in Wirklichkeit? | Ein Käfer |
+| 9 | Schaf | Wie heißt das Wollfett des Schafs, das in vielen Hautcremes steckt? | Lanolin |
+| 10 | Schwalbe | Welcher Vogel klebt sein Nest aus Lehm außen an Hauswände? | Mehlschwalbe |
+| 11 | Storch | Wie begrüßen sich Störche am Nest? | Mit Schnabelklappern |
+| 12 | Huhn | Wie lange brütet eine Henne, bis die Küken schlüpfen? | Etwa 21 Tage |
+| 13 | Kaninchen | Wie kommen junge Kaninchen zur Welt? | Nackt und blind |
+| 14 | Ente | Wie heißt die männliche Ente? | Erpel |
+| 15 | Libelle | Wo wachsen die Larven der Libellen heran? | Im Wasser |
+| 16 | Erdkröte | Wohin wandern Erdkröten jedes Frühjahr? | Zu ihrem Laichgewässer |
+| 17 | Wildschwein | Wie nennt man junge Wildschweine? | Frischlinge |
+| 18 | Rothirsch | Wie heißt die Paarungszeit der Hirsche im Herbst? | Brunft |
+| 19 | Specht | Wozu trommelt der Buntspecht im Frühjahr auf Äste und Stämme? | Um sein Revier zu markieren |
+| 20 | Dachs | Wie heißt der Dachs in der Fabel? | Grimbart |
+| 21 | Hirschkäfer | Was ist das „Geweih“ des Hirschkäfers in Wirklichkeit? | Vergrößerte Oberkiefer |
+| 22 | Blindschleiche | Was ist die Blindschleiche? | Eine Echse ohne Beine |
+| 23 | Luchs | Welche ist die größte wild lebende Katze Europas? | Luchs |
 
 ## Folge 21 · 2026-12-08 · Weißt du es noch? 23 Fragen zum Fernsehen von früher
 
@@ -329,32 +357,4 @@ Die neuesten 12 Folgen:
 | 21 | Flagge Brasiliens | Welcher Wahlspruch steht auf der Flagge Brasiliens? | Ordnung und Fortschritt |
 | 22 | Karpaten | In welchem Land liegt der größte Teil der Karpaten? | Rumänien |
 | 23 | Himalaya | Was bedeutet der Name „Himalaya“ auf Deutsch? | Heimat des Schnees |
-
-## Folge 10 · 2026-11-23 · Allgemeinwissen-Quiz: 23 Fragen von Katze bis Neutronenstern
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Katze | Wozu dienen einer Katze vor allem ihre Schnurrhaare? | Zum Tasten |
-| 2 | Quadratzahl | Welche dieser Zahlen ist eine Quadratzahl? | 64 |
-| 3 | Yen | In welchem Land bezahlt man mit dem Yen? | Japan |
-| 4 | ICE | Wofür steht bei der Deutschen Bahn die Abkürzung ICE? | Intercity-Express |
-| 5 | Schwein gehabt (Redewendung) | Was bedeutet die Redewendung „Schwein gehabt“? | Glück gehabt |
-| 6 | Wolfgang Amadeus Mozart | In welcher Stadt wurde Wolfgang Amadeus Mozart geboren? | Salzburg |
-| 7 | Der Struwwelpeter | Welche Figur aus dem „Struwwelpeter“ will ihre Suppe nicht essen? | Der Suppenkaspar |
-| 8 | Adern | Wie heißen die Adern, die das Blut zum Herzen zurückführen? | Venen |
-| 9 | Skat | Mit wie vielen Karten wird Skat gespielt? | 32 |
-| 10 | Tanne | Welche Zapfen findet man fast nie als Ganzes auf dem Waldboden? | Tannenzapfen |
-| 11 | Newton | Welche physikalische Größe wird in der Einheit Newton gemessen? | Kraft |
-| 12 | Schloss Sanssouci | Was bedeutet der Name des Potsdamer Schlosses Sanssouci? | Ohne Sorge |
-| 13 | Mikrowelle | Welche Teilchen im Essen bringt eine Mikrowelle vor allem in Bewegung? | Wassermoleküle |
-| 14 | Farbenblindheit | Welche Farben verwechseln Menschen mit der häufigsten Farbsehschwäche? | Rot und Grün |
-| 15 | Maßstab | Eine Karte hat den Maßstab 1:25.000. Welcher Strecke entspricht 1 Zentimeter? | 250 Meter |
-| 16 | Isetta | Welcher Autohersteller baute ab 1955 den Kleinwagen Isetta? | BMW |
-| 17 | Ostsee | Wie viele Staaten grenzen an die Ostsee? | Neun |
-| 18 | Fechten | Welche drei Waffen gibt es im olympischen Fechten? | Florett, Degen, Säbel |
-| 19 | Zither | Welcher Film machte die Zither 1949 weltberühmt? | Der dritte Mann |
-| 20 | Wilhelm Conrad Röntgen | Wie nannte Wilhelm Conrad Röntgen die 1895 von ihm entdeckten Strahlen? | X-Strahlen |
-| 21 | Strichcode | Welches Produkt wurde 1974 als erstes mit Strichcode an einer Kasse gescannt? | Kaugummi |
-| 22 | Aluminium | Welches Metall kommt in der Erdkruste am häufigsten vor? | Aluminium |
-| 23 | Neutronenstern | Wie groß ist der Durchmesser eines Neutronensterns ungefähr? | 20 Kilometer |
 

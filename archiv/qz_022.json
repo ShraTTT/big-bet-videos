@@ -1,0 +1,194 @@
+{
+ "id": "qz_022",
+ "nr": 22,
+ "datum": "2026-12-10",
+ "titel": "Tier-Quiz: Wie gut kennst du unsere heimischen Tiere?",
+ "format": "quiz",
+ "thema": "Tiere bei uns: heimische Tiere in Garten, Hof und Wald",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Natur",
+   "thema": "Maulwurf",
+   "q": "Welches Tier wirft im Garten kleine Erdhügel auf?",
+   "a": "Maulwurf",
+   "fakt": "Der Maulwurf sieht kaum etwas. Seine Vorderpfoten sind dafür kräftige Grabschaufeln."
+  },
+  {
+   "n": 2,
+   "kat": "Natur",
+   "thema": "Spatz",
+   "q": "Wie heißt der Spatz mit richtigem Namen?",
+   "a": "Haussperling",
+   "fakt": "Der Haussperling lebt seit Jahrtausenden in der Nähe des Menschen. Gern nimmt er ein Bad im Staub."
+  },
+  {
+   "n": 3,
+   "kat": "Natur",
+   "thema": "Amsel",
+   "q": "Welche Farbe hat der Schnabel eines Amselmännchens?",
+   "a": "Gelb-orange",
+   "fakt": "Das Männchen ist schwarz mit gelbem Schnabel, das Weibchen braun. Früher war die Amsel ein scheuer Waldvogel."
+  },
+  {
+   "n": 4,
+   "kat": "Natur",
+   "thema": "Eichhörnchen",
+   "q": "Wie nennt man das Nest des Eichhörnchens?",
+   "a": "Kobel",
+   "fakt": "Der Kobel ist eine Kugel aus Zweigen, innen weich gepolstert. Meist hat ein Eichhörnchen mehrere davon."
+  },
+  {
+   "n": 5,
+   "kat": "Natur",
+   "thema": "Wespe",
+   "q": "Woraus bauen Wespen ihr Nest?",
+   "a": "Aus zerkautem Holz",
+   "fakt": "Wespen zerkauen Holzfasern zu einer Art Papier. Ein Wespenstaat lebt nur einen Sommer."
+  },
+  {
+   "n": 6,
+   "kat": "Natur",
+   "thema": "Igel",
+   "q": "Wie viele Stacheln trägt ein erwachsener Igel ungefähr?",
+   "a": "Rund 6.000",
+   "fakt": "Meist werden 6.000 bis 8.000 Stacheln genannt. Bei Gefahr rollt sich der Igel zur Kugel ein."
+  },
+  {
+   "n": 7,
+   "kat": "Natur",
+   "thema": "Weinbergschnecke",
+   "q": "Womit verschließt die Weinbergschnecke im Winter ihr Haus?",
+   "a": "Mit einem Kalkdeckel",
+   "fakt": "Den Kalkdeckel bildet die Schnecke selbst aus einem Sekret. Die Art ist in Deutschland geschützt."
+  },
+  {
+   "n": 8,
+   "kat": "Natur",
+   "thema": "Glühwürmchen",
+   "q": "Was ist ein Glühwürmchen in Wirklichkeit?",
+   "a": "Ein Käfer",
+   "fakt": "Es ist ein Leuchtkäfer. Weil er um den Johannistag am 24. Juni leuchtet, heißt er auch Johanniswürmchen."
+  },
+  {
+   "n": 9,
+   "kat": "Alltag",
+   "thema": "Schaf",
+   "q": "Wie heißt das Wollfett des Schafs, das in vielen Hautcremes steckt?",
+   "a": "Lanolin",
+   "fakt": "Lanolin wird aus der geschorenen Wolle gewaschen. Dem Schaf hilft es, Nässe abzuhalten."
+  },
+  {
+   "n": 10,
+   "kat": "Natur",
+   "thema": "Schwalbe",
+   "q": "Welcher Vogel klebt sein Nest aus Lehm außen an Hauswände?",
+   "a": "Mehlschwalbe",
+   "fakt": "Mehlschwalben bauen außen am Haus, Rauchschwalben drinnen im Stall. Beide galten früher als Glücksbringer."
+  },
+  {
+   "n": 11,
+   "kat": "Natur",
+   "thema": "Storch",
+   "q": "Wie begrüßen sich Störche am Nest?",
+   "a": "Mit Schnabelklappern",
+   "fakt": "Störche haben kaum Stimme, deshalb klappern sie. Im Spätsommer ziehen viele bis zu 10.000 Kilometer nach Afrika."
+  },
+  {
+   "n": 12,
+   "kat": "Natur",
+   "thema": "Huhn",
+   "q": "Wie lange brütet eine Henne, bis die Küken schlüpfen?",
+   "a": "Etwa 21 Tage",
+   "fakt": "Nach rund drei Wochen schlüpfen die Küken. Die Henne wendet die Eier dabei regelmäßig."
+  },
+  {
+   "n": 13,
+   "kat": "Natur",
+   "thema": "Kaninchen",
+   "q": "Wie kommen junge Kaninchen zur Welt?",
+   "a": "Nackt und blind",
+   "fakt": "Kaninchen werden nackt und blind im Nest geboren. Junge Feldhasen haben dagegen schon Fell und offene Augen."
+  },
+  {
+   "n": 14,
+   "kat": "Sprache",
+   "thema": "Ente",
+   "q": "Wie heißt die männliche Ente?",
+   "a": "Erpel",
+   "fakt": "Der Erpel der Stockente trägt im Prachtkleid einen grün schimmernden Kopf. Das Weibchen ist braun getarnt."
+  },
+  {
+   "n": 15,
+   "kat": "Natur",
+   "thema": "Libelle",
+   "q": "Wo wachsen die Larven der Libellen heran?",
+   "a": "Im Wasser",
+   "fakt": "Libellenlarven leben im Wasser, manche Arten mehrere Jahre. Libellen gab es schon vor rund 300 Millionen Jahren."
+  },
+  {
+   "n": 16,
+   "kat": "Natur",
+   "thema": "Erdkröte",
+   "q": "Wohin wandern Erdkröten jedes Frühjahr?",
+   "a": "Zu ihrem Laichgewässer",
+   "fakt": "Erdkröten laichen meist in dem Gewässer, in dem sie selbst geschlüpft sind. An Straßen helfen Krötenzäune."
+  },
+  {
+   "n": 17,
+   "kat": "Natur",
+   "thema": "Wildschwein",
+   "q": "Wie nennt man junge Wildschweine?",
+   "a": "Frischlinge",
+   "fakt": "Frischlinge tragen helle Streifen als Tarnung. Nach etwa drei Monaten verblassen die Streifen."
+  },
+  {
+   "n": 18,
+   "kat": "Natur",
+   "thema": "Rothirsch",
+   "q": "Wie heißt die Paarungszeit der Hirsche im Herbst?",
+   "a": "Brunft",
+   "fakt": "In der Brunft röhren die Hirsche weithin hörbar. Ihr Geweih werfen sie jedes Jahr ab, und es wächst neu."
+  },
+  {
+   "n": 19,
+   "kat": "Natur",
+   "thema": "Specht",
+   "q": "Wozu trommelt der Buntspecht im Frühjahr auf Äste und Stämme?",
+   "a": "Um sein Revier zu markieren",
+   "fakt": "Das Trommeln ersetzt den Gesang: Es markiert das Revier und lockt Partner an."
+  },
+  {
+   "n": 20,
+   "kat": "Kultur",
+   "thema": "Dachs",
+   "q": "Wie heißt der Dachs in der Fabel?",
+   "a": "Grimbart",
+   "fakt": "Der Dachs lebt in weit verzweigten Bauen. Manche werden über viele Generationen bewohnt."
+  },
+  {
+   "n": 21,
+   "kat": "Natur",
+   "thema": "Hirschkäfer",
+   "q": "Was ist das „Geweih“ des Hirschkäfers in Wirklichkeit?",
+   "a": "Vergrößerte Oberkiefer",
+   "fakt": "Nur die Männchen tragen das Geweih. Die Larven fressen bis zu acht Jahre lang morsches Holz."
+  },
+  {
+   "n": 22,
+   "kat": "Natur",
+   "thema": "Blindschleiche",
+   "q": "Was ist die Blindschleiche?",
+   "a": "Eine Echse ohne Beine",
+   "fakt": "Die Blindschleiche wird bis zu 50 Zentimeter lang und ist nicht blind. Bei Gefahr wirft sie den Schwanz ab."
+  },
+  {
+   "n": 23,
+   "kat": "Natur",
+   "thema": "Luchs",
+   "q": "Welche ist die größte wild lebende Katze Europas?",
+   "a": "Luchs",
+   "fakt": "Den Luchs erkennt man an Pinselohren und Stummelschwanz. Im Harz wurde er ab 2000 wieder angesiedelt."
+  }
+ ]
+}
