@@ -1,0 +1,250 @@
+{
+ "id": "qz_023",
+ "nr": 23,
+ "datum": "2026-12-12",
+ "titel": "Wahr oder falsch? So war das früher – 30 Behauptungen",
+ "format": "wahr_falsch",
+ "thema": "Wahr oder falsch – So war das früher (Alltag, Schule, Technik von früher)",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Technik",
+   "thema": "Wählscheibe",
+   "q": "Beim Telefon mit Wählscheibe dauerte das Wählen der Null am längsten.",
+   "a": "wahr",
+   "fakt": "Die Null lag am Ende der Scheibe und schickte zehn Stromstöße in die Leitung. Die Eins brauchte nur einen."
+  },
+  {
+   "n": 2,
+   "kat": "Kultur",
+   "thema": "Schlaghose",
+   "q": "Eine Schlaghose ist am Knöchel besonders eng geschnitten.",
+   "a": "falsch",
+   "fakt": "Schlaghosen werden vom Knie abwärts immer weiter. In den 70er-Jahren trugen sie Frauen wie Männer."
+  },
+  {
+   "n": 3,
+   "kat": "Alltag",
+   "thema": "Schiefertafel",
+   "q": "Auf der Schiefertafel schrieben Schulkinder früher mit einem Griffel.",
+   "a": "wahr",
+   "fakt": "Gelöscht wurde mit Schwamm und Lappen. Beides hing oft an einer Schnur am Rahmen der Tafel."
+  },
+  {
+   "n": 4,
+   "kat": "Technik",
+   "thema": "VW Käfer",
+   "q": "Beim VW Käfer sitzt der Motor hinten.",
+   "a": "wahr",
+   "fakt": "Der Kofferraum des Käfers liegt deshalb vorn. Gekühlt wird der Motor mit Luft statt mit Wasser."
+  },
+  {
+   "n": 5,
+   "kat": "Musik",
+   "thema": "Schallplatte",
+   "q": "Eine Langspielplatte dreht sich schneller als eine Single.",
+   "a": "falsch",
+   "fakt": "Die Single dreht sich 45-mal in der Minute, die Langspielplatte nur gut 33-mal."
+  },
+  {
+   "n": 6,
+   "kat": "Geschichte",
+   "thema": "Lohntüte",
+   "q": "Früher bekamen viele Arbeiter ihren Lohn bar in einer Papiertüte.",
+   "a": "wahr",
+   "fakt": "Die Lohntüte gab es oft jede Woche. Ab Ende der 50er-Jahre löste das Girokonto sie nach und nach ab."
+  },
+  {
+   "n": 7,
+   "kat": "Alltag",
+   "thema": "Tante-Emma-Laden",
+   "q": "Im Tante-Emma-Laden nahm man sich die Ware selbst aus dem Regal.",
+   "a": "falsch",
+   "fakt": "Im Tante-Emma-Laden wurde man an der Theke bedient. Selbstbedienung setzte sich erst ab den 50er-Jahren durch."
+  },
+  {
+   "n": 8,
+   "kat": "Erdkunde",
+   "thema": "Chemnitz",
+   "q": "Chemnitz hieß zu DDR-Zeiten Karl-Marx-Stadt.",
+   "a": "wahr",
+   "fakt": "Den Namen trug die Stadt von 1953 bis 1990. In einer Abstimmung wollten gut drei Viertel den alten zurück."
+  },
+  {
+   "n": 9,
+   "kat": "Alltag",
+   "thema": "Waschbrett",
+   "q": "Auf dem Waschbrett wurde die Wäsche früher von Hand sauber gerieben.",
+   "a": "wahr",
+   "fakt": "Später machte das Waschbrett Musik: In Skiffle- und Jazzbands dient es als Rhythmusinstrument."
+  },
+  {
+   "n": 10,
+   "kat": "Technik",
+   "thema": "Game Boy",
+   "q": "Der erste Game Boy hatte einen Farbbildschirm.",
+   "a": "falsch",
+   "fakt": "Sein Bild zeigte nur Grautöne auf grünlichem Grund. Farbe brachte erst der Game Boy Color im Jahr 1998."
+  },
+  {
+   "n": 11,
+   "kat": "Alltag",
+   "thema": "Telefonzelle",
+   "q": "Die Telefonzellen der Bundespost waren jahrzehntelang gelb.",
+   "a": "wahr",
+   "fakt": "Gelb blieben sie bis in die 90er-Jahre. Dann stellte die Telekom auf Weiß, Grau und Magenta um."
+  },
+  {
+   "n": 12,
+   "kat": "Technik",
+   "thema": "Kassettenrekorder",
+   "q": "Die Musikkassette wurde von der Firma Philips entwickelt.",
+   "a": "wahr",
+   "fakt": "Philips stellte sie 1963 auf der Funkausstellung in Berlin vor – zusammen mit einem kleinen Rekorder."
+  },
+  {
+   "n": 13,
+   "kat": "Sprache",
+   "thema": "Henkelmann",
+   "q": "Ein Henkelmann war früher der Gehilfe des Kohlenhändlers.",
+   "a": "falsch",
+   "fakt": "Der Henkelmann ist ein Blechgefäß mit Tragebügel. Darin nahmen Arbeiter ihr Mittagessen mit zur Schicht."
+  },
+  {
+   "n": 14,
+   "kat": "Technik",
+   "thema": "VW Bulli",
+   "q": "Der VW Bulli kam erst in den 70er-Jahren auf den Markt.",
+   "a": "falsch",
+   "fakt": "Der erste Bulli lief schon 1950 in Wolfsburg vom Band. Er war nach dem Käfer die zweite Modellreihe von VW."
+  },
+  {
+   "n": 15,
+   "kat": "Kultur",
+   "thema": "Prilblume",
+   "q": "Die Prilblumen waren Aufkleber von Spülmittelflaschen.",
+   "a": "wahr",
+   "fakt": "In den 70er-Jahren klebten die bunten Blumen auf den Pril-Flaschen. Bald zierten sie Kacheln und Türrahmen."
+  },
+  {
+   "n": 16,
+   "kat": "Sprache",
+   "thema": "Sütterlinschrift",
+   "q": "Die Sütterlinschrift ist nach einer Stadt in Bayern benannt.",
+   "a": "falsch",
+   "fakt": "Sie heißt nach dem Grafiker Ludwig Sütterlin. Er entwarf die Schulschrift für preußische Schulen."
+  },
+  {
+   "n": 17,
+   "kat": "Geschichte",
+   "thema": "Sicherheitsgurt",
+   "q": "Die Anschnallpflicht im Auto gilt in der Bundesrepublik seit den 50er-Jahren.",
+   "a": "falsch",
+   "fakt": "Die Gurtpflicht kam erst 1976, zunächst nur für die Vordersitze. Ein Bußgeld gibt es seit 1984."
+  },
+  {
+   "n": 18,
+   "kat": "Sport",
+   "thema": "Bundesjugendspiele",
+   "q": "Die Bundesjugendspiele gibt es schon seit den 50er-Jahren.",
+   "a": "wahr",
+   "fakt": "Die ersten Bundesjugendspiele fanden 1951 statt. Bekannt sind vor allem die Sieger- und Ehrenurkunden."
+  },
+  {
+   "n": 19,
+   "kat": "Mathematik",
+   "thema": "Rechenschieber",
+   "q": "Ein Rechenschieber ist ein Rahmen mit verschiebbaren Holzkugeln.",
+   "a": "falsch",
+   "fakt": "Der Rahmen mit Kugeln ist der Abakus. Der Rechenschieber ist ein Stab mit Skalen und verschiebbarer Zunge."
+  },
+  {
+   "n": 20,
+   "kat": "Alltag",
+   "thema": "Telegramm",
+   "q": "Bei einem Telegramm richtete sich der Preis früher nach der Zahl der Wörter.",
+   "a": "wahr",
+   "fakt": "Deshalb schrieb man im knappen Telegrammstil. Ende 2022 stellte die Deutsche Post das Telegramm ein."
+  },
+  {
+   "n": 21,
+   "kat": "Technik",
+   "thema": "Messerschmitt Kabinenroller",
+   "q": "Im Messerschmitt Kabinenroller saßen Fahrer und Beifahrer hintereinander.",
+   "a": "wahr",
+   "fakt": "Der KR 200 hatte drei Räder. Zum Einsteigen klappte man die Haube aus Plexiglas zur Seite."
+  },
+  {
+   "n": 22,
+   "kat": "Technik",
+   "thema": "Choke",
+   "q": "Mit dem Choke stellte man im Auto früher die Heizung ein.",
+   "a": "falsch",
+   "fakt": "Der Choke half beim Kaltstart. Er drosselte die Luftzufuhr, so wurde das Gemisch fetter."
+  },
+  {
+   "n": 23,
+   "kat": "Sprache",
+   "thema": "Kolonialwarenladen",
+   "q": "Im Namen Edeka steckt das alte Wort „Kolonialwaren“.",
+   "a": "wahr",
+   "fakt": "Edeka kommt von E. d. K.: Einkaufsgenossenschaft der Kolonialwarenhändler. Gemeint waren Waren aus Übersee."
+  },
+  {
+   "n": 24,
+   "kat": "Geschichte",
+   "thema": "Trabant",
+   "q": "Die Karosserie des Trabant bestand aus gepresster Pappe.",
+   "a": "falsch",
+   "fakt": "Die Außenhaut war aus Duroplast, einem Kunststoff aus Baumwolle und Harz. Spitzname: „Rennpappe“."
+  },
+  {
+   "n": 25,
+   "kat": "Kultur",
+   "thema": "Autokino",
+   "q": "Das erste Autokino in Deutschland eröffnete schon in den 30er-Jahren.",
+   "a": "falsch",
+   "fakt": "Das erste deutsche Autokino eröffnete 1960 in Gravenbruch in Hessen. Es spielt bis heute."
+  },
+  {
+   "n": 26,
+   "kat": "Technik",
+   "thema": "Trans-Europ-Express",
+   "q": "Der Trans-Europ-Express startete 1957 ausschließlich mit Wagen der ersten Klasse.",
+   "a": "wahr",
+   "fakt": "Für die TEE-Züge brauchte man einen Zuschlag. Sie waren vor allem für Geschäftsreisende gedacht."
+  },
+  {
+   "n": 27,
+   "kat": "Kultur",
+   "thema": "Lavalampe",
+   "q": "Die Lavalampe wurde in den 60er-Jahren in England erfunden.",
+   "a": "wahr",
+   "fakt": "Der Brite Edward Craven Walker brachte sie 1963 heraus. In der Lampe steigt erwärmtes Wachs auf."
+  },
+  {
+   "n": 28,
+   "kat": "Sprache",
+   "thema": "Groschen",
+   "q": "Als „Groschen“ bezeichnete man umgangssprachlich das Fünfzigpfennigstück.",
+   "a": "falsch",
+   "fakt": "Der Groschen war das Zehnpfennigstück. So steht das Wort bis heute im Duden."
+  },
+  {
+   "n": 29,
+   "kat": "Technik",
+   "thema": "Oberleitungsbus",
+   "q": "In Deutschland fahren bis heute Oberleitungsbusse im Linienverkehr.",
+   "a": "wahr",
+   "fakt": "Derzeit gibt es sie noch in drei Städten: Solingen, Esslingen und Eberswalde."
+  },
+  {
+   "n": 30,
+   "kat": "Geschichte",
+   "thema": "Kurzschuljahr",
+   "q": "In den meisten westdeutschen Ländern begann das Schuljahr früher zu Ostern.",
+   "a": "wahr",
+   "fakt": "Erst 1966 und 1967 wurde auf den Spätsommer umgestellt – in mehreren Ländern mit zwei Kurzschuljahren."
+  }
+ ]
+}

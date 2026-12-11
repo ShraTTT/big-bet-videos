@@ -1,12 +1,47 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**22 Folgen, 543 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**23 Folgen, 573 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (6 Folgen, 145 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (7 Folgen, 175 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 23 · 2026-12-12 · Wahr oder falsch? So war das früher – 30 Behauptungen
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Wählscheibe | Beim Telefon mit Wählscheibe dauerte das Wählen der Null am längsten. | wahr |
+| 2 | Schlaghose | Eine Schlaghose ist am Knöchel besonders eng geschnitten. | falsch |
+| 3 | Schiefertafel | Auf der Schiefertafel schrieben Schulkinder früher mit einem Griffel. | wahr |
+| 4 | VW Käfer | Beim VW Käfer sitzt der Motor hinten. | wahr |
+| 5 | Schallplatte | Eine Langspielplatte dreht sich schneller als eine Single. | falsch |
+| 6 | Lohntüte | Früher bekamen viele Arbeiter ihren Lohn bar in einer Papiertüte. | wahr |
+| 7 | Tante-Emma-Laden | Im Tante-Emma-Laden nahm man sich die Ware selbst aus dem Regal. | falsch |
+| 8 | Chemnitz | Chemnitz hieß zu DDR-Zeiten Karl-Marx-Stadt. | wahr |
+| 9 | Waschbrett | Auf dem Waschbrett wurde die Wäsche früher von Hand sauber gerieben. | wahr |
+| 10 | Game Boy | Der erste Game Boy hatte einen Farbbildschirm. | falsch |
+| 11 | Telefonzelle | Die Telefonzellen der Bundespost waren jahrzehntelang gelb. | wahr |
+| 12 | Kassettenrekorder | Die Musikkassette wurde von der Firma Philips entwickelt. | wahr |
+| 13 | Henkelmann | Ein Henkelmann war früher der Gehilfe des Kohlenhändlers. | falsch |
+| 14 | VW Bulli | Der VW Bulli kam erst in den 70er-Jahren auf den Markt. | falsch |
+| 15 | Prilblume | Die Prilblumen waren Aufkleber von Spülmittelflaschen. | wahr |
+| 16 | Sütterlinschrift | Die Sütterlinschrift ist nach einer Stadt in Bayern benannt. | falsch |
+| 17 | Sicherheitsgurt | Die Anschnallpflicht im Auto gilt in der Bundesrepublik seit den 50er-Jahren. | falsch |
+| 18 | Bundesjugendspiele | Die Bundesjugendspiele gibt es schon seit den 50er-Jahren. | wahr |
+| 19 | Rechenschieber | Ein Rechenschieber ist ein Rahmen mit verschiebbaren Holzkugeln. | falsch |
+| 20 | Telegramm | Bei einem Telegramm richtete sich der Preis früher nach der Zahl der Wörter. | wahr |
+| 21 | Messerschmitt Kabinenroller | Im Messerschmitt Kabinenroller saßen Fahrer und Beifahrer hintereinander. | wahr |
+| 22 | Choke | Mit dem Choke stellte man im Auto früher die Heizung ein. | falsch |
+| 23 | Kolonialwarenladen | Im Namen Edeka steckt das alte Wort „Kolonialwaren“. | wahr |
+| 24 | Trabant | Die Karosserie des Trabant bestand aus gepresster Pappe. | falsch |
+| 25 | Autokino | Das erste Autokino in Deutschland eröffnete schon in den 30er-Jahren. | falsch |
+| 26 | Trans-Europ-Express | Der Trans-Europ-Express startete 1957 ausschließlich mit Wagen der ersten Klasse. | wahr |
+| 27 | Lavalampe | Die Lavalampe wurde in den 60er-Jahren in England erfunden. | wahr |
+| 28 | Groschen | Als „Groschen“ bezeichnete man umgangssprachlich das Fünfzigpfennigstück. | falsch |
+| 29 | Oberleitungsbus | In Deutschland fahren bis heute Oberleitungsbusse im Linienverkehr. | wahr |
+| 30 | Kurzschuljahr | In den meisten westdeutschen Ländern begann das Schuljahr früher zu Ostern. | wahr |
 
 ## Folge 22 · 2026-12-10 · Tier-Quiz: Wie gut kennst du unsere heimischen Tiere?
 
@@ -329,32 +364,4 @@ Die neuesten 12 Folgen:
 | 21 | Montagsdemonstrationen | In welcher Stadt begannen 1989 die Montagsdemonstrationen? | Leipzig |
 | 22 | Nelson Mandela | Wie viele Jahre saß Nelson Mandela in Haft, bevor er 1990 freikam? | 27 Jahre |
 | 23 | Dolly das Schaf | In welchem Land kam 1996 das Klonschaf Dolly zur Welt? | Schottland |
-
-## Folge 11 · 2026-11-24 · Erdkunde-Quiz: 23 Fragen von Sahara bis Himalaya
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Sahara | Auf welchem Kontinent liegt die Sahara? | Afrika |
-| 2 | Hawaii | Zu welchem Staat gehört die Inselgruppe Hawaii? | USA |
-| 3 | Fjorde | Wie heißen die langen, schmalen Meeresarme an Norwegens Küste? | Fjorde |
-| 4 | Niagarafälle | An der Grenze welcher beiden Staaten liegen die Niagarafälle? | USA und Kanada |
-| 5 | Ätna | Auf welcher italienischen Insel liegt der Vulkan Ätna? | Sizilien |
-| 6 | Suezkanal | Welche beiden Meere verbindet der Suezkanal? | Mittelmeer und Rotes Meer |
-| 7 | Plattensee | In welchem Land liegt der Plattensee? | Ungarn |
-| 8 | San Marino | Von welchem Land ist der Zwergstaat San Marino vollständig umgeben? | Italien |
-| 9 | Tasmanien | Zu welchem Land gehört die Insel Tasmanien? | Australien |
-| 10 | Totes Meer | Was macht das Ufer des Toten Meeres einzigartig? | Tiefste Landstelle der Erde |
-| 11 | Schweizer Franken | In welchem Land außer der Schweiz ist der Franken gesetzliches Zahlungsmittel? | Liechtenstein |
-| 12 | Geysire | Aus welcher Sprache stammt das Wort „Geysir“? | Isländisch |
-| 13 | Griechenland | Wie nennen die Griechen ihr eigenes Land? | Hellas |
-| 14 | Jangtse | Welcher ist der längste Fluss Asiens? | Jangtse |
-| 15 | Beringstraße | Welche beiden Kontinente trennt die Beringstraße? | Asien und Nordamerika |
-| 16 | Sri Lanka | Unter welchem Namen war Sri Lanka bis 1972 bekannt? | Ceylon |
-| 17 | Oberer See | Welcher ist der größte der fünf Großen Seen Nordamerikas? | Oberer See |
-| 18 | Kap Hoorn | Wonach ist Kap Hoorn an der Südspitze Südamerikas benannt? | Nach einer Stadt |
-| 19 | Panamakanal | In welchem Jahr wurde der Panamakanal eröffnet? | 1914 |
-| 20 | Kap der Guten Hoffnung | Welcher Seefahrer umsegelte 1488 als erster Europäer das Kap der Guten Hoffnung? | Bartolomeu Dias |
-| 21 | Flagge Brasiliens | Welcher Wahlspruch steht auf der Flagge Brasiliens? | Ordnung und Fortschritt |
-| 22 | Karpaten | In welchem Land liegt der größte Teil der Karpaten? | Rumänien |
-| 23 | Himalaya | Was bedeutet der Name „Himalaya“ auf Deutsch? | Heimat des Schnees |
 

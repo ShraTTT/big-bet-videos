@@ -1,0 +1,704 @@
+{
+ "id": "qz_023",
+ "format": "wahr_falsch",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Wahr oder falsch? So war das früher – 30 Behauptungen",
+ "theme": "Wahr oder falsch – So war das früher (Alltag, Schule, Technik von früher)",
+ "think_seconds": 5,
+ "shorts": {
+  "kopf": "Wahr oder falsch?",
+  "hook": [
+   "Wahr oder falsch? Fünf Behauptungen über früher.",
+   "So war das früher – oder doch anders?",
+   "Weißt du noch, wie es früher war?"
+  ],
+  "titel": [
+   "Wahr oder falsch? 5 Behauptungen über früher",
+   "So war das früher – stimmt das? 5 schnelle Behauptungen",
+   "Weißt du es noch? Wahr oder falsch: Alltag von früher"
+  ],
+  "fragen": [
+   [
+    1,
+    2,
+    12,
+    16,
+    21
+   ],
+   [
+    4,
+    7,
+    15,
+    17,
+    23
+   ],
+   [
+    5,
+    6,
+    13,
+    14,
+    29
+   ]
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wahr oder <em>falsch</em>?",
+  "headline": "Wahr oder falsch?",
+  "sub": "Quiz um Fünf · Wochenend-Spezial",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "30 Behauptungen",
+    "s": "über früher – in 3 Runden"
+   },
+   {
+    "ic": "⏱️",
+    "t": "5 Sekunden",
+    "s": "pro Behauptung – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Auflösung",
+    "s": "und Erklärung zu jeder Behauptung"
+   }
+  ],
+  "say": [
+   "Wahr oder falsch?",
+   "Dreißig Behauptungen über früher, fünf Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Zehn sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es kniffliger.",
+   "questions": [
+    {
+     "cat": "Technik",
+     "thema": "Wählscheibe",
+     "q": "Beim Telefon mit Wählscheibe dauerte das Wählen der Null am längsten.",
+     "answer": true,
+     "fact": "Die Null lag am Ende der Scheibe und schickte zehn Stromstöße in die Leitung. Die Eins brauchte nur einen.",
+     "visual": {
+      "type": "number",
+      "v": 10,
+      "label": "Stromstöße"
+     },
+     "sources": [
+      "https://media.elv.com/file/2002_06_14_wu100.pdf",
+      "https://brandenburg.museum-digital.de/pdf/object/75419.pdf?lang=de",
+      "https://www.ce.cit.tum.de/fileadmin/w00cgn/lkn/Images/tueilkn/Museum/Telekommunikationsmuseum.pdf",
+      "https://wissen.de/artikel/impulswahl"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Schlaghose",
+     "q": "Eine Schlaghose ist am Knöchel besonders eng geschnitten.",
+     "answer": false,
+     "fact": "Schlaghosen werden vom Knie abwärts immer weiter. In den 70er-Jahren trugen sie Frauen wie Männer.",
+     "visual": {
+      "type": "emoji",
+      "v": "👖"
+     },
+     "sources": [
+      "https://fashionunited.de/nachrichten/mode/produkt-der-woche-die-schlaghose/2022033045847/",
+      "https://www.regensburger-nachrichten.de/kultur-und-szene/93490-retro-fashion-rueckblick-in-die-mode-vor-50-jahren"
+     ],
+     "say_fact": "Schlaghosen werden vom Knie abwärts immer weiter. In den siebziger Jahren trugen sie Frauen wie Männer."
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Schiefertafel",
+     "q": "Auf der Schiefertafel schrieben Schulkinder früher mit einem Griffel.",
+     "answer": true,
+     "fact": "Gelöscht wurde mit Schwamm und Lappen. Beides hing oft an einer Schnur am Rahmen der Tafel.",
+     "visual": {
+      "type": "emoji",
+      "v": "🧽"
+     },
+     "sources": [
+      "https://sachsen.museum-digital.de/pdf/object/60646.pdf?lang=de",
+      "https://rlp.museum-digital.de/pdf/object/87480.pdf?lang=de",
+      "https://www.blick.ch/schweiz/geschichte-der-schreibutensilien-in-schulen/xtfyxcw"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "VW Käfer",
+     "q": "Beim VW Käfer sitzt der Motor hinten.",
+     "answer": true,
+     "fact": "Der Kofferraum des Käfers liegt deshalb vorn. Gekühlt wird der Motor mit Luft statt mit Wasser.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚗"
+     },
+     "sources": [
+      "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-im-wandel-der-zeiten-2361",
+      "https://www.auto-motor-und-sport.de/oldtimer/kaufberatung-vw-kaefer-typ-1-der-perfekte-einstiegsklassiker/"
+     ],
+     "say_q": "Beim Vau Weh Käfer sitzt der Motor hinten."
+    },
+    {
+     "cat": "Musik",
+     "thema": "Schallplatte",
+     "q": "Eine Langspielplatte dreht sich schneller als eine Single.",
+     "answer": false,
+     "fact": "Die Single dreht sich 45-mal in der Minute, die Langspielplatte nur gut 33-mal.",
+     "visual": {
+      "type": "number",
+      "v": 45,
+      "label": "Single/Minute"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/kultur/musik/geschichte_der_tontraeger/pwiedieschallplatte100.html",
+      "https://orf.at/stories/3321059/"
+     ],
+     "say_q": "Eine Langspielplatte dreht sich schneller als eine Singel.",
+     "say_fact": "Die Singel dreht sich fünfundvierzig Mal in der Minute, die Langspielplatte nur gut dreiunddreißig Mal."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Lohntüte",
+     "q": "Früher bekamen viele Arbeiter ihren Lohn bar in einer Papiertüte.",
+     "answer": true,
+     "fact": "Die Lohntüte gab es oft jede Woche. Ab Ende der 50er-Jahre löste das Girokonto sie nach und nach ab.",
+     "visual": {
+      "type": "emoji",
+      "v": "💵"
+     },
+     "sources": [
+      "https://www.bpb.de/shop/zeitschriften/apuz/schwarze-null-2020/319061/werde-ein-guter-staatsbuerger/",
+      "https://sachsen.museum-digital.de/pdf/object/45518.pdf?lang=de",
+      "https://hessen.museum-digital.de/pdf/object/99121.pdf?lang=de"
+     ],
+     "say_fact": "Die Lohntüte gab es oft jede Woche. Ab Ende der fünfziger Jahre löste das Girokonto sie nach und nach ab."
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Tante-Emma-Laden",
+     "q": "Im Tante-Emma-Laden nahm man sich die Ware selbst aus dem Regal.",
+     "answer": false,
+     "fact": "Im Tante-Emma-Laden wurde man an der Theke bedient. Selbstbedienung setzte sich erst ab den 50er-Jahren durch.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏪"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/gesellschaft/wirtschaft/konsum/geschichte-des-supermarkts-100.html",
+      "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/41506-bediene-dich-selbst-der-erste-deutsche-supermarkt-stand-in-koeln-oder-in-hamburg-oder-in-augsburg.html"
+     ],
+     "say_fact": "Im Tante-Emma-Laden wurde man an der Theke bedient. Selbstbedienung setzte sich erst ab den fünfziger Jahren durch."
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Chemnitz",
+     "q": "Chemnitz hieß zu DDR-Zeiten Karl-Marx-Stadt.",
+     "answer": true,
+     "fact": "Den Namen trug die Stadt von 1953 bis 1990. In einer Abstimmung wollten gut drei Viertel den alten zurück.",
+     "visual": {
+      "type": "number",
+      "v": 1953,
+      "label": "umbenannt",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.bundesregierung.de/breg-de/themen/deutsche-einheit/aus-karl-marx-stadt-wird-wieder-chemnitz-410720",
+      "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132259/17-21-april-1990/"
+     ],
+     "say_q": "Kemnitz hieß zu D D R Zeiten Karl-Marx-Stadt."
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Waschbrett",
+     "q": "Auf dem Waschbrett wurde die Wäsche früher von Hand sauber gerieben.",
+     "answer": true,
+     "fact": "Später machte das Waschbrett Musik: In Skiffle- und Jazzbands dient es als Rhythmusinstrument.",
+     "visual": {
+      "type": "emoji",
+      "v": "🧺"
+     },
+     "sources": [
+      "https://westfalen.museum-digital.de/pdf/object/35390.pdf?lang=de",
+      "https://www.wissen.de//lexikon/skiffle",
+      "https://en.wikipedia.org/wiki/Washboard_(musical_instrument)"
+     ],
+     "say_fact": "Später machte das Waschbrett Musik: In Skiffel- und Dschäsbänds dient es als Rhythmusinstrument."
+    },
+    {
+     "cat": "Technik",
+     "thema": "Game Boy",
+     "q": "Der erste Game Boy hatte einen Farbbildschirm.",
+     "answer": false,
+     "fact": "Sein Bild zeigte nur Grautöne auf grünlichem Grund. Farbe brachte erst der Game Boy Color im Jahr 1998.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎮"
+     },
+     "sources": [
+      "https://www.computerbase.de/2020-01/nintendo-game-boy/",
+      "https://www.gamepro.de/artikel/rueckblick-nintendo-game-boy-der-graue-super-klotz,3031823,seite2.html"
+     ],
+     "say_q": "Der erste Geem Boy hatte einen Farbbildschirm.",
+     "say_fact": "Sein Bild zeigte nur Grautöne auf grünlichem Grund. Farbe brachte erst der Geem Boy Kaller im Jahr 1998."
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Jetzt wird's kniffliger",
+   "level": 2,
+   "say": "Runde zwei. Jetzt wird es kniffliger.",
+   "score_say": "Zwei Runden sind geschafft. Zwanzig Punkte waren bisher möglich. Jetzt kommt die Runde für Kenner.",
+   "score_text": "Runde 2 geschafft!",
+   "score_sub": "Zum Schluss: die Runde für Kenner.",
+   "questions": [
+    {
+     "cat": "Alltag",
+     "thema": "Telefonzelle",
+     "q": "Die Telefonzellen der Bundespost waren jahrzehntelang gelb.",
+     "answer": true,
+     "fact": "Gelb blieben sie bis in die 90er-Jahre. Dann stellte die Telekom auf Weiß, Grau und Magenta um.",
+     "visual": {
+      "type": "emoji",
+      "v": "☎️"
+     },
+     "sources": [
+      "https://www.telekom.com/de/newsroom/aktuelles/news/2019/04/hier-ging-das-letzte-gelbe-telefonhaeuschen-ein-abschied-mit-st",
+      "https://www.tagesspiegel.de/berlin/aus-der-zeit-gefallen-nach-140-jahren-verlieren-berlins-telefonzellen-den-anschluss-8830546.html"
+     ],
+     "say_fact": "Gelb blieben sie bis in die neunziger Jahre. Dann stellte die Telekom auf Weiß, Grau und Magenta um."
+    },
+    {
+     "cat": "Technik",
+     "thema": "Kassettenrekorder",
+     "q": "Die Musikkassette wurde von der Firma Philips entwickelt.",
+     "answer": true,
+     "fact": "Philips stellte sie 1963 auf der Funkausstellung in Berlin vor – zusammen mit einem kleinen Rekorder.",
+     "visual": {
+      "type": "number",
+      "v": 1963,
+      "label": "vorgestellt",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.philips.nl/en/a-w/philips-museum/stories/soundtrack-to-peoples-lives.html",
+      "https://www.theregister.com/Print/2013/08/30/50_years_of_the_compact_cassette/",
+      "https://radiomuseum.org/r/philips_taschenrecorder_el3300_el.html"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Henkelmann",
+     "q": "Ein Henkelmann war früher der Gehilfe des Kohlenhändlers.",
+     "answer": false,
+     "fact": "Der Henkelmann ist ein Blechgefäß mit Tragebügel. Darin nahmen Arbeiter ihr Mittagessen mit zur Schicht.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍲"
+     },
+     "sources": [
+      "https://westfalen.museum-digital.de/pdf/object/18932.pdf?lang=de",
+      "https://owl.museum-digital.de/pdf/object/6636.pdf?lang=en"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "VW Bulli",
+     "q": "Der VW Bulli kam erst in den 70er-Jahren auf den Markt.",
+     "answer": false,
+     "fact": "Der erste Bulli lief schon 1950 in Wolfsburg vom Band. Er war nach dem Käfer die zweite Modellreihe von VW.",
+     "visual": {
+      "type": "number",
+      "v": 1950,
+      "label": "erster Bulli",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.volkswagen-group.com/en/group/history/chronicle/1950-1960.html",
+      "https://www.hannover.de/Kultur-Freizeit/Geschichte-Geschichten/Echt-hann%C3%B6versch/Historisches-aus-Hannover/Made-in-Hannover-Der-Bulli/Der-Transporter-der-neuen-Generation/70-Jahre-Bulli-%E2%80%93-der-am-l%C3%A4ngsten-produzierte-Transporter-der-Welt"
+     ],
+     "say_q": "Der Vau Weh Bulli kam erst in den siebziger Jahren auf den Markt.",
+     "say_fact": "Der erste Bulli lief schon 1950 in Wolfsburg vom Band. Er war nach dem Käfer die zweite Modellreihe von Vau Weh."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Prilblume",
+     "q": "Die Prilblumen waren Aufkleber von Spülmittelflaschen.",
+     "answer": true,
+     "fact": "In den 70er-Jahren klebten die bunten Blumen auf den Pril-Flaschen. Bald zierten sie Kacheln und Türrahmen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌼"
+     },
+     "sources": [
+      "https://www.henkel.com/resource/blob/117322/fd2a69f22298ae759e0e324d1c6e81b5/data/pril-blumen-edition-2014.pdf",
+      "https://www.henkel.de/resource/blob/1269714/7ba7f6fa53bc5440630c5e4f0ebcc6aa/data/2021-07-16-presseinformation-die-geschichte-einer-marke-pril-wird-70.pdf",
+      "https://www.lebensmittelzeitung.net/produkte-promotions/Blumen-Edition-Pril-25133"
+     ],
+     "say_q": "Die Prillblumen waren Aufkleber von Spülmittelflaschen.",
+     "say_fact": "In den siebziger Jahren klebten die bunten Blumen auf den Prill-Flaschen. Bald zierten sie Kacheln und Türrahmen."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Sütterlinschrift",
+     "q": "Die Sütterlinschrift ist nach einer Stadt in Bayern benannt.",
+     "answer": false,
+     "fact": "Sie heißt nach dem Grafiker Ludwig Sütterlin. Er entwarf die Schulschrift für preußische Schulen.",
+     "visual": {
+      "type": "emoji",
+      "v": "✍️"
+     },
+     "sources": [
+      "https://www.deutsche-biographie.de/gnd124061168.html",
+      "https://bbf.dipf.de/de/forschen-publizieren/pdfs-forschen-publizieren/reimers-bettina-irina-2016-ludwig-konzept-einer-schrift-methode-und-praxis-des-schreibenlernens"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Sicherheitsgurt",
+     "q": "Die Anschnallpflicht im Auto gilt in der Bundesrepublik seit den 50er-Jahren.",
+     "answer": false,
+     "fact": "Die Gurtpflicht kam erst 1976, zunächst nur für die Vordersitze. Ein Bußgeld gibt es seit 1984.",
+     "visual": {
+      "type": "number",
+      "v": 1976,
+      "label": "Gurtpflicht",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.lto.de/recht/feuilleton/f/rechtsgeschichte-gurtpflicht-taxifahrer",
+      "https://www.autohaus.de/nachrichten/schadenbusiness/40-jahre-anschnallpflicht-als-geldstrafen-gurtmuffel-ueberzeugten-3540705"
+     ],
+     "say_q": "Die Anschnallpflicht im Auto gilt in der Bundesrepublik seit den fünfziger Jahren."
+    },
+    {
+     "cat": "Sport",
+     "thema": "Bundesjugendspiele",
+     "q": "Die Bundesjugendspiele gibt es schon seit den 50er-Jahren.",
+     "answer": true,
+     "fact": "Die ersten Bundesjugendspiele fanden 1951 statt. Bekannt sind vor allem die Sieger- und Ehrenurkunden.",
+     "visual": {
+      "type": "number",
+      "v": 1951,
+      "label": "erste Spiele",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://dserver.bundestag.de/btd/20/082/2008286.pdf",
+      "https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_100234046/streit-um-bundesjugendspiele-es-gilt-weiter-das-leistungsprinzip-.html",
+      "https://www.kmk.org/aktuelles-1/artikelansicht/bundesjugendspiele-2011/2012-alle-schuelerinnen-und-schueler-koennen-sich-beteiligen.html"
+     ],
+     "say_q": "Die Bundesjugendspiele gibt es schon seit den fünfziger Jahren."
+    },
+    {
+     "cat": "Mathematik",
+     "thema": "Rechenschieber",
+     "q": "Ein Rechenschieber ist ein Rahmen mit verschiebbaren Holzkugeln.",
+     "answer": false,
+     "fact": "Der Rahmen mit Kugeln ist der Abakus. Der Rechenschieber ist ein Stab mit Skalen und verschiebbarer Zunge.",
+     "visual": {
+      "type": "emoji",
+      "v": "📏"
+     },
+     "sources": [
+      "https://www.lernhelfer.de/schuelerlexikon/mathematik/artikel/rechenstab",
+      "https://www.lernhelfer.de/schuelerlexikon/mathematik-abitur/artikel/abakus",
+      "https://rheinland.museum-digital.de/pdf/object/24066.pdf?lang=de"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Telegramm",
+     "q": "Bei einem Telegramm richtete sich der Preis früher nach der Zahl der Wörter.",
+     "answer": true,
+     "fact": "Deshalb schrieb man im knappen Telegrammstil. Ende 2022 stellte die Deutsche Post das Telegramm ein.",
+     "visual": {
+      "type": "emoji",
+      "v": "📨"
+     },
+     "sources": [
+      "https://group.dhl.com/de/presse/pressemitteilungen/2023/deutsche-post-letzte-telegramme.html",
+      "https://web.de/magazine/digital/fuers-telegramm-post-beendet-traditionsreiches-angebot-37600292"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Kenner",
+   "level": 3,
+   "say": "Runde drei. Für Kenner.",
+   "questions": [
+    {
+     "cat": "Technik",
+     "thema": "Messerschmitt Kabinenroller",
+     "q": "Im Messerschmitt Kabinenroller saßen Fahrer und Beifahrer hintereinander.",
+     "answer": true,
+     "fact": "Der KR 200 hatte drei Räder. Zum Einsteigen klappte man die Haube aus Plexiglas zur Seite.",
+     "visual": {
+      "type": "number",
+      "v": 3,
+      "label": "Räder"
+     },
+     "sources": [
+      "https://www.hagerty.com/price-guide/1961-Messerschmitt-KR200",
+      "https://www.classicdriver.com/de/node/940242",
+      "https://sammlung.verkehrshaus.ch/en/collection/item/112036"
+     ],
+     "say_fact": "Der Ka Er zweihundert hatte drei Räder. Zum Einsteigen klappte man die Haube aus Plexiglas zur Seite."
+    },
+    {
+     "cat": "Technik",
+     "thema": "Choke",
+     "q": "Mit dem Choke stellte man im Auto früher die Heizung ein.",
+     "answer": false,
+     "fact": "Der Choke half beim Kaltstart. Er drosselte die Luftzufuhr, so wurde das Gemisch fetter.",
+     "visual": {
+      "type": "emoji",
+      "v": "❄️"
+     },
+     "sources": [
+      "https://www.autozeitung.de/choke-auto-209676.html",
+      "https://www.autorevue.at/glossar/begriff-choke"
+     ],
+     "say_q": "Mit dem Tschohk stellte man im Auto früher die Heizung ein.",
+     "say_fact": "Der Tschohk half beim Kaltstart. Er drosselte die Luftzufuhr, so wurde das Gemisch fetter."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Kolonialwarenladen",
+     "q": "Im Namen Edeka steckt das alte Wort „Kolonialwaren“.",
+     "answer": true,
+     "fact": "Edeka kommt von E. d. K.: Einkaufsgenossenschaft der Kolonialwarenhändler. Gemeint waren Waren aus Übersee.",
+     "visual": {
+      "type": "emoji",
+      "v": "🛒"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/geschichte/deutsche_geschichte/deutsche_kolonien/kolonialwaren-102.html",
+      "https://www.hamburg.de/leben-in-hamburg/arbeiten-in-hamburg/unternehmen-hamburg/edeka-1150500"
+     ],
+     "say_fact": "Edeka kommt von E, d, K: Einkaufsgenossenschaft der Kolonialwarenhändler. Gemeint waren Waren aus Übersee."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Trabant",
+     "q": "Die Karosserie des Trabant bestand aus gepresster Pappe.",
+     "answer": false,
+     "fact": "Die Außenhaut war aus Duroplast, einem Kunststoff aus Baumwolle und Harz. Spitzname: „Rennpappe“.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚙"
+     },
+     "sources": [
+      "https://www.auto-motor-und-sport.de/oldtimer/trabant-sachsenring-p50-601-1957-1990/",
+      "https://www.srf.ch/news/panorama/60-jahre-trabant-auch-die-mauer-kann-die-rennpappe-nicht-stoppen",
+      "https://www.autobild.de/artikel/trabant-p-601-1964-1991-_35263.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Autokino",
+     "q": "Das erste Autokino in Deutschland eröffnete schon in den 30er-Jahren.",
+     "answer": false,
+     "fact": "Das erste deutsche Autokino eröffnete 1960 in Gravenbruch in Hessen. Es spielt bis heute.",
+     "visual": {
+      "type": "number",
+      "v": 1960,
+      "label": "Gravenbruch",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.hessenschau.de/kultur/65-jahre-autokino-gravenbruch-vom-schmuse--zum-liebhaberkino-v1,autokino-gravenbruch-106.html",
+      "https://www.evangelisch.de/inhalte/99105/25-03-2010"
+     ],
+     "say_q": "Das erste Autokino in Deutschland eröffnete schon in den dreißiger Jahren."
+    },
+    {
+     "cat": "Technik",
+     "thema": "Trans-Europ-Express",
+     "q": "Der Trans-Europ-Express startete 1957 ausschließlich mit Wagen der ersten Klasse.",
+     "answer": true,
+     "fact": "Für die TEE-Züge brauchte man einen Zuschlag. Sie waren vor allem für Geschäftsreisende gedacht.",
+     "visual": {
+      "type": "number",
+      "v": 1957,
+      "label": "erste Fahrt",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://blog.nationalmuseum.ch/en/2021/12/trans-europe-express/",
+      "https://en.wikipedia.org/wiki/Trans_Europ_Express"
+     ],
+     "say_fact": "Für die T E E Züge brauchte man einen Zuschlag. Sie waren vor allem für Geschäftsreisende gedacht."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Lavalampe",
+     "q": "Die Lavalampe wurde in den 60er-Jahren in England erfunden.",
+     "answer": true,
+     "fact": "Der Brite Edward Craven Walker brachte sie 1963 heraus. In der Lampe steigt erwärmtes Wachs auf.",
+     "visual": {
+      "type": "emoji",
+      "v": "💡"
+     },
+     "sources": [
+      "https://lemelson.mit.edu/resources/edward-walker",
+      "https://www.history.com/articles/lava-lamp-invention-origins-1960s",
+      "https://www.smithsonianmag.com/arts-culture/the-history-of-the-lava-lamp-21201966/"
+     ],
+     "say_q": "Die Lavalampe wurde in den sechziger Jahren in England erfunden.",
+     "say_fact": "Der Brite Edward Krehwen Wooker brachte sie 1963 heraus. In der Lampe steigt erwärmtes Wachs auf."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Groschen",
+     "q": "Als „Groschen“ bezeichnete man umgangssprachlich das Fünfzigpfennigstück.",
+     "answer": false,
+     "fact": "Der Groschen war das Zehnpfennigstück. So steht das Wort bis heute im Duden.",
+     "visual": {
+      "type": "number",
+      "v": 10,
+      "label": "Pfennig"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Groschen",
+      "https://www.wissen.de/rechtschreibung/groschen"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Oberleitungsbus",
+     "q": "In Deutschland fahren bis heute Oberleitungsbusse im Linienverkehr.",
+     "answer": true,
+     "fact": "Derzeit gibt es sie noch in drei Städten: Solingen, Esslingen und Eberswalde.",
+     "visual": {
+      "type": "number",
+      "v": 3,
+      "label": "Städte"
+     },
+     "sources": [
+      "https://www.zfk.de/mobilitaet/oepnv/esslingen-bleibt-doch-beim-oberleitungsbus",
+      "https://www.wochenblatt-reporter.de/c-lokales/entscheidung-zu-o-bussen-in-solingen-rat-beraet-erst-im-november_a905993",
+      "https://en.wikipedia.org/wiki/Trolleybuses_in_Eberswalde"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Kurzschuljahr",
+     "q": "In den meisten westdeutschen Ländern begann das Schuljahr früher zu Ostern.",
+     "answer": true,
+     "fact": "Erst 1966 und 1967 wurde auf den Spätsommer umgestellt – in mehreren Ländern mit zwei Kurzschuljahren.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏫"
+     },
+     "sources": [
+      "https://econ.lse.ac.uk/staff/spischke/ksj_EJ_final.pdf",
+      "https://www.nordkurier.de/panorama/warum-das-schuljahr-nach-den-sommerferien-beginnt-2810466",
+      "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131695/28-oktober-1964/"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du durchschaut?",
+  "tiers": [
+   {
+    "range": "0–15",
+    "label": "Gut geraten",
+    "sub": "Auch Glück zählt",
+    "ic": "🎲"
+   },
+   {
+    "range": "16–21",
+    "label": "Gutes Gespür",
+    "sub": "Vieles gewusst",
+    "ic": "👍"
+   },
+   {
+    "range": "22–26",
+    "label": "Zeitzeuge",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "27–30",
+    "label": "Durchblicker",
+    "sub": "Alles durchschaut",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreißig Behauptungen. Wie viele hast du durchschaut?",
+   "Null bis fünfzehn: Das schafft auch der Zufall. Sechzehn bis einundzwanzig: gutes Gespür. Zweiundzwanzig bis sechsundzwanzig: Zeitzeuge. Und ab siebenundzwanzig bist du ein echter Durchblicker.",
+   "Schreib dein Ergebnis in die Kommentare. Und verrate uns: Was von früher vermisst du am meisten?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-11",
+  "by": "drei Rechercheläufe (je Behauptung mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Auflösungen (nur WebSearch/WebFetch)",
+  "changed": [
+   "B6",
+   "B7",
+   "B11",
+   "B14",
+   "B15",
+   "B16",
+   "B20",
+   "B21",
+   "B22",
+   "B24",
+   "B26",
+   "B27",
+   "B28",
+   "B29",
+   "B30"
+  ]
+ },
+ "desc_intro": "Wahr oder falsch? In diesem Quiz geht es um früher: 30 Behauptungen über Alltag, Schule, Autos und Technik von damals – vom Wählscheibentelefon bis zur Lohntüte. Nach fünf Sekunden kommt die Auflösung mit einer kurzen Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten.",
+ "hashtags": [
+  "#WahrOderFalsch",
+  "#Quiz",
+  "#Früher"
+ ],
+ "tags": [
+  "Wahr oder falsch",
+  "Wahr oder falsch Quiz",
+  "Quiz",
+  "Quiz früher",
+  "Allgemeinwissen Quiz",
+  "Weißt du es noch",
+  "Nostalgie Quiz",
+  "Quiz deutsch",
+  "Gedächtnistraining",
+  "Quiz für Senioren",
+  "Wissensquiz",
+  "Kindheit früher"
+ ]
+}
