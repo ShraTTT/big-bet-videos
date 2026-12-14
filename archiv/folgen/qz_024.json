@@ -1,0 +1,676 @@
+{
+ "id": "qz_024",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Kennst du diese 23 alten Wörter noch?",
+ "theme": "Kennst du diese alten Wörter noch? (alte Wörter von früher)",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Alte Wörter",
+  "hook": [
+   "Kennst du diese alten Wörter noch?",
+   "Was bedeuten diese alten Wörter?"
+  ],
+  "titel": [
+   "Alte Wörter von früher: Weißt du noch, was sie bedeuten?",
+   "Pantoffelheld, Gamaschen, Hagestolz – kennst du das noch?",
+   "5 alte Wörter im Schnelltest: Wie viele kennst du noch?"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Kennst du diese <em>alten Wörter</em> noch?",
+  "headline": "Alte Wörter von früher",
+  "sub": "Quiz um Fünf · Folge 24",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "23 Fragen",
+    "s": "3 Runden, von leicht bis knifflig"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jedem Wort"
+   }
+  ],
+  "say": [
+   "Kennst du diese alten Wörter noch?",
+   "Dreiundzwanzig Fragen, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt werden die Wörter seltener.",
+   "questions": [
+    {
+     "cat": "Sprache",
+     "thema": "Dreikäsehoch",
+     "q": "Wen nennt man scherzhaft einen „Dreikäsehoch“?",
+     "opts": [
+      "Einen Käsehändler",
+      "Ein kleines Kind",
+      "Einen sehr großen Mann",
+      "Einen Feinschmecker"
+     ],
+     "answer": 1,
+     "fact": "So nennt man scherzhaft ein kleines Kind. Wörtlich heißt das: gerade einmal drei Käse hoch.",
+     "visual": {
+      "type": "emoji",
+      "v": "🧀"
+     },
+     "sources": [
+      "https://blogs.transparent.com/german/?p=6877",
+      "https://en.wiktionary.com/wiki/Dreik%C3%A4sehoch"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Muckefuck",
+     "q": "Was kam auf den Tisch, wenn es „Muckefuck“ gab?",
+     "opts": [
+      "Kaffee-Ersatz",
+      "Erbseneintopf",
+      "Dünnes Bier",
+      "Süßer Brei"
+     ],
+     "answer": 0,
+     "fact": "Muckefuck ist Ersatzkaffee, etwa aus Gerste, Malz oder Zichorie. Zur Herkunft des Wortes gibt es mehrere Deutungen.",
+     "visual": {
+      "type": "emoji",
+      "v": "☕"
+     },
+     "sources": [
+      "https://www.coffeeness.de/muckefuck/",
+      "https://www.berliner-zeitung.de/article/275339",
+      "https://www.stuttgarter-zeitung.de/lokales/ludwigsburg/die-geschichte-von-caro-kaffee-in-ludwigsburg-muckefuck-78947274.html"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Pantoffelheld",
+     "q": "Wer ist ein „Pantoffelheld“?",
+     "opts": [
+      "Ein Stubenhocker",
+      "Ein tapferer Schuster",
+      "Ein Ehemann, der kuscht",
+      "Ein Langschläfer"
+     ],
+     "answer": 2,
+     "fact": "Bei ihm hat zu Hause die Ehefrau das Sagen. Schuh und Fuß galten im alten deutschen Recht als Zeichen der Herrschaft.",
+     "visual": {
+      "type": "emoji",
+      "v": "🥿"
+     },
+     "sources": [
+      "https://www.wissen.de/rechtschreibung/pantoffelheld",
+      "https://www.duden.de/rechtschreibung/Pantoffel",
+      "https://fashionunited.de/nachrichten/kultur/alles-jacke-wie-hose-wie-kleidung-unsere-sprache-beeinflusst/2024092758354"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Lichtspielhaus",
+     "q": "Was ist ein „Lichtspielhaus“?",
+     "opts": [
+      "Ein Leuchtturm",
+      "Ein Fotoatelier",
+      "Ein Spielkasino",
+      "Ein Kino"
+     ],
+     "answer": 3,
+     "fact": "„Lichtspiel“ ist ein anderes Wort für Film. „Kino“ ist ein Kurzwort für „Kinematograf“.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎬"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Kino",
+      "https://www.wissen.de/fremdwort/kino",
+      "https://www.duden.de/synonyme/Lichtspiel"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Fernsprecher",
+     "q": "Welches Gerät hieß bei der Post amtlich „Fernsprecher“?",
+     "opts": [
+      "Das Telefon",
+      "Das Radio",
+      "Das Megafon",
+      "Der Fernseher"
+     ],
+     "answer": 0,
+     "fact": "Generalpostmeister Heinrich von Stephan führte 1877 das Telefon in Deutschland ein. Er bekämpfte Fremdwörter in der Post.",
+     "visual": {
+      "type": "emoji",
+      "v": "☎️"
+     },
+     "sources": [
+      "https://www.deutsche-biographie.de/sfz81312.html",
+      "https://en.wikipedia.org/wiki/Heinrich_von_Stephan",
+      "https://taz.de/fernsprecher/!1078760/",
+      "https://global.museum-digital.org/people/9673"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Backfisch",
+     "q": "Wen nannte man früher einen „Backfisch“?",
+     "opts": [
+      "Einen Bäckerlehrling",
+      "Einen Nichtschwimmer",
+      "Ein junges Mädchen",
+      "Einen Angler"
+     ],
+     "answer": 2,
+     "fact": "Backfisch hieß ein Mädchen im Alter von etwa 14 bis 17 Jahren. Heute sagt man dazu Teenager.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐟"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Backfisch",
+      "https://www.wissen.de/wortherkunft/Backfisch",
+      "https://de.wiktionary.org/wiki/Backfisch"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Schabernack",
+     "q": "Was treibt jemand, der „Schabernack“ treibt?",
+     "opts": [
+      "Viel Sport",
+      "Übermütige Streiche",
+      "Handel mit Trödel",
+      "Schafe auf die Weide"
+     ],
+     "answer": 1,
+     "fact": "Schabernack ist ein übermütiger Streich. Das Wort gab es schon im Mittelalter – woher es kommt, ist ungeklärt.",
+     "visual": {
+      "type": "emoji",
+      "v": "😜"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Schabernack",
+      "https://www.wissen.de/wortherkunft/schabernack"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Lausbub",
+     "q": "Was ist ein „Lausbub“?",
+     "opts": [
+      "Ein Friseurlehrling",
+      "Ein Kammerjäger",
+      "Ein Faulpelz",
+      "Ein frecher Junge"
+     ],
+     "answer": 3,
+     "fact": "Ein Lausbub ist ein frecher Junge, der gern Streiche spielt. Bekannt sind Ludwig Thomas „Lausbubengeschichten“ von 1905.",
+     "visual": {
+      "type": "number",
+      "v": 1905,
+      "anim": "none",
+      "plain": true,
+      "label": "Ludwig Thoma"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Lausbub",
+      "https://www.wissen.de/lexikon/thoma-ludwig-lausbubengeschichten-aus-meiner-jugendzeit",
+      "https://www.lto.de/recht/feuilleton/f/ludwig-thoma-zum-89-todestag-der-grantler-unter-den-dichterjuristen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Jetzt wird's kniffliger",
+   "level": 2,
+   "say": "Runde zwei. Jetzt wird's kniffliger.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt kommt das Finale.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Im Finale warten die seltensten Wörter.",
+   "questions": [
+    {
+     "cat": "Alltag",
+     "thema": "Sommerfrische",
+     "q": "Was meinte man früher mit „Sommerfrische“?",
+     "opts": [
+      "Erholungsurlaub auf dem Land",
+      "Ein kühles Getränk",
+      "Leichte Sommerkleidung",
+      "Einen Wetterumschwung"
+     ],
+     "answer": 0,
+     "fact": "In der Sommerfrische erholten sich Städter im Sommer auf dem Land oder in den Bergen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏞️"
+     },
+     "sources": [
+      "https://www.leinetal24.de/welt/urlaub-im-wandel-von-der-sommerfrische-zur-coolcation-zr-94368221.html",
+      "https://www.oberoesterreich.at/sommerfrische.html",
+      "https://en.pons.com/translate/german-english/Sommerfrische"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Stelldichein",
+     "q": "Welches Fremdwort bedeutet dasselbe wie „Stelldichein“?",
+     "opts": [
+      "Parade",
+      "Appell",
+      "Rendezvous",
+      "Audienz"
+     ],
+     "answer": 2,
+     "fact": "Ein Stelldichein ist eine Verabredung, vor allem unter Verliebten. Das Wort ist dem französischen „Rendezvous“ nachgebildet.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌹"
+     },
+     "sources": [
+      "https://kaweah.freedombox.rocks/kiwix/wiktionary_en_all_maxi_2023-04/Stelldichein",
+      "https://www.Deutschunddeutlich.de/contentLD/GD/GSt35fFreutsch.pdf",
+      "https://gw.uni-jena.de/phifakmedia/37160/sprachgeschschule-fremd-lehnwoerter.pdf"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Chaiselongue",
+     "q": "Was bedeutet „Chaiselongue“ wörtlich übersetzt?",
+     "opts": [
+      "Weiches Kissen",
+      "Langer Stuhl",
+      "Kleines Bett",
+      "Breite Bank"
+     ],
+     "answer": 1,
+     "fact": "Die Chaiselongue ist ein Ruhesofa mit Lehne an einer Seite. Französisch „chaise“ heißt Stuhl, „longue“ lang.",
+     "visual": {
+      "type": "emoji",
+      "v": "🛋️"
+     },
+     "sources": [
+      "https://www.wissen.de/wortherkunft/Chaiselongue",
+      "https://www.wissen.de/lexikon/chaiselongue",
+      "https://www.familie.de/familienleben/wort-des-tages-chaiselongue-was-der-begriff-bedeutet-und-woher-er-kommt--01JNNB2JJ4Z1XNR7GT7VEPHVTY"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Gamaschen",
+     "q": "Wo trug man „Gamaschen“?",
+     "opts": [
+      "Auf dem Kopf",
+      "Um den Hals",
+      "An den Händen",
+      "Über Schuh und Knöchel"
+     ],
+     "answer": 3,
+     "fact": "Gamaschen trug man über Schuhen und Strümpfen. Der Name geht auf die Stadt Ghadames in Libyen zurück, bekannt für ihr Leder.",
+     "visual": {
+      "type": "emoji",
+      "v": "🥾"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Gamasche",
+      "https://www.wissen.de/wortherkunft/Gamasche",
+      "https://snl.no/gamasje"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Mumpitz",
+     "q": "Wo wurde das Wort „Mumpitz“ für Unsinn im 19. Jahrhundert bekannt?",
+     "opts": [
+      "Beim Militär",
+      "Im Zirkus",
+      "An der Berliner Börse",
+      "Auf dem Fischmarkt"
+     ],
+     "answer": 2,
+     "fact": "Im Berliner Börsenjargon stand „Mumpitz“ für unsinniges Gerede. Älter ist „Mummelputz“, ein Wort für Vogelscheuche.",
+     "visual": {
+      "type": "emoji",
+      "v": "📉"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Mumpitz",
+      "https://wortschaetze.uni-graz.at/de/wortschaetze/wortschaetze-nach-themen/belegdatenbank-magie/m/mumpitz"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Kaltmamsell",
+     "q": "Was ist die Aufgabe einer „Kaltmamsell“?",
+     "opts": [
+      "Kalte Speisen anrichten",
+      "Eis verkaufen",
+      "Wäsche mangeln",
+      "Den Keller ausfegen"
+     ],
+     "answer": 0,
+     "fact": "Die Kaltmamsell richtet in Gaststätten die kalten Speisen an. „Mamsell“ kommt von „Mademoiselle“.",
+     "visual": {
+      "type": "emoji",
+      "v": "🥗"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Mamsell",
+      "https://en.langenscheidt.com/german-english/kaltmamsell",
+      "https://www.wissen.de/wortherkunft/mamsell"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Oheim",
+     "q": "Welcher Verwandte ist der „Oheim“?",
+     "opts": [
+      "Der Großvater",
+      "Der Schwager",
+      "Der Schwiegersohn",
+      "Der Onkel"
+     ],
+     "answer": 3,
+     "fact": "Oheim ist ein altes Wort für Onkel. Ursprünglich war nur der Bruder der Mutter gemeint – ihre Schwester hieß Muhme.",
+     "visual": {
+      "type": "emoji",
+      "v": "👴"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Oheim",
+      "https://www.duden.de/rechtschreibung/Muhme",
+      "https://www.wissen.de/wortherkunft/onkel"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Bandsalat",
+     "q": "Was war passiert, wenn es „Bandsalat“ gab?",
+     "opts": [
+      "Das Fließband stand still",
+      "Das Tonband war verheddert",
+      "Die Kapelle spielte falsch",
+      "Der Salat war verdorben"
+     ],
+     "answer": 1,
+     "fact": "Beim Bandsalat verhedderte sich das Magnetband der Kassette. Mit einem Bleistift ließ es sich oft wieder aufwickeln.",
+     "visual": {
+      "type": "emoji",
+      "v": "📼"
+     },
+     "sources": [
+      "https://www.srf.ch/kultur/musik/zum-60-geburtstag-musik-am-laufenden-band-als-der-kassettenrekorder-den-ton-angab",
+      "https://www.schwaebische.de/regional/ulm-alb-donau/ulm/warum-die-musikkassette-gerade-ein-revival-erlebt-1888045",
+      "https://studyflix.de/deutsch/deutsche-woerter-8686/alte-deutsche-woerter"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Das Finale",
+   "level": 3,
+   "say": "Runde drei. Das Finale.",
+   "questions": [
+    {
+     "cat": "Sprache",
+     "thema": "Hagestolz",
+     "q": "Wen bezeichnet das alte Wort „Hagestolz“?",
+     "opts": [
+      "Einen stolzen Reiter",
+      "Einen Heckenschneider",
+      "Einen alten Junggesellen",
+      "Einen Dorfschulzen"
+     ],
+     "answer": 2,
+     "fact": "Mit Stolz hat das Wort ursprünglich nichts zu tun. Althochdeutsch hieß es „hagustalt“: Besitzer eines kleinen umzäunten Guts.",
+     "kurz_fakt": "Mit Stolz hat das nichts zu tun: Althochdeutsch hieß es „hagustalt“.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎩"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Hagestolz",
+      "https://www.wissen.de/wortherkunft/Hagestolz"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "blümerant",
+     "q": "Wie fühlt sich jemand, dem „blümerant“ zumute ist?",
+     "opts": [
+      "Flau und schwindelig",
+      "Frisch verliebt",
+      "Fröhlich und beschwingt",
+      "Wütend und gereizt"
+     ],
+     "answer": 0,
+     "fact": "Blümerant kommt vom französischen „bleu mourant“. Das heißt wörtlich „sterbendes Blau“, also blassblau.",
+     "visual": {
+      "type": "emoji",
+      "v": "🥴"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/bluemerant",
+      "https://www.wissen.de/rechtschreibung/bluemerant"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Fisimatenten",
+     "q": "Was bedeutet die Mahnung „Mach keine Fisimatenten!“?",
+     "opts": [
+      "Mach keine Schulden!",
+      "Mach keinen Lärm!",
+      "Mach keine Überstunden!",
+      "Mach keine Umstände!"
+     ],
+     "answer": 3,
+     "fact": "Fisimatenten sind unnötige Umstände oder Ausflüchte. Die Geschichte vom französischen „Visitez ma tente“ ist nur eine Legende.",
+     "visual": {
+      "type": "emoji",
+      "v": "⛺"
+     },
+     "sources": [
+      "https://www.wissen.de/wortherkunft/Fisimatenten",
+      "https://www.freitag.de/autoren/der-freitag/gallizismen-nun-mach-ma-keene-fisimatenten",
+      "https://quillbot.com/de/blog/umgangssprache/fisimatenten/"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Kinkerlitzchen",
+     "q": "Was sind „Kinkerlitzchen“?",
+     "opts": [
+      "Kleine Glöckchen",
+      "Belanglose Kleinigkeiten",
+      "Alte Kinderreime",
+      "Leichte Kopfschmerzen"
+     ],
+     "answer": 1,
+     "fact": "Kinkerlitzchen sind Kleinigkeiten und Nichtigkeiten. Woher das Wort kommt, ist laut Duden ungeklärt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎀"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Kinkerlitzchen",
+      "https://idiome.de-academic.com/1496/Kinkerlitzchen",
+      "https://www.freitag.de/autoren/der-freitag/gallizismen-nun-mach-ma-keene-fisimatenten"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Tausendsassa",
+     "q": "Wen nennt man einen „Tausendsassa“?",
+     "opts": [
+      "Einen Alleskönner",
+      "Einen Millionär",
+      "Einen Vielfraß",
+      "Einen Dauerredner"
+     ],
+     "answer": 0,
+     "fact": "Ein Tausendsassa ist vielseitig begabt. Das Wort entstand aus dem alten Ausruf „sa, sa!“, verstärkt durch „tausend“.",
+     "visual": {
+      "type": "emoji",
+      "v": "🤹"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Tausendsassa",
+      "https://de.wikipedia.org/wiki/Tausendsassa",
+      "https://en.wiktionary.com/wiki/Tausendsassa"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Kladderadatsch",
+     "q": "Was war der „Kladderadatsch“, der ab 1848 in Berlin erschien?",
+     "opts": [
+      "Ein Fahrplan",
+      "Ein Kochbuch",
+      "Eine Satirezeitschrift",
+      "Ein Adressbuch"
+     ],
+     "answer": 2,
+     "fact": "Das Wort ahmt das Klirren und Krachen nach, wenn etwas zu Bruch geht. Die Zeitschrift erschien bis 1944.",
+     "visual": {
+      "type": "number",
+      "v": 1848,
+      "anim": "none",
+      "plain": true,
+      "label": "Berlin"
+     },
+     "sources": [
+      "https://ub.uni-heidelberg.de/fr/helios/digi/kladderadatsch.html",
+      "https://www.wissen.de/lexikon/kladderadatsch",
+      "https://www.familie.de/familienleben/wort-des-tages-kladderadatsch-das-bedeutet-es-wirklich--01JP07GJP6HWD6G1CX1Y2RK9HT"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Droschke",
+     "q": "Was war eine „Droschke“?",
+     "opts": [
+      "Ein Dreschgerät",
+      "Eine Mietkutsche",
+      "Eine Dampflok",
+      "Ein Marktstand"
+     ],
+     "answer": 1,
+     "fact": "Die Droschke war eine leichte Mietkutsche. Das Wort kommt vom russischen „drožki“ für leichter Wagen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚕"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Droschke",
+      "https://www.wissen.de/wortherkunft/Droschke",
+      "https://www.wissen.de/fremdwort/droschke"
+     ],
+     "say_fact": "Die Droschke war eine leichte Mietkutsche. Das Wort kommt vom russischen „droschki“ für leichter Wagen."
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du gewusst?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Übung macht's",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Gut dabei",
+    "sub": "Solides Wortwissen",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "Wortkenner",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Sprachprofi",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du gewusst?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: gut dabei. Sechzehn bis zwanzig: Wortkenner. Und ab einundzwanzig bist du Sprachprofi.",
+   "Schreib dein Ergebnis in die Kommentare. Und welches alte Wort hörst du heute noch in deiner Familie?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-14",
+  "by": "drei Rechercheläufe (je Frage mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Lösungen (nur WebSearch/WebFetch); alle 23 Lösungen übereinstimmend",
+  "changed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   16,
+   17,
+   20,
+   21,
+   23
+  ]
+ },
+ "desc_intro": "Kennst du diese alten Wörter noch? Im Quiz warten 23 Wörter von früher – von Dreikäsehoch und Muckefuck bis Hagestolz und Fisimatenten. Pro Frage hast du 7 Sekunden Zeit, und zu jedem Wort gibt es eine kurze Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#AlteWörter"
+ ],
+ "tags": [
+  "Quiz",
+  "alte Wörter",
+  "Wörter von früher",
+  "Quiz deutsch",
+  "Allgemeinwissen Quiz",
+  "Gedächtnistraining",
+  "Quiz mit Antworten",
+  "Sprache Quiz",
+  "vergessene Wörter",
+  "Quizfragen",
+  "Quiz für Senioren",
+  "früher"
+ ]
+}

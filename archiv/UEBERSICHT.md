@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**23 Folgen, 573 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**24 Folgen, 596 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (7 Folgen, 175 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (8 Folgen, 198 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 24 · 2026-12-15 · Kennst du diese 23 alten Wörter noch?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Dreikäsehoch | Wen nennt man scherzhaft einen „Dreikäsehoch“? | Ein kleines Kind |
+| 2 | Muckefuck | Was kam auf den Tisch, wenn es „Muckefuck“ gab? | Kaffee-Ersatz |
+| 3 | Pantoffelheld | Wer ist ein „Pantoffelheld“? | Ein Ehemann, der kuscht |
+| 4 | Lichtspielhaus | Was ist ein „Lichtspielhaus“? | Ein Kino |
+| 5 | Fernsprecher | Welches Gerät hieß bei der Post amtlich „Fernsprecher“? | Das Telefon |
+| 6 | Backfisch | Wen nannte man früher einen „Backfisch“? | Ein junges Mädchen |
+| 7 | Schabernack | Was treibt jemand, der „Schabernack“ treibt? | Übermütige Streiche |
+| 8 | Lausbub | Was ist ein „Lausbub“? | Ein frecher Junge |
+| 9 | Sommerfrische | Was meinte man früher mit „Sommerfrische“? | Erholungsurlaub auf dem Land |
+| 10 | Stelldichein | Welches Fremdwort bedeutet dasselbe wie „Stelldichein“? | Rendezvous |
+| 11 | Chaiselongue | Was bedeutet „Chaiselongue“ wörtlich übersetzt? | Langer Stuhl |
+| 12 | Gamaschen | Wo trug man „Gamaschen“? | Über Schuh und Knöchel |
+| 13 | Mumpitz | Wo wurde das Wort „Mumpitz“ für Unsinn im 19. Jahrhundert bekannt? | An der Berliner Börse |
+| 14 | Kaltmamsell | Was ist die Aufgabe einer „Kaltmamsell“? | Kalte Speisen anrichten |
+| 15 | Oheim | Welcher Verwandte ist der „Oheim“? | Der Onkel |
+| 16 | Bandsalat | Was war passiert, wenn es „Bandsalat“ gab? | Das Tonband war verheddert |
+| 17 | Hagestolz | Wen bezeichnet das alte Wort „Hagestolz“? | Einen alten Junggesellen |
+| 18 | blümerant | Wie fühlt sich jemand, dem „blümerant“ zumute ist? | Flau und schwindelig |
+| 19 | Fisimatenten | Was bedeutet die Mahnung „Mach keine Fisimatenten!“? | Mach keine Umstände! |
+| 20 | Kinkerlitzchen | Was sind „Kinkerlitzchen“? | Belanglose Kleinigkeiten |
+| 21 | Tausendsassa | Wen nennt man einen „Tausendsassa“? | Einen Alleskönner |
+| 22 | Kladderadatsch | Was war der „Kladderadatsch“, der ab 1848 in Berlin erschien? | Eine Satirezeitschrift |
+| 23 | Droschke | Was war eine „Droschke“? | Eine Mietkutsche |
 
 ## Folge 23 · 2026-12-12 · Wahr oder falsch? So war das früher – 30 Behauptungen
 
@@ -336,32 +364,4 @@ Die neuesten 12 Folgen:
 | 21 | Eibe | Welcher heimische Nadelbaum trägt rote, beerenartige Früchte statt Zapfen? | Eibe |
 | 22 | Zelle | An welchem Material entdeckte Robert Hooke 1665 unter dem Mikroskop die Zellen? | An Kork |
 | 23 | Lise Meitner | Welchen Vorgang deutete Lise Meitner 1939 mit ihrem Neffen Otto Frisch als Erste richtig? | Die Kernspaltung |
-
-## Folge 12 · 2026-11-25 · Geschichts-Quiz: 23 Fragen zum 20. Jahrhundert
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Titanic | In welche Stadt sollte die erste Fahrt der Titanic 1912 führen? | New York |
-| 2 | Roald Amundsen | Welchen Ort erreichte Roald Amundsen 1911 als Erster? | Südpol |
-| 3 | Marie Curie | In welchen beiden Fächern erhielt Marie Curie einen Nobelpreis? | Physik und Chemie |
-| 4 | Albert Schweitzer | In welchem heutigen Land baute Albert Schweitzer ab 1913 sein Urwaldspital auf? | Gabun |
-| 5 | Kaiser Wilhelm II. | In welches Land ging Kaiser Wilhelm II. im November 1918 ins Exil? | Niederlande |
-| 6 | Charles Lindbergh | Wo landete Charles Lindbergh 1927 nach seinem Alleinflug über den Atlantik? | Paris |
-| 7 | Penicillin | Wer entdeckte 1928 das Penicillin? | Alexander Fleming |
-| 8 | Mahatma Gandhi | Gegen welche Abgabe protestierte Mahatma Gandhi 1930 mit einem langen Fußmarsch? | Salzsteuer |
-| 9 | Thor Heyerdahl | Womit fuhr Thor Heyerdahl 1947 von Peru aus über den Pazifik? | Mit einem Floß |
-| 10 | Grundgesetz | In welchem Jahr trat das Grundgesetz der Bundesrepublik in Kraft? | 1949 |
-| 11 | Winston Churchill | Welchen Nobelpreis erhielt Winston Churchill 1953? | Literatur |
-| 12 | Gastarbeiter | Mit welchem Land schloss die Bundesrepublik 1955 ihr erstes Anwerbeabkommen? | Italien |
-| 13 | Elvis in Deutschland | In welchem Bundesland war Elvis Presley ab 1958 als Soldat stationiert? | Hessen |
-| 14 | Kubakrise | Was richteten Washington und Moskau 1963 nach der Kubakrise ein? | Den „heißen Draht“ |
-| 15 | Kennedy in Berlin | Vor welchem Rathaus sagte John F. Kennedy 1963 „Ich bin ein Berliner“? | Rathaus Schöneberg |
-| 16 | Farbfernsehen 1967 | Wer startete 1967 in der Bundesrepublik per Knopfdruck das Farbfernsehen? | Willy Brandt |
-| 17 | Woodstock | Auf welchem Gelände fand 1969 das Woodstock-Festival statt? | Auf einer Milchfarm |
-| 18 | Olympia 1972 | Welches Tier war das Maskottchen der Olympischen Spiele 1972 in München? | Ein Dackel |
-| 19 | Autofreier Sonntag | Wie viele autofreie Sonntage gab es Ende 1973 in der Bundesrepublik? | Vier |
-| 20 | Walkman | Welches Unternehmen brachte 1979 den Walkman auf den Markt? | Sony |
-| 21 | Montagsdemonstrationen | In welcher Stadt begannen 1989 die Montagsdemonstrationen? | Leipzig |
-| 22 | Nelson Mandela | Wie viele Jahre saß Nelson Mandela in Haft, bevor er 1990 freikam? | 27 Jahre |
-| 23 | Dolly das Schaf | In welchem Land kam 1996 das Klonschaf Dolly zur Welt? | Schottland |
 

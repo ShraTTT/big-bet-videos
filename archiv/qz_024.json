@@ -1,0 +1,194 @@
+{
+ "id": "qz_024",
+ "nr": 24,
+ "datum": "2026-12-15",
+ "titel": "Kennst du diese 23 alten Wörter noch?",
+ "format": "quiz",
+ "thema": "Kennst du diese alten Wörter noch? (alte Wörter von früher)",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Sprache",
+   "thema": "Dreikäsehoch",
+   "q": "Wen nennt man scherzhaft einen „Dreikäsehoch“?",
+   "a": "Ein kleines Kind",
+   "fakt": "So nennt man scherzhaft ein kleines Kind. Wörtlich heißt das: gerade einmal drei Käse hoch."
+  },
+  {
+   "n": 2,
+   "kat": "Alltag",
+   "thema": "Muckefuck",
+   "q": "Was kam auf den Tisch, wenn es „Muckefuck“ gab?",
+   "a": "Kaffee-Ersatz",
+   "fakt": "Muckefuck ist Ersatzkaffee, etwa aus Gerste, Malz oder Zichorie. Zur Herkunft des Wortes gibt es mehrere Deutungen."
+  },
+  {
+   "n": 3,
+   "kat": "Sprache",
+   "thema": "Pantoffelheld",
+   "q": "Wer ist ein „Pantoffelheld“?",
+   "a": "Ein Ehemann, der kuscht",
+   "fakt": "Bei ihm hat zu Hause die Ehefrau das Sagen. Schuh und Fuß galten im alten deutschen Recht als Zeichen der Herrschaft."
+  },
+  {
+   "n": 4,
+   "kat": "Kultur",
+   "thema": "Lichtspielhaus",
+   "q": "Was ist ein „Lichtspielhaus“?",
+   "a": "Ein Kino",
+   "fakt": "„Lichtspiel“ ist ein anderes Wort für Film. „Kino“ ist ein Kurzwort für „Kinematograf“."
+  },
+  {
+   "n": 5,
+   "kat": "Technik",
+   "thema": "Fernsprecher",
+   "q": "Welches Gerät hieß bei der Post amtlich „Fernsprecher“?",
+   "a": "Das Telefon",
+   "fakt": "Generalpostmeister Heinrich von Stephan führte 1877 das Telefon in Deutschland ein. Er bekämpfte Fremdwörter in der Post."
+  },
+  {
+   "n": 6,
+   "kat": "Sprache",
+   "thema": "Backfisch",
+   "q": "Wen nannte man früher einen „Backfisch“?",
+   "a": "Ein junges Mädchen",
+   "fakt": "Backfisch hieß ein Mädchen im Alter von etwa 14 bis 17 Jahren. Heute sagt man dazu Teenager."
+  },
+  {
+   "n": 7,
+   "kat": "Sprache",
+   "thema": "Schabernack",
+   "q": "Was treibt jemand, der „Schabernack“ treibt?",
+   "a": "Übermütige Streiche",
+   "fakt": "Schabernack ist ein übermütiger Streich. Das Wort gab es schon im Mittelalter – woher es kommt, ist ungeklärt."
+  },
+  {
+   "n": 8,
+   "kat": "Kultur",
+   "thema": "Lausbub",
+   "q": "Was ist ein „Lausbub“?",
+   "a": "Ein frecher Junge",
+   "fakt": "Ein Lausbub ist ein frecher Junge, der gern Streiche spielt. Bekannt sind Ludwig Thomas „Lausbubengeschichten“ von 1905."
+  },
+  {
+   "n": 9,
+   "kat": "Alltag",
+   "thema": "Sommerfrische",
+   "q": "Was meinte man früher mit „Sommerfrische“?",
+   "a": "Erholungsurlaub auf dem Land",
+   "fakt": "In der Sommerfrische erholten sich Städter im Sommer auf dem Land oder in den Bergen."
+  },
+  {
+   "n": 10,
+   "kat": "Sprache",
+   "thema": "Stelldichein",
+   "q": "Welches Fremdwort bedeutet dasselbe wie „Stelldichein“?",
+   "a": "Rendezvous",
+   "fakt": "Ein Stelldichein ist eine Verabredung, vor allem unter Verliebten. Das Wort ist dem französischen „Rendezvous“ nachgebildet."
+  },
+  {
+   "n": 11,
+   "kat": "Alltag",
+   "thema": "Chaiselongue",
+   "q": "Was bedeutet „Chaiselongue“ wörtlich übersetzt?",
+   "a": "Langer Stuhl",
+   "fakt": "Die Chaiselongue ist ein Ruhesofa mit Lehne an einer Seite. Französisch „chaise“ heißt Stuhl, „longue“ lang."
+  },
+  {
+   "n": 12,
+   "kat": "Alltag",
+   "thema": "Gamaschen",
+   "q": "Wo trug man „Gamaschen“?",
+   "a": "Über Schuh und Knöchel",
+   "fakt": "Gamaschen trug man über Schuhen und Strümpfen. Der Name geht auf die Stadt Ghadames in Libyen zurück, bekannt für ihr Leder."
+  },
+  {
+   "n": 13,
+   "kat": "Sprache",
+   "thema": "Mumpitz",
+   "q": "Wo wurde das Wort „Mumpitz“ für Unsinn im 19. Jahrhundert bekannt?",
+   "a": "An der Berliner Börse",
+   "fakt": "Im Berliner Börsenjargon stand „Mumpitz“ für unsinniges Gerede. Älter ist „Mummelputz“, ein Wort für Vogelscheuche."
+  },
+  {
+   "n": 14,
+   "kat": "Alltag",
+   "thema": "Kaltmamsell",
+   "q": "Was ist die Aufgabe einer „Kaltmamsell“?",
+   "a": "Kalte Speisen anrichten",
+   "fakt": "Die Kaltmamsell richtet in Gaststätten die kalten Speisen an. „Mamsell“ kommt von „Mademoiselle“."
+  },
+  {
+   "n": 15,
+   "kat": "Sprache",
+   "thema": "Oheim",
+   "q": "Welcher Verwandte ist der „Oheim“?",
+   "a": "Der Onkel",
+   "fakt": "Oheim ist ein altes Wort für Onkel. Ursprünglich war nur der Bruder der Mutter gemeint – ihre Schwester hieß Muhme."
+  },
+  {
+   "n": 16,
+   "kat": "Technik",
+   "thema": "Bandsalat",
+   "q": "Was war passiert, wenn es „Bandsalat“ gab?",
+   "a": "Das Tonband war verheddert",
+   "fakt": "Beim Bandsalat verhedderte sich das Magnetband der Kassette. Mit einem Bleistift ließ es sich oft wieder aufwickeln."
+  },
+  {
+   "n": 17,
+   "kat": "Sprache",
+   "thema": "Hagestolz",
+   "q": "Wen bezeichnet das alte Wort „Hagestolz“?",
+   "a": "Einen alten Junggesellen",
+   "fakt": "Mit Stolz hat das Wort ursprünglich nichts zu tun. Althochdeutsch hieß es „hagustalt“: Besitzer eines kleinen umzäunten Guts."
+  },
+  {
+   "n": 18,
+   "kat": "Sprache",
+   "thema": "blümerant",
+   "q": "Wie fühlt sich jemand, dem „blümerant“ zumute ist?",
+   "a": "Flau und schwindelig",
+   "fakt": "Blümerant kommt vom französischen „bleu mourant“. Das heißt wörtlich „sterbendes Blau“, also blassblau."
+  },
+  {
+   "n": 19,
+   "kat": "Sprache",
+   "thema": "Fisimatenten",
+   "q": "Was bedeutet die Mahnung „Mach keine Fisimatenten!“?",
+   "a": "Mach keine Umstände!",
+   "fakt": "Fisimatenten sind unnötige Umstände oder Ausflüchte. Die Geschichte vom französischen „Visitez ma tente“ ist nur eine Legende."
+  },
+  {
+   "n": 20,
+   "kat": "Sprache",
+   "thema": "Kinkerlitzchen",
+   "q": "Was sind „Kinkerlitzchen“?",
+   "a": "Belanglose Kleinigkeiten",
+   "fakt": "Kinkerlitzchen sind Kleinigkeiten und Nichtigkeiten. Woher das Wort kommt, ist laut Duden ungeklärt."
+  },
+  {
+   "n": 21,
+   "kat": "Sprache",
+   "thema": "Tausendsassa",
+   "q": "Wen nennt man einen „Tausendsassa“?",
+   "a": "Einen Alleskönner",
+   "fakt": "Ein Tausendsassa ist vielseitig begabt. Das Wort entstand aus dem alten Ausruf „sa, sa!“, verstärkt durch „tausend“."
+  },
+  {
+   "n": 22,
+   "kat": "Geschichte",
+   "thema": "Kladderadatsch",
+   "q": "Was war der „Kladderadatsch“, der ab 1848 in Berlin erschien?",
+   "a": "Eine Satirezeitschrift",
+   "fakt": "Das Wort ahmt das Klirren und Krachen nach, wenn etwas zu Bruch geht. Die Zeitschrift erschien bis 1944."
+  },
+  {
+   "n": 23,
+   "kat": "Alltag",
+   "thema": "Droschke",
+   "q": "Was war eine „Droschke“?",
+   "a": "Eine Mietkutsche",
+   "fakt": "Die Droschke war eine leichte Mietkutsche. Das Wort kommt vom russischen „drožki“ für leichter Wagen."
+  }
+ ]
+}
