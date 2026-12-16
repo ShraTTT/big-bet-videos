@@ -1,0 +1,698 @@
+{
+ "id": "qz_025",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Schulwissen-Quiz: Weißt du das noch? 23 Fragen zum Mitraten",
+ "theme": "Gedächtnistraining: Weißt du das noch aus der Schule? (Rechnen, Deutsch, Erdkunde, Sachkunde)",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Schulwissen-Quiz",
+  "hook": [
+   "Weißt du das noch aus der Schule?",
+   "Fünf Fragen aus der Schulzeit – weißt du sie noch?"
+  ],
+  "titel": [
+   "Weißt du das noch aus der Schule? 5 schnelle Fragen",
+   "Schulwissen im Schnelltest: Wie viele von 5 weißt du?",
+   "Rechnen, Deutsch, Erdkunde: Schaffst du diese 5 Fragen?"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Weißt du das noch aus der <em>Schule</em>?",
+  "headline": "Schulwissen-Quiz",
+  "sub": "Quiz um Fünf · Folge 25",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "23 Fragen",
+    "s": "Rechnen, Deutsch, Erdkunde, Sachkunde"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jeder Antwort"
+   }
+  ],
+  "say": [
+   "Weißt du das noch aus der Schule?",
+   "Dreiundzwanzig Fragen, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Wie in der Grundschule",
+   "level": 1,
+   "say": "Runde eins. Wie in der Grundschule.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es etwas schwerer.",
+   "questions": [
+    {
+     "cat": "Mathematik",
+     "thema": "Einmaleins",
+     "q": "Was ergibt 7 mal 8?",
+     "opts": [
+      "54",
+      "56",
+      "63",
+      "64"
+     ],
+     "answer": 1,
+     "fact": "Merkhilfe: fünf, sechs, sieben, acht – 56 ist 7 mal 8. Das kleine Einmaleins reicht bis 10 mal 10.",
+     "visual": {
+      "type": "number",
+      "v": 56,
+      "label": "7 mal 8"
+     },
+     "sources": [
+      "Rechnung: 7 x 8 = 56",
+      "https://studyflix.de/mathematik/einmaleins-3515",
+      "https://www.studysmarter.de/schule/mathe/algebra/einmaleins/"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Weser",
+     "q": "Welcher Fluss entsteht aus Werra und Fulda?",
+     "opts": [
+      "Weser",
+      "Elbe",
+      "Main",
+      "Ems"
+     ],
+     "answer": 0,
+     "fact": "In Hann. Münden fließen Werra und Fulda zusammen. Von dort sind es rund 450 Kilometer bis zur Nordsee.",
+     "visual": {
+      "type": "number",
+      "v": 450,
+      "label": "bis zur Nordsee",
+      "suffix": " km"
+     },
+     "sources": [
+      "https://www.lwl.org/westfalen-regional-download/PDF/282_Weser.pdf",
+      "https://en.wikipedia.org/wiki/Weser"
+     ],
+     "say_fact": "In Hannoversch Münden fließen Werra und Fulda zusammen. Von dort sind es rund 450 Kilometer bis zur Nordsee."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Steter Tropfen höhlt den Stein",
+     "q": "Wie endet das Sprichwort: „Steter Tropfen höhlt …“?",
+     "opts": [
+      "… das Fass",
+      "… die Hand",
+      "… das Dach",
+      "… den Stein"
+     ],
+     "answer": 3,
+     "fact": "Schon der römische Dichter Ovid schrieb vor rund 2.000 Jahren vom Tropfen, der den Stein höhlt.",
+     "visual": {
+      "type": "emoji",
+      "v": "💧"
+     },
+     "sources": [
+      "https://culture.wursten.be/a-water-drop-hollows-a-stone/",
+      "https://www.worldhistory.org/ovid"
+     ],
+     "say_q": "Wie endet das Sprichwort: Steter Tropfen höhlt?",
+     "say_opts": [
+      "das Fass",
+      "die Hand",
+      "das Dach",
+      "den Stein"
+     ]
+    },
+    {
+     "cat": "Mathematik",
+     "thema": "Würfel",
+     "q": "Wie viele Ecken hat ein Würfel?",
+     "opts": [
+      "Vier",
+      "Sechs",
+      "Acht",
+      "Zwölf"
+     ],
+     "answer": 2,
+     "fact": "Ein Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen.",
+     "visual": {
+      "type": "number",
+      "v": 8,
+      "label": "Ecken"
+     },
+     "sources": [
+      "https://www.lernhelfer.de/schuelerlexikon/mathematik/artikel/platonische-koerper",
+      "https://studyflix.de/mathematik/geometrische-koerper-2617"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Tonne",
+     "q": "Wie viele Kilogramm hat eine Tonne?",
+     "opts": [
+      "100 Kilogramm",
+      "1.000 Kilogramm",
+      "10.000 Kilogramm",
+      "100.000 Kilogramm"
+     ],
+     "answer": 1,
+     "fact": "Eine Tonne sind 1.000 Kilogramm. Der Zentner wiegt in Deutschland 50 Kilogramm, der Doppelzentner 100.",
+     "visual": {
+      "type": "number",
+      "v": 1000,
+      "label": "Kilogramm"
+     },
+     "sources": [
+      "https://www.chemie.de/lexikon/Tonne_(Einheit).html",
+      "https://en.wikipedia.org/wiki/Zentner",
+      "https://www.kuechenfibel.de/faq/ist-ein-zentner-50-oder-100-kg"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Akkusativ",
+     "q": "Nach welchem Fall fragt man mit „Wen oder was?“",
+     "opts": [
+      "Akkusativ",
+      "Dativ",
+      "Genitiv",
+      "Nominativ"
+     ],
+     "answer": 0,
+     "fact": "Der Akkusativ ist der vierte Fall. Nach dem Nominativ fragt man „Wer oder was?“, nach dem Dativ „Wem?“.",
+     "visual": {
+      "type": "tile",
+      "v": "4."
+     },
+     "sources": [
+      "https://studyflix.de/deutsch/4-faelle-3683",
+      "https://quillbot.com/de/blog/faelle/akkusativ/"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Seine",
+     "q": "Durch welche Hauptstadt fließt die Seine?",
+     "opts": [
+      "London",
+      "Brüssel",
+      "Paris",
+      "Madrid"
+     ],
+     "answer": 2,
+     "fact": "Die Seine entspringt in Burgund. Nach mehr als 750 Kilometern mündet sie bei Le Havre ins Meer.",
+     "visual": {
+      "type": "flag",
+      "code": "fr"
+     },
+     "sources": [
+      "https://www.france.fr/de/artikel/seine/",
+      "https://www.wissen.de/lexikon/seine",
+      "https://snl.no/Seine_-_elv"
+     ],
+     "say_q": "Durch welche Hauptstadt fließt die Sähn?",
+     "say_fact": "Die Sähn entspringt in Burgund. Nach mehr als 750 Kilometern mündet sie bei Lö Awr ins Meer."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Wochentagsnamen",
+     "q": "Welcher Wochentag heißt in Norddeutschland oft „Sonnabend“?",
+     "opts": [
+      "Freitag",
+      "Sonntag",
+      "Montag",
+      "Samstag"
+     ],
+     "answer": 3,
+     "fact": "Sonnabend hieß ursprünglich der Abend vor dem Sonntag. Üblich ist das Wort vor allem in Nord- und Ostdeutschland.",
+     "visual": {
+      "type": "emoji",
+      "v": "📅"
+     },
+     "sources": [
+      "https://fis.uni-bamberg.de/server/api/core/bitstreams/7378d669-5136-46f1-940d-191a71486061/content",
+      "https://www.duden.de/rechtschreibung/sonnabends",
+      "https://en.wiktionary.org/wiki/Sonnabend"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Für Fortgeschrittene",
+   "level": 2,
+   "say": "Runde zwei. Für Fortgeschrittene.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt kommt das Finale.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Im Finale warten die schwersten Fragen.",
+   "questions": [
+    {
+     "cat": "Mathematik",
+     "thema": "Punkt vor Strich",
+     "q": "Was ergibt 3 + 4 × 5?",
+     "opts": [
+      "17",
+      "23",
+      "27",
+      "35"
+     ],
+     "answer": 1,
+     "fact": "Punkt vor Strich: Erst wird malgenommen, dann zusammengezählt – also 3 plus 20.",
+     "visual": {
+      "type": "number",
+      "v": 23,
+      "label": "3 + 20"
+     },
+     "sources": [
+      "Rechnung: 4 x 5 = 20, 3 + 20 = 23",
+      "https://studyflix.de/mathematik/punkt-vor-strich-2819",
+      "https://www.mat.univie.ac.at/~westra/wenzgasse_2013_2014/math_klasse1e/punktvorstrich.pdf"
+     ],
+     "say_q": "Was ergibt drei plus vier mal fünf?"
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Großglockner",
+     "q": "Wie heißt der höchste Berg Österreichs?",
+     "opts": [
+      "Wildspitze",
+      "Dachstein",
+      "Großglockner",
+      "Großvenediger"
+     ],
+     "answer": 2,
+     "fact": "Der Großglockner in den Hohen Tauern ist 3.798 Meter hoch. Erstmals bestiegen wurde er im Jahr 1800.",
+     "visual": {
+      "type": "number",
+      "v": 3798,
+      "label": "Höhe",
+      "suffix": " m"
+     },
+     "sources": [
+      "https://www.grossglockner.at/en/nature-experience-grossglockner/history-grossglockner",
+      "https://austria-forum.org/af/AustriaWiki/Gro%C3%9Fglockner",
+      "https://bergwelten.com/a/bergportrait-grossglockner-3-798-m"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Verb",
+     "q": "Wie heißen „Tunwörter“ in der Fachsprache?",
+     "opts": [
+      "Verben",
+      "Nomen",
+      "Adjektive",
+      "Artikel"
+     ],
+     "answer": 0,
+     "fact": "Verben sind Tunwörter wie laufen oder lachen. Hauptwörter heißen Nomen, Wiewörter heißen Adjektive.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏃"
+     },
+     "sources": [
+      "https://quillbot.com/de/blog/deutsche-sprache/wortarten/",
+      "https://www.wissen.de//lexikon/verb",
+      "https://www.duden.de/hilfe/wortart"
+     ]
+    },
+    {
+     "cat": "Mathematik",
+     "thema": "Prozent",
+     "q": "Wie viel sind 25 Prozent von 200?",
+     "opts": [
+      "20",
+      "25",
+      "40",
+      "50"
+     ],
+     "answer": 3,
+     "fact": "25 Prozent sind ein Viertel – und ein Viertel von 200 ist 50. Prozent kommt von italienisch „per cento“: für hundert.",
+     "visual": {
+      "type": "number",
+      "v": 50,
+      "label": "ein Viertel"
+     },
+     "sources": [
+      "Rechnung: 200 : 4 = 50",
+      "https://www.duden.de/rechtschreibung/Prozent",
+      "https://www.chemie.de/lexikon/Prozent.html"
+     ],
+     "say_fact": "25 Prozent sind ein Viertel, und ein Viertel von 200 ist 50. Prozent kommt von italienisch per tschento: für hundert."
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Äquator",
+     "q": "Wie lang ist der Äquator ungefähr?",
+     "opts": [
+      "4.000 Kilometer",
+      "40.000 Kilometer",
+      "400.000 Kilometer",
+      "4 Millionen Kilometer"
+     ],
+     "answer": 1,
+     "fact": "Der Äquator misst rund 40.075 Kilometer. Er teilt die Erde in Nord- und Südhalbkugel.",
+     "visual": {
+      "type": "number",
+      "v": 40075,
+      "label": "Äquator",
+      "suffix": " km"
+     },
+     "sources": [
+      "https://education.nationalgeographic.org/resource/equator",
+      "https://www.timeanddate.com/geography/equator.html"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Evolution",
+     "q": "Welcher Naturforscher erklärte die Evolution durch natürliche Auslese?",
+     "opts": [
+      "Alexander von Humboldt",
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Carl von Linné"
+     ],
+     "answer": 2,
+     "fact": "Darwins Hauptwerk „Über die Entstehung der Arten“ erschien 1859. Die erste Auflage war sofort vergriffen.",
+     "visual": {
+      "type": "number",
+      "v": 1859,
+      "label": "Hauptwerk",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://blog.library.si.edu/blog/2009/11/24/darwins-on-the-origin-of-species-was-published-today-in-1859",
+      "https://www.history.com/this-day-in-history/origin-of-species-is-published-2",
+      "https://www.christs.cam.ac.uk/node/1097",
+      "https://spektrum.de/news/das-buch-des-lebens/1015035"
+     ],
+     "say_opts": [
+      "Alexander von Humboldt",
+      "Gregor Mendel",
+      "Tscharls Darwin",
+      "Carl von Linnee"
+     ]
+    },
+    {
+     "cat": "Mathematik",
+     "thema": "Quersumme",
+     "q": "Wie groß ist die Quersumme der Zahl 345?",
+     "opts": [
+      "12",
+      "15",
+      "34",
+      "60"
+     ],
+     "answer": 0,
+     "fact": "3 plus 4 plus 5 ergibt 12. Ist die Quersumme durch 3 teilbar, dann ist es auch die Zahl selbst.",
+     "visual": {
+      "type": "number",
+      "v": 12,
+      "label": "3 + 4 + 5"
+     },
+     "sources": [
+      "Rechnung: 3 + 4 + 5 = 12",
+      "https://www.math.uni-konstanz.de/~huynh/Vorkurs2015/Vorlesung_03.pdf",
+      "https://studyflix.de/mathematik/quersumme-3361"
+     ],
+     "say_q": "Wie groß ist die Quersumme der Zahl dreihundertfünfundvierzig?"
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Erlkönig",
+     "q": "Wer schrieb den „Erlkönig“: „Wer reitet so spät durch Nacht und Wind?“",
+     "opts": [
+      "Schiller",
+      "Fontane",
+      "Heine",
+      "Goethe"
+     ],
+     "answer": 3,
+     "fact": "Goethe schrieb die Ballade 1782. Franz Schubert vertonte sie 1815 mit erst 18 Jahren.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐎"
+     },
+     "sources": [
+      "https://www.open.edu/openlearn/history-the-arts/history-art/schuberts-lieder-settings-goethes-poems/content-section-4.4",
+      "https://en.wikipedia.org/wiki/Erlk%C3%B6nig"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Einser-Schüler",
+   "level": 3,
+   "say": "Runde drei. Für Einser-Schüler.",
+   "questions": [
+    {
+     "cat": "Mathematik",
+     "thema": "Pythagoras",
+     "q": "Welcher Lehrsatz lautet a² + b² = c²?",
+     "opts": [
+      "Satz des Pythagoras",
+      "Satz des Thales",
+      "Strahlensatz",
+      "Dreisatz"
+     ],
+     "answer": 0,
+     "fact": "Der Satz gilt in jedem rechtwinkligen Dreieck. Die Regel kannten schon die Babylonier lange vor Pythagoras.",
+     "visual": {
+      "type": "emoji",
+      "v": "📐"
+     },
+     "sources": [
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/",
+      "https://livescience.com/earliest-form-of-pythagorean-triplet"
+     ],
+     "say_q": "Welcher Lehrsatz lautet: a Quadrat plus b Quadrat gleich c Quadrat?"
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Duden",
+     "q": "Wessen Wörterbuch von 1880 prägt bis heute die deutsche Rechtschreibung?",
+     "opts": [
+      "Adam Riese",
+      "Wilhelm Busch",
+      "Konrad Duden",
+      "Adolph Knigge"
+     ],
+     "answer": 2,
+     "fact": "Konrad Duden war Gymnasialdirektor. Sein Wörterbuch von 1880 enthielt rund 27.000 Stichwörter.",
+     "visual": {
+      "type": "number",
+      "v": 1880,
+      "label": "erster Duden",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.duden.de/ueber_duden/der-urduden",
+      "https://superleipzig.de/superlative/130-Erster-Duden.html",
+      "https://www.derstandard.at/story/1756703/konrad-duden-listiger-neuerer-der-sprache"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Galileo Galilei",
+     "q": "Welches Gerät richtete Galileo Galilei 1609 auf den Himmel?",
+     "opts": [
+      "Mikroskop",
+      "Fernrohr",
+      "Sextant",
+      "Barometer"
+     ],
+     "answer": 1,
+     "fact": "Mit seinem Fernrohr entdeckte Galilei Berge auf dem Mond. Erfunden wurde das Gerät kurz zuvor in den Niederlanden.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔭"
+     },
+     "sources": [
+      "https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/galileo-and-the-telescope/",
+      "https://galileo.phys.virginia.edu/classes/109N/lectures/galtel.htm"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Sofia",
+     "q": "Wie heißt die Hauptstadt von Bulgarien?",
+     "opts": [
+      "Bukarest",
+      "Belgrad",
+      "Budapest",
+      "Sofia"
+     ],
+     "answer": 3,
+     "fact": "Sofia liegt am Fuß des Witoscha-Gebirges. In der Antike hieß die Stadt Serdica.",
+     "visual": {
+      "type": "flag",
+      "code": "bg"
+     },
+     "sources": [
+      "https://erasmus.uni-sofia.bg/site/income/about-bulgaria/sofia/",
+      "https://www.sofia.bg/web/sofia-municipality/history",
+      "https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/sofia-hauptstadt-bulgariens"
+     ]
+    },
+    {
+     "cat": "Mathematik",
+     "thema": "Million und Milliarde",
+     "q": "Wie viele Nullen hat eine Milliarde?",
+     "opts": [
+      "Sechs",
+      "Acht",
+      "Neun",
+      "Zwölf"
+     ],
+     "answer": 2,
+     "fact": "Eine Milliarde sind tausend Millionen – eine 1 mit 9 Nullen. Im Englischen heißt sie „billion“.",
+     "visual": {
+      "type": "number",
+      "v": 9,
+      "label": "Nullen"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Milliarde",
+      "https://dictionaryblog.cambridge.org/2015/10/15/how-rich-is-a-billionaire/"
+     ],
+     "say_fact": "Eine Milliarde sind tausend Millionen, eine Eins mit neun Nullen. Im Englischen heißt sie Billjen."
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Lichtgeschwindigkeit",
+     "q": "Wie weit kommt das Licht in einer Sekunde ungefähr?",
+     "opts": [
+      "300 Kilometer",
+      "3.000 Kilometer",
+      "30.000 Kilometer",
+      "300.000 Kilometer"
+     ],
+     "answer": 3,
+     "fact": "Im luftleeren Raum sind es rund 299.792 Kilometer pro Sekunde. Das reicht für gut sieben Erdumrundungen.",
+     "visual": {
+      "type": "number",
+      "v": 300000,
+      "label": "je Sekunde",
+      "suffix": " km"
+     },
+     "sources": [
+      "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/die-lichtgeschwindigkeit-und-ihre-bestimmung",
+      "https://www.wissenschaft.de/bdwplus/schnell-wie-das-licht/",
+      "https://studyflix.de/physik/lichtgeschwindigkeit-2399"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Absoluter Nullpunkt",
+     "q": "Bei welcher Temperatur liegt der absolute Nullpunkt?",
+     "opts": [
+      "Minus 100 Grad Celsius",
+      "Minus 273 Grad Celsius",
+      "Minus 500 Grad Celsius",
+      "Minus 1.000 Grad Celsius"
+     ],
+     "answer": 1,
+     "fact": "Kälter geht es nicht: Genau sind es minus 273,15 Grad Celsius. Dort beginnt die Kelvin-Skala mit null Kelvin.",
+     "visual": {
+      "type": "emoji",
+      "v": "❄️"
+     },
+     "sources": [
+      "https://www.chemie.de/lexikon/Absoluter_Nullpunkt.html",
+      "https://www.wetterkontor.de/de/lexikon/absoluter-nullpunkt-der-temperatur.html"
+     ],
+     "say_fact": "Kälter geht es nicht: Genau sind es minus zweihundertdreiundsiebzig Komma eins fünf Grad Celsius. Dort beginnt die Kelvin-Skala mit null Kelvin.",
+     "kurz_fakt": "Kälter geht es nicht: Genau sind es minus 273,15 Grad Celsius."
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du gewusst?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Übung macht's",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Gut gemerkt",
+    "sub": "Vieles sitzt noch",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "Sehr gut",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Note Eins",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du gewusst?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: gut gemerkt. Sechzehn bis zwanzig: sehr gut. Und ab einundzwanzig gibt es die Note Eins.",
+   "Schreib dein Ergebnis in die Kommentare. Und welches Schulfach mochtest du am liebsten?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-16",
+  "by": "zwei Rechercheläufe (je Frage mindestens zwei geöffnete, unabhängige Quellen; reine Rechenaufgaben: Rechnung plus Quelle) und ein getrennter Prüflauf ohne Kenntnis der Lösungen (nur WebSearch/WebFetch); alle 23 Lösungen übereinstimmend",
+  "changed": [
+   8,
+   12,
+   14,
+   16,
+   19,
+   20,
+   21,
+   22
+  ]
+ },
+ "desc_intro": "Weißt du das noch aus der Schule? Im Schulwissen-Quiz warten 23 Fragen aus Rechnen, Deutsch, Erdkunde und Sachkunde – vom Einmaleins bis zum Satz des Pythagoras. Pro Frage hast du 7 Sekunden Zeit, und zu jeder Antwort gibt es eine kurze Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#Schulwissen"
+ ],
+ "tags": [
+  "Quiz",
+  "Schulwissen",
+  "Schulwissen Quiz",
+  "Allgemeinwissen Quiz",
+  "Gedächtnistraining",
+  "Quiz deutsch",
+  "Quiz mit Antworten",
+  "Quizfragen",
+  "Allgemeinbildung",
+  "Gehirnjogging",
+  "Quiz für Senioren",
+  "Schule früher"
+ ]
+}

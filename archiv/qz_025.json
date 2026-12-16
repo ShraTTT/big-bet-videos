@@ -1,0 +1,194 @@
+{
+ "id": "qz_025",
+ "nr": 25,
+ "datum": "2026-12-17",
+ "titel": "Schulwissen-Quiz: Weißt du das noch? 23 Fragen zum Mitraten",
+ "format": "quiz",
+ "thema": "Gedächtnistraining: Weißt du das noch aus der Schule? (Rechnen, Deutsch, Erdkunde, Sachkunde)",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Mathematik",
+   "thema": "Einmaleins",
+   "q": "Was ergibt 7 mal 8?",
+   "a": "56",
+   "fakt": "Merkhilfe: fünf, sechs, sieben, acht – 56 ist 7 mal 8. Das kleine Einmaleins reicht bis 10 mal 10."
+  },
+  {
+   "n": 2,
+   "kat": "Erdkunde",
+   "thema": "Weser",
+   "q": "Welcher Fluss entsteht aus Werra und Fulda?",
+   "a": "Weser",
+   "fakt": "In Hann. Münden fließen Werra und Fulda zusammen. Von dort sind es rund 450 Kilometer bis zur Nordsee."
+  },
+  {
+   "n": 3,
+   "kat": "Sprache",
+   "thema": "Steter Tropfen höhlt den Stein",
+   "q": "Wie endet das Sprichwort: „Steter Tropfen höhlt …“?",
+   "a": "… den Stein",
+   "fakt": "Schon der römische Dichter Ovid schrieb vor rund 2.000 Jahren vom Tropfen, der den Stein höhlt."
+  },
+  {
+   "n": 4,
+   "kat": "Mathematik",
+   "thema": "Würfel",
+   "q": "Wie viele Ecken hat ein Würfel?",
+   "a": "Acht",
+   "fakt": "Ein Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen."
+  },
+  {
+   "n": 5,
+   "kat": "Wissenschaft",
+   "thema": "Tonne",
+   "q": "Wie viele Kilogramm hat eine Tonne?",
+   "a": "1.000 Kilogramm",
+   "fakt": "Eine Tonne sind 1.000 Kilogramm. Der Zentner wiegt in Deutschland 50 Kilogramm, der Doppelzentner 100."
+  },
+  {
+   "n": 6,
+   "kat": "Sprache",
+   "thema": "Akkusativ",
+   "q": "Nach welchem Fall fragt man mit „Wen oder was?“",
+   "a": "Akkusativ",
+   "fakt": "Der Akkusativ ist der vierte Fall. Nach dem Nominativ fragt man „Wer oder was?“, nach dem Dativ „Wem?“."
+  },
+  {
+   "n": 7,
+   "kat": "Erdkunde",
+   "thema": "Seine",
+   "q": "Durch welche Hauptstadt fließt die Seine?",
+   "a": "Paris",
+   "fakt": "Die Seine entspringt in Burgund. Nach mehr als 750 Kilometern mündet sie bei Le Havre ins Meer."
+  },
+  {
+   "n": 8,
+   "kat": "Sprache",
+   "thema": "Wochentagsnamen",
+   "q": "Welcher Wochentag heißt in Norddeutschland oft „Sonnabend“?",
+   "a": "Samstag",
+   "fakt": "Sonnabend hieß ursprünglich der Abend vor dem Sonntag. Üblich ist das Wort vor allem in Nord- und Ostdeutschland."
+  },
+  {
+   "n": 9,
+   "kat": "Mathematik",
+   "thema": "Punkt vor Strich",
+   "q": "Was ergibt 3 + 4 × 5?",
+   "a": "23",
+   "fakt": "Punkt vor Strich: Erst wird malgenommen, dann zusammengezählt – also 3 plus 20."
+  },
+  {
+   "n": 10,
+   "kat": "Erdkunde",
+   "thema": "Großglockner",
+   "q": "Wie heißt der höchste Berg Österreichs?",
+   "a": "Großglockner",
+   "fakt": "Der Großglockner in den Hohen Tauern ist 3.798 Meter hoch. Erstmals bestiegen wurde er im Jahr 1800."
+  },
+  {
+   "n": 11,
+   "kat": "Sprache",
+   "thema": "Verb",
+   "q": "Wie heißen „Tunwörter“ in der Fachsprache?",
+   "a": "Verben",
+   "fakt": "Verben sind Tunwörter wie laufen oder lachen. Hauptwörter heißen Nomen, Wiewörter heißen Adjektive."
+  },
+  {
+   "n": 12,
+   "kat": "Mathematik",
+   "thema": "Prozent",
+   "q": "Wie viel sind 25 Prozent von 200?",
+   "a": "50",
+   "fakt": "25 Prozent sind ein Viertel – und ein Viertel von 200 ist 50. Prozent kommt von italienisch „per cento“: für hundert."
+  },
+  {
+   "n": 13,
+   "kat": "Erdkunde",
+   "thema": "Äquator",
+   "q": "Wie lang ist der Äquator ungefähr?",
+   "a": "40.000 Kilometer",
+   "fakt": "Der Äquator misst rund 40.075 Kilometer. Er teilt die Erde in Nord- und Südhalbkugel."
+  },
+  {
+   "n": 14,
+   "kat": "Wissenschaft",
+   "thema": "Evolution",
+   "q": "Welcher Naturforscher erklärte die Evolution durch natürliche Auslese?",
+   "a": "Charles Darwin",
+   "fakt": "Darwins Hauptwerk „Über die Entstehung der Arten“ erschien 1859. Die erste Auflage war sofort vergriffen."
+  },
+  {
+   "n": 15,
+   "kat": "Mathematik",
+   "thema": "Quersumme",
+   "q": "Wie groß ist die Quersumme der Zahl 345?",
+   "a": "12",
+   "fakt": "3 plus 4 plus 5 ergibt 12. Ist die Quersumme durch 3 teilbar, dann ist es auch die Zahl selbst."
+  },
+  {
+   "n": 16,
+   "kat": "Sprache",
+   "thema": "Erlkönig",
+   "q": "Wer schrieb den „Erlkönig“: „Wer reitet so spät durch Nacht und Wind?“",
+   "a": "Goethe",
+   "fakt": "Goethe schrieb die Ballade 1782. Franz Schubert vertonte sie 1815 mit erst 18 Jahren."
+  },
+  {
+   "n": 17,
+   "kat": "Mathematik",
+   "thema": "Pythagoras",
+   "q": "Welcher Lehrsatz lautet a² + b² = c²?",
+   "a": "Satz des Pythagoras",
+   "fakt": "Der Satz gilt in jedem rechtwinkligen Dreieck. Die Regel kannten schon die Babylonier lange vor Pythagoras."
+  },
+  {
+   "n": 18,
+   "kat": "Sprache",
+   "thema": "Duden",
+   "q": "Wessen Wörterbuch von 1880 prägt bis heute die deutsche Rechtschreibung?",
+   "a": "Konrad Duden",
+   "fakt": "Konrad Duden war Gymnasialdirektor. Sein Wörterbuch von 1880 enthielt rund 27.000 Stichwörter."
+  },
+  {
+   "n": 19,
+   "kat": "Wissenschaft",
+   "thema": "Galileo Galilei",
+   "q": "Welches Gerät richtete Galileo Galilei 1609 auf den Himmel?",
+   "a": "Fernrohr",
+   "fakt": "Mit seinem Fernrohr entdeckte Galilei Berge auf dem Mond. Erfunden wurde das Gerät kurz zuvor in den Niederlanden."
+  },
+  {
+   "n": 20,
+   "kat": "Erdkunde",
+   "thema": "Sofia",
+   "q": "Wie heißt die Hauptstadt von Bulgarien?",
+   "a": "Sofia",
+   "fakt": "Sofia liegt am Fuß des Witoscha-Gebirges. In der Antike hieß die Stadt Serdica."
+  },
+  {
+   "n": 21,
+   "kat": "Mathematik",
+   "thema": "Million und Milliarde",
+   "q": "Wie viele Nullen hat eine Milliarde?",
+   "a": "Neun",
+   "fakt": "Eine Milliarde sind tausend Millionen – eine 1 mit 9 Nullen. Im Englischen heißt sie „billion“."
+  },
+  {
+   "n": 22,
+   "kat": "Wissenschaft",
+   "thema": "Lichtgeschwindigkeit",
+   "q": "Wie weit kommt das Licht in einer Sekunde ungefähr?",
+   "a": "300.000 Kilometer",
+   "fakt": "Im luftleeren Raum sind es rund 299.792 Kilometer pro Sekunde. Das reicht für gut sieben Erdumrundungen."
+  },
+  {
+   "n": 23,
+   "kat": "Wissenschaft",
+   "thema": "Absoluter Nullpunkt",
+   "q": "Bei welcher Temperatur liegt der absolute Nullpunkt?",
+   "a": "Minus 273 Grad Celsius",
+   "fakt": "Kälter geht es nicht: Genau sind es minus 273,15 Grad Celsius. Dort beginnt die Kelvin-Skala mit null Kelvin."
+  }
+ ]
+}

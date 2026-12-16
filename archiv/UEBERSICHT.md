@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**24 Folgen, 596 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**25 Folgen, 619 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (8 Folgen, 198 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (9 Folgen, 221 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 25 · 2026-12-17 · Schulwissen-Quiz: Weißt du das noch? 23 Fragen zum Mitraten
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Einmaleins | Was ergibt 7 mal 8? | 56 |
+| 2 | Weser | Welcher Fluss entsteht aus Werra und Fulda? | Weser |
+| 3 | Steter Tropfen höhlt den Stein | Wie endet das Sprichwort: „Steter Tropfen höhlt …“? | … den Stein |
+| 4 | Würfel | Wie viele Ecken hat ein Würfel? | Acht |
+| 5 | Tonne | Wie viele Kilogramm hat eine Tonne? | 1.000 Kilogramm |
+| 6 | Akkusativ | Nach welchem Fall fragt man mit „Wen oder was?“ | Akkusativ |
+| 7 | Seine | Durch welche Hauptstadt fließt die Seine? | Paris |
+| 8 | Wochentagsnamen | Welcher Wochentag heißt in Norddeutschland oft „Sonnabend“? | Samstag |
+| 9 | Punkt vor Strich | Was ergibt 3 + 4 × 5? | 23 |
+| 10 | Großglockner | Wie heißt der höchste Berg Österreichs? | Großglockner |
+| 11 | Verb | Wie heißen „Tunwörter“ in der Fachsprache? | Verben |
+| 12 | Prozent | Wie viel sind 25 Prozent von 200? | 50 |
+| 13 | Äquator | Wie lang ist der Äquator ungefähr? | 40.000 Kilometer |
+| 14 | Evolution | Welcher Naturforscher erklärte die Evolution durch natürliche Auslese? | Charles Darwin |
+| 15 | Quersumme | Wie groß ist die Quersumme der Zahl 345? | 12 |
+| 16 | Erlkönig | Wer schrieb den „Erlkönig“: „Wer reitet so spät durch Nacht und Wind?“ | Goethe |
+| 17 | Pythagoras | Welcher Lehrsatz lautet a² + b² = c²? | Satz des Pythagoras |
+| 18 | Duden | Wessen Wörterbuch von 1880 prägt bis heute die deutsche Rechtschreibung? | Konrad Duden |
+| 19 | Galileo Galilei | Welches Gerät richtete Galileo Galilei 1609 auf den Himmel? | Fernrohr |
+| 20 | Sofia | Wie heißt die Hauptstadt von Bulgarien? | Sofia |
+| 21 | Million und Milliarde | Wie viele Nullen hat eine Milliarde? | Neun |
+| 22 | Lichtgeschwindigkeit | Wie weit kommt das Licht in einer Sekunde ungefähr? | 300.000 Kilometer |
+| 23 | Absoluter Nullpunkt | Bei welcher Temperatur liegt der absolute Nullpunkt? | Minus 273 Grad Celsius |
 
 ## Folge 24 · 2026-12-15 · Kennst du diese 23 alten Wörter noch?
 
@@ -336,32 +364,4 @@ Die neuesten 12 Folgen:
 | 21 | Weihnachtsstern (Pflanze) | Aus welchem Land stammt der Weihnachtsstern, die beliebte rote Topfpflanze? | Mexiko |
 | 22 | Wichteln | Unter welchem Namen aus Skandinavien ist das Wichteln auch bekannt? | Julklapp |
 | 23 | Weihnachtsoratorium | Aus wie vielen Kantaten besteht das Weihnachtsoratorium von Johann Sebastian Bach? | Sechs |
-
-## Folge 13 · 2026-11-26 · Wissenschafts-Quiz: 23 Fragen von Mammut bis Magnet
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Mammut | Welches Eiszeittier hatte ein zottiges Fell und lange, gebogene Stoßzähne? | Mammut |
-| 2 | Magnetismus | Wie heißen die beiden Pole eines Magneten? | Nord und Süd |
-| 3 | Venusfliegenfalle | Was fängt die Venusfliegenfalle mit ihren Klappblättern? | Insekten |
-| 4 | Erdatmosphäre | Welches Gas macht mit rund 78 Prozent den größten Teil der Luft aus? | Stickstoff |
-| 5 | Birke | Welcher heimische Laubbaum ist an seiner weißen Rinde zu erkennen? | Birke |
-| 6 | Dezibel | In welcher Einheit wird der Schallpegel angegeben – umgangssprachlich die Lautstärke? | Dezibel |
-| 7 | Kupfer | Welches Metall überzieht sich im Freien mit einer grünen Schicht, der Patina? | Kupfer |
-| 8 | Aggregatzustände | Fest, flüssig, gasförmig – wie nennt man diese drei Zustände eines Stoffes? | Aggregatzustände |
-| 9 | Gewitter | Zwischen Blitz und Donner vergehen 3 Sekunden. Wie weit ist das Gewitter entfernt? | Rund 1 Kilometer |
-| 10 | Bernstein | Woraus ist Bernstein entstanden? | Aus Baumharz |
-| 11 | Glas | Welcher Rohstoff ist der Hauptbestandteil von Glas? | Quarzsand |
-| 12 | Tropfsteinhöhlen | Wie heißen Tropfsteine, die von der Höhlendecke herabhängen? | Stalaktiten |
-| 13 | Neandertaler | Wonach ist der Neandertaler benannt? | Nach einem Tal bei Düsseldorf |
-| 14 | Hebelgesetz | Welcher griechische Gelehrte begründete das Hebelgesetz mathematisch? | Archimedes |
-| 15 | PS | Welcher Erfinder führte die Pferdestärke als Maß für Leistung ein? | James Watt |
-| 16 | pH-Wert | Welchen pH-Wert hat reines Wasser bei 25 Grad? | 7 |
-| 17 | Bambus | Zu welcher Pflanzenfamilie gehört der Bambus? | Süßgräser |
-| 18 | Periodensystem | Welcher Chemiker veröffentlichte 1869 sein Periodensystem der Elemente? | Dmitri Mendelejew |
-| 19 | Max Planck | Als Begründer welcher Theorie gilt der Physiker Max Planck? | Quantentheorie |
-| 20 | Tornado | Welche Skala zur Einstufung von Tornados wurde 1971 vorgestellt? | Fujita-Skala |
-| 21 | Eibe | Welcher heimische Nadelbaum trägt rote, beerenartige Früchte statt Zapfen? | Eibe |
-| 22 | Zelle | An welchem Material entdeckte Robert Hooke 1665 unter dem Mikroskop die Zellen? | An Kork |
-| 23 | Lise Meitner | Welchen Vorgang deutete Lise Meitner 1939 mit ihrem Neffen Otto Frisch als Erste richtig? | Die Kernspaltung |
 

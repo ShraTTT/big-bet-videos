@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-16",
  "hinweis": "Themen-Vorrat fuer Quiz um Fünf: Stichworte, zu denen sich gute Fragen schreiben lassen. 'tools/quiz_archiv.py plan' zieht daraus unbenutzte Stichworte. Ein Stichwort gilt als verbraucht, sobald es als Thema einer gesendeten Frage im Archiv steht. Neue Stichworte mit 'tools/quiz_archiv.py vorrat-neu <Kategorie> <Feld> \"A; B; C\"' ergaenzen (prueft Doppelte); die Kategorien entsprechen den Symbolen der Video-Vorlage.",
  "kategorien": {
   "Erdkunde": {
@@ -220,7 +220,16 @@
     "Mecklenburg-Vorpommern",
     "Sachsen",
     "Sachsen-Anhalt",
-    "Thüringen"
+    "Thüringen",
+    "Berlin (Bundesland)",
+    "Landeshauptstädte",
+    "Stadtstaaten",
+    "Freistaat",
+    "Bundesrat",
+    "Schwerin",
+    "Magdeburg",
+    "Wiesbaden",
+    "Saarbrücken"
    ],
    "Deutsche Städte und Regionen": [
     "München",
@@ -285,7 +294,17 @@
     "Nordkap",
     "Beringstraße",
     "Rhein-Main-Donau-Kanal",
-    "Öresundbrücke"
+    "Öresundbrücke",
+    "Öresund",
+    "Straße von Dover",
+    "Kap Arkona",
+    "Straße von Messina",
+    "Kap Finisterre",
+    "Dardanellen",
+    "Straße von Malakka",
+    "Kap Canaveral",
+    "Mittellandkanal",
+    "Kanal von Korinth"
    ],
    "Flaggen und Währungen": [
     "Flagge Deutschlands",
