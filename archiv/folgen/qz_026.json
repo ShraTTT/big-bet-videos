@@ -1,0 +1,703 @@
+{
+ "id": "qz_026",
+ "format": "wahr_falsch",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Wahr oder falsch? Wie gut kennst du Weihnachten wirklich?",
+ "theme": "Wahr oder falsch – Weihnachten (Bräuche, Lieder, Geschichte)",
+ "think_seconds": 5,
+ "shorts": {
+  "kopf": "Wahr oder falsch?",
+  "hook": [
+   "Wahr oder falsch? Fünf Behauptungen über Weihnachten.",
+   "Stimmt das? Weihnachten im Schnelltest.",
+   "Wie gut kennst du Weihnachten wirklich?"
+  ],
+  "titel": [
+   "Wahr oder falsch? 5 Behauptungen über Weihnachten",
+   "Weihnachten im Schnelltest: Stimmt das wirklich?",
+   "Kennst du Weihnachten? Wahr oder falsch – 5 Behauptungen"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wahr oder <em>falsch</em>?",
+  "headline": "Wahr oder falsch?",
+  "sub": "Quiz um Fünf · Wochenend-Spezial",
+  "bullets": [
+   {
+    "ic": "🎄",
+    "t": "30 Behauptungen",
+    "s": "über Weihnachten – in 3 Runden"
+   },
+   {
+    "ic": "⏱️",
+    "t": "5 Sekunden",
+    "s": "pro Behauptung – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Auflösung",
+    "s": "und Erklärung zu jeder Behauptung"
+   }
+  ],
+  "say": [
+   "Wahr oder falsch?",
+   "Dreißig Behauptungen über Weihnachten, fünf Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Zehn sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es kniffliger.",
+   "questions": [
+    {
+     "cat": "Sprache",
+     "thema": "Weihnachten (Wort)",
+     "q": "Das Wort „Weihnachten“ bedeutet ursprünglich „heilige Nächte“.",
+     "answer": true,
+     "fact": "Es kommt vom mittelhochdeutschen „ze wîhen nahten“. Belegt ist das Wort seit dem späten 12. Jahrhundert.",
+     "visual": {
+      "type": "emoji",
+      "v": "✨"
+     },
+     "sources": [
+      "https://www.duden.de/weihnachtsgruesse-2026",
+      "https://www.berliner-zeitung.de/article/10011499",
+      "https://www.evangelisch.de/inhalte/147882/19-12-2017/kulturexperte-minnesaenger-weihnacht-ins-deutsche"
+     ],
+     "say_fact": "Es kommt vom mittelhochdeutschen „ze wihen nachten“. Belegt ist das Wort seit dem späten zwölften Jahrhundert."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Weihnachtsmann",
+     "q": "Den Weihnachtsmann im roten Mantel hat eine Limonadenfirma erfunden.",
+     "answer": false,
+     "fact": "Rot gekleidet war er schon im 19. Jahrhundert. Die Coca-Cola-Werbung ab 1931 machte dieses Bild nur noch bekannter.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎅"
+     },
+     "sources": [
+      "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas.html",
+      "https://www.stuttgarter-zeitung.de/wissen/warum-ist-der-weihnachtsmann-rot-mhsd-78976318.html",
+      "https://www.t-online.de/leben/weihnachten/id_51631640/hat-coca-cola-den-weihnachtsmann-erfunden-.html"
+     ],
+     "say_fact": "Rot gekleidet war er schon im neunzehnten Jahrhundert. Die Coca-Cola-Werbung ab 1931 machte dieses Bild nur noch bekannter."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Weiße Weihnachten",
+     "q": "Im deutschen Flachland liegt an Weihnachten in den meisten Jahren Schnee.",
+     "answer": false,
+     "fact": "Weiße Weihnachten sind im Flachland selten. Oft bringt das „Weihnachtstauwetter“ kurz vor dem Fest milde Luft.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌧️"
+     },
+     "sources": [
+      "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/5636/wetter-nach-plan",
+      "https://www.volksstimme.de/deutschland-und-welt/der-mythos-von-weissen-weihnachten-943839",
+      "https://newstime.joyn.de/themen/wetter/weisse-weihnachten-wann-es-schneit-wie-haeufig-216078"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "O Tannenbaum",
+     "q": "Im Lied „O Tannenbaum“ hieß es ursprünglich „wie treu sind deine Blätter“.",
+     "answer": true,
+     "fact": "Die Zeile stammt aus einem Liebeslied von August Zarnack, um 1820. Ernst Anschütz übernahm sie 1824; „wie grün“ kam später auf.",
+     "visual": {
+      "type": "number",
+      "v": 1824,
+      "label": "Weihnachtslied",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.berliner-kurier.de/panorama/o-tannenbaum-warum-wie-gruen-sind-deine-blaetter-und-nicht-nadeln-li.2167157",
+      "https://www.schwaebische.de/kultur/jeder-kennt-es-200-jahre-weihnachtslied-entstand-aus-einem-liebeslied-3171038",
+      "https://www.evangelisch.de/inhalte/237313/16-12-2026/wie-o-tannenbaum-zum-weihnachtslied-wurde",
+      "https://www.sonntagsblatt.de/ursprung-liedtext-alles-ueber-das-weihnachtslied-o-tannenbaum"
+     ],
+     "kurz_fakt": "Die Zeile stammt aus einem Liebeslied – der immergrüne Baum stand für Treue."
+    },
+    {
+     "cat": "Weltall",
+     "thema": "Wintersonnenwende",
+     "q": "Der kürzeste Tag des Jahres ist bei uns der 24. Dezember.",
+     "answer": false,
+     "fact": "Der kürzeste Tag ist die Wintersonnenwende am 21. oder 22. Dezember. An Heiligabend sind die Tage schon etwas länger.",
+     "visual": {
+      "type": "number",
+      "v": 21,
+      "label": "oder 22. Dez.",
+      "suffix": "."
+     },
+     "sources": [
+      "https://www.stuttgarter-zeitung.de/panorama/wintersonnenwende-2026-wann-werden-die-tage-wieder-laenger-79853725.html",
+      "https://www.zdfheute.de/panorama/winter-sonnenwende-kuerzester-tag-winteranfang-100.html",
+      "https://wissen.de/artikel/der-kuerzeste-tag-des-jahres"
+     ],
+     "say_q": "Der kürzeste Tag des Jahres ist bei uns der vierundzwanzigste Dezember.",
+     "say_fact": "Der kürzeste Tag ist die Wintersonnenwende am einundzwanzigsten oder zweiundzwanzigsten Dezember. An Heiligabend sind die Tage schon etwas länger."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Christbaumkugel",
+     "q": "Der Glasbläserort Lauscha in Thüringen gilt als Geburtsort der Christbaumkugel.",
+     "answer": true,
+     "fact": "Dort entstanden Mitte des 19. Jahrhunderts die ersten Glaskugeln. Vorher hingen vor allem Äpfel und Nüsse am Baum.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔴"
+     },
+     "sources": [
+      "https://artsandculture.google.com/story/museum-of-glass-art-lauscha/7AUhu6-8Sqd9tA",
+      "https://www.thueringen-entdecken.de/w/die-wiege-des-christbaumschmucks?fontsize=1",
+      "https://www.evangelisch.de/inhalte/153487/12-12-2018/weihnachtsschmuck-aus-glas-aus-lauscha-thueringen"
+     ],
+     "say_fact": "Dort entstanden Mitte des neunzehnten Jahrhunderts die ersten Glaskugeln. Vorher hingen vor allem Äpfel und Nüsse am Baum."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Der kleine Lord",
+     "q": "Der Film „Der kleine Lord“ läuft seit den 80er-Jahren zur Weihnachtszeit im Ersten.",
+     "answer": true,
+     "fact": "Seit 1982 zeigt die ARD den Film mit Alec Guinness rund um Weihnachten, heute meist am Freitag vor dem Fest.",
+     "visual": {
+      "type": "emoji",
+      "v": "📺"
+     },
+     "sources": [
+      "https://www.t-online.de/unterhaltung/tv/id_79736866/-der-kleine-lord-sendetermine-dann-laeuft-der-klassiker-2025-im-tv.html",
+      "https://www.serienjunkies.de/news/kleine-lord-weihnachtsklassiker-116354.html",
+      "https://www.fernsehserien.de/news/der-kleine-lord-sissi-loriot-und-familie-heinz-becker-alle-sendetermine-2024"
+     ],
+     "say_q": "Der Film „Der kleine Lord“ läuft seit den achtziger Jahren zur Weihnachtszeit im Ersten.",
+     "say_fact": "Seit 1982 zeigt die A R D den Film mit Ällek Ginnes rund um Weihnachten, heute meist am Freitag vor dem Fest.",
+     "kurz_fakt": "Seit 1982 zeigt die ARD den Film mit Alec Guinness rund um Weihnachten."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Weihnachtskrippe",
+     "q": "Ochs und Esel an der Krippe kommen in der Weihnachtsgeschichte der Bibel vor.",
+     "answer": false,
+     "fact": "Die Evangelien nennen an der Krippe keine Tiere. Ochs und Esel kamen über ein Jesaja-Wort und spätere Legenden dazu.",
+     "visual": {
+      "type": "emoji",
+      "v": "📖"
+     },
+     "sources": [
+      "https://www.evangelisch.de/inhalte/180093/22-12-2020/weihnachtsgeschichte-nach-lukas-wie-ochs-und-esel-die-krippe-einzogen",
+      "https://feinschwarz.net/ochs-und-esel-an-der-krippe"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Zimtstern",
+     "q": "Klassische Zimtsterne werden ohne Mehl gebacken.",
+     "answer": true,
+     "fact": "Der Teig besteht aus gemahlenen Mandeln, Zucker, Eiweiß und Zimt. Die weiße Haube ist Eischnee mit Puderzucker.",
+     "visual": {
+      "type": "emoji",
+      "v": "⭐"
+     },
+     "sources": [
+      "https://www.lecker.de/zimtsterne-43970.html",
+      "https://www.rewe.de/rezepte/zimtsterne-klassisch/"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "In der Weihnachtsbäckerei",
+     "q": "„In der Weihnachtsbäckerei“ ist ein Volkslied aus dem 19. Jahrhundert.",
+     "answer": false,
+     "fact": "Rolf Zuckowski veröffentlichte das Lied erst 1987. Die Idee kam ihm bei einer Autofahrt, zu Hause wurde gebacken.",
+     "visual": {
+      "type": "number",
+      "v": 1987,
+      "label": "erschienen",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.autobild.de/artikel/rolf-zuckowski-im-interview-reportage-menschen-21844329.html",
+      "https://en.wikipedia.org/wiki/In_der_Weihnachtsb%C3%A4ckerei"
+     ],
+     "say_q": "„In der Weihnachtsbäckerei“ ist ein Volkslied aus dem neunzehnten Jahrhundert."
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Jetzt wird's kniffliger",
+   "level": 2,
+   "say": "Runde zwei. Jetzt wird es kniffliger.",
+   "score_say": "Zwei Runden sind geschafft. Zwanzig Punkte waren bisher möglich. Jetzt kommt die Runde für Kenner.",
+   "score_text": "Runde 2 geschafft!",
+   "score_sub": "Zum Schluss: die Runde für Kenner.",
+   "questions": [
+    {
+     "cat": "Sprache",
+     "thema": "Lametta",
+     "q": "Das Wort „Lametta“ kommt aus dem Italienischen.",
+     "answer": true,
+     "fact": "„Lametta“ ist die Verkleinerung von „lama“, Metallblatt. Die Glitzerstreifen sollen an Eiszapfen erinnern.",
+     "visual": {
+      "type": "flag",
+      "code": "it"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Lametta",
+      "https://www.thelocal.de/20191213/german-advent-word-of-the-day-das-lametta",
+      "https://aponet.de/artikel/weihnachtsbaum-erklaert-20841"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Glühwein",
+     "q": "Glühwein darf nur aus Rotwein hergestellt werden.",
+     "answer": false,
+     "fact": "Glühwein darf auch aus Weiß- oder Roséwein gemacht sein. Vorgeschrieben sind mindestens 7 Prozent Alkohol.",
+     "visual": {
+      "type": "number",
+      "v": 7,
+      "label": "mindestens",
+      "suffix": " %"
+     },
+     "sources": [
+      "https://gesetze.legal/eu/vo_eu_2014_251/anhang_ii",
+      "https://frankenwein-aktuell.de/wp-content/uploads/2024/10/merkblatt_gluehwein_august_2024_endfassung.pdf",
+      "https://www.test.de/Gluehwein-Das-sollten-Sie-ueber-den-Advents-Drink-wissen-5097213-0/"
+     ],
+     "say_fact": "Glühwein darf auch aus Weißwein oder Rosé-Wein gemacht sein. Vorgeschrieben sind mindestens sieben Prozent Alkohol.",
+     "kurz_fakt": "Glühwein darf auch aus Weiß- oder Roséwein gemacht sein."
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Weihnachtsinsel",
+     "q": "Die Weihnachtsinsel im Indischen Ozean gehört zu Großbritannien.",
+     "answer": false,
+     "fact": "Die Insel gehört seit 1958 zu Australien. Ihren Namen gab ihr ein englischer Kapitän am Weihnachtstag 1643.",
+     "visual": {
+      "type": "flag",
+      "code": "au"
+     },
+     "sources": [
+      "https://christmasislandnationalpark.gov.au/discover/history/",
+      "https://www.dhm.de/journal/en/post/christmas-island"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Sternsinger",
+     "q": "Das „C+M+B“ der Sternsinger wird heute als lateinischer Segensspruch gedeutet.",
+     "answer": true,
+     "fact": "„Christus mansionem benedicat“: Christus segne dieses Haus. Früher las man darin Caspar, Melchior und Balthasar.",
+     "visual": {
+      "type": "emoji",
+      "v": "👑"
+     },
+     "sources": [
+      "https://www.sternsinger.de/fileadmin/bildung/Dokumente/kinder/2019_05_sternsinger-magazin_spezial_so_geht_sternsingen_ES.pdf",
+      "https://www.sonntagsblatt.de/heilige-drei-koenige-epiphanias-dreikoenigstag",
+      "https://www.evangelisch.de/inhalte/237884/05-01-2025/fest-der-heiligen-drei-koenige-segen-bringen-und-spenden-sammeln"
+     ],
+     "say_q": "Das „C M B“ der Sternsinger wird heute als lateinischer Segensspruch gedeutet.",
+     "say_fact": "„Kristus mansionem benedikat“: Christus segne dieses Haus. Früher las man darin Kaspar, Melchior und Balthasar."
+    },
+    {
+     "cat": "Musik",
+     "thema": "White Christmas",
+     "q": "„White Christmas“ von Bing Crosby gilt als meistverkaufte Single der Welt.",
+     "answer": true,
+     "fact": "Guinness schätzt rund 50 Millionen verkaufte Tonträger. Crosby sang das Lied erstmals Weihnachten 1941 im Radio.",
+     "visual": {
+      "type": "number",
+      "v": 50,
+      "label": "Tonträger",
+      "suffix": " Mio."
+     },
+     "sources": [
+      "https://www.guinnessworldrecords.com/world-records/best-selling-single",
+      "https://www.history.com/this-day-in-history/december-25/bing-crosby-introduces-white-christmas-to-the-world",
+      "https://www.stripes.com/history/2021-12-25/song-white-christmas-bing-crosby-irving-berlin-wwii-fascism-4083158.html"
+     ],
+     "say_q": "„Weit Krissmes“ von Bing Krossbi gilt als meistverkaufte Single der Welt.",
+     "say_fact": "Ginnes schätzt rund 50 Millionen verkaufte Tonträger. Krossbi sang das Lied erstmals Weihnachten 1941 im Radio."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Boxing Day",
+     "q": "Der britische „Boxing Day“ am 26. Dezember ist nach dem Boxsport benannt.",
+     "answer": false,
+     "fact": "Gemeint ist wohl die „box“, die Schachtel: Dienstboten und Arme bekamen an dem Tag Geschenke oder Geld.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎁"
+     },
+     "sources": [
+      "https://www.nationalgeographic.com/history/article/boxing-day-history-traditions",
+      "https://www.snopes.com/fact-check/boxing-day/"
+     ],
+     "say_q": "Der britische „Boxing Dej“ am sechsundzwanzigsten Dezember ist nach dem Boxsport benannt.",
+     "kurz_fakt": "Gemeint ist wohl die „box“, die Schachtel mit Gaben für Dienstboten und Arme."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Prinz Albert",
+     "q": "Den Weihnachtsbaum machte in England ein deutscher Prinz beliebt.",
+     "answer": true,
+     "fact": "Prinz Albert aus Coburg war der Mann von Königin Victoria. Bäume gab es am Hof schon früher, doch ein Pressebild von 1848 machte sie populär.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎄"
+     },
+     "sources": [
+      "https://www.rct.uk/collection/stories/a-royal-christmas/the-christmas-tree",
+      "https://www.rmg.co.uk/stories/royal-history/victorian-christmas",
+      "https://www.royal.uk/prince-albert"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Rovaniemi",
+     "q": "Das Weihnachtsmanndorf am Polarkreis bei Rovaniemi liegt in Norwegen.",
+     "answer": false,
+     "fact": "Rovaniemi liegt in Finnland, in der Region Lappland. Im Weihnachtsmanndorf ist der Polarkreis als Linie am Boden markiert.",
+     "visual": {
+      "type": "map",
+      "id": "246",
+      "zoom": 2.0
+     },
+     "sources": [
+      "https://santaclausvillage.info/activities-and-experiences/arctic-circle/",
+      "https://www.visitrovaniemi.fi/love/arctic-circle/"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Weihrauch",
+     "q": "Weihrauch ist das getrocknete Harz eines Baumes.",
+     "answer": true,
+     "fact": "Weihrauchbäume wachsen in Ostafrika, Südarabien und Indien. Aus Schnitten in der Rinde tritt das Harz aus.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌳"
+     },
+     "sources": [
+      "https://www.nationalgeographic.com/animals/article/frankincense-trees-declining-overtapping",
+      "https://www.chm.bris.ac.uk/motm/frankinscence/from2.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Rudolph (Rentier)",
+     "q": "Rudolph, das Rentier mit der roten Nase, wurde für eine Kaufhaus-Werbung erfunden.",
+     "answer": true,
+     "fact": "Werbetexter Robert May erfand ihn 1939 für ein Gratis-Kinderheft der US-Kette Montgomery Ward. Das Lied folgte 1949.",
+     "visual": {
+      "type": "number",
+      "v": 1939,
+      "label": "erfunden",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://si.edu/stories/where-did-rudolph-get-his-shiny-nose",
+      "https://www.census.gov/about/history/stories/monthly/2019/december-2019.html",
+      "https://www.npr.org/2015/12/25/461005670/the-history-of-rudolph-the-red-nosed-reindeer"
+     ],
+     "say_fact": "Werbetexter Robert Mej erfand ihn 1939 für ein Gratis-Kinderheft der U S Kette Montgammeri Wohrd. Das Lied folgte 1949.",
+     "kurz_fakt": "Ein Werbetexter erfand ihn 1939 für das Kinderheft einer US-Kaufhauskette."
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Kenner",
+   "level": 3,
+   "say": "Runde drei. Für Kenner.",
+   "questions": [
+    {
+     "cat": "Geschichte",
+     "thema": "Weihnachtsdatum",
+     "q": "Der 25. Dezember wird in der Bibel als Geburtstag Jesu genannt.",
+     "answer": false,
+     "fact": "Die Bibel nennt kein Datum. Als Weihnachtsfest ist der 25. Dezember erst im 4. Jahrhundert in Rom belegt.",
+     "visual": {
+      "type": "emoji",
+      "v": "📖"
+     },
+     "sources": [
+      "https://www.nationalgeographic.com/history/article/christmas-jesus-birthday-ancient-rome-saturnalia-sol-invictus",
+      "https://www.historytoday.com/archive/months-past/first-christmas-celebration",
+      "https://www.history.com/articles/why-is-christmas-celebrated-on-december-25"
+     ],
+     "say_fact": "Die Bibel nennt kein Datum. Als Weihnachtsfest ist der fünfundzwanzigste Dezember erst im vierten Jahrhundert in Rom belegt."
+    },
+    {
+     "cat": "Weltall",
+     "thema": "Apollo 8",
+     "q": "An Heiligabend 1968 umkreisten zum ersten Mal Menschen den Mond.",
+     "answer": true,
+     "fact": "Die drei Astronauten von Apollo 8 schwenkten am 24. Dezember in die Umlaufbahn ein und grüßten live im Fernsehen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚀"
+     },
+     "sources": [
+      "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+      "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo8info.html",
+      "https://www.history.com/news/remembering-the-apollo-8-christmas-eve-broadcast"
+     ],
+     "say_fact": "Die drei Astronauten von Apollo acht schwenkten am vierundzwanzigsten Dezember in die Umlaufbahn ein und grüßten leif im Fernsehen.",
+     "kurz_fakt": "Apollo 8 schwenkte am 24. Dezember 1968 in die Mondumlaufbahn ein."
+    },
+    {
+     "cat": "Musik",
+     "thema": "Last Christmas",
+     "q": "„Last Christmas“ von Wham! stand schon 1984 auf Platz eins der britischen Charts.",
+     "answer": false,
+     "fact": "1984 reichte es nur für Platz zwei. An die Spitze der britischen Charts kam das Lied erst am 1. Januar 2021.",
+     "visual": {
+      "type": "number",
+      "v": 2021,
+      "label": "Platz 1",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://officialcharts.com/chart-news/whams-last-christmas-finally-reaches-number-1-and-sets-official-uk-chart-record__32041",
+      "https://www.musicweek.com/news/read/wham-finally-reach-no-1-with-last-christmas-after-36-years/082304"
+     ],
+     "say_q": "„Last Krissmes“ von Wämm stand schon 1984 auf Platz eins der britischen Tscharts.",
+     "say_fact": "1984 reichte es nur für Platz zwei. An die Spitze der britischen Tscharts kam das Lied erst am ersten Januar 2021."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Weihnachtskarte",
+     "q": "Die erste kommerzielle Weihnachtskarte erschien 1843 in England.",
+     "answer": true,
+     "fact": "Der Beamte Henry Cole ließ rund 1.000 Karten drucken – ihm fehlte die Zeit für persönliche Weihnachtsbriefe.",
+     "visual": {
+      "type": "number",
+      "v": 1843,
+      "label": "erste Karte",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.vam.ac.uk/articles/the-first-christmas-card",
+      "https://blogs.loc.gov/loc/2019/12/dear-whoever-you-are-heres-the-first-christmas-card/",
+      "https://historyofinformation.com/detail.php?entryid=3738"
+     ],
+     "say_fact": "Der Beamte Henri Kohl ließ rund eintausend Karten drucken, ihm fehlte die Zeit für persönliche Weihnachtsbriefe.",
+     "kurz_fakt": "Der Beamte Henry Cole ließ rund 1.000 Karten drucken."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Christrose",
+     "q": "Die Christrose gehört zur Familie der Rosengewächse.",
+     "answer": false,
+     "fact": "Sie ist ein Hahnenfußgewächs und heißt auch Schneerose. Ihre weißen Blüten öffnen sich mitten im Winter.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌼"
+     },
+     "sources": [
+      "https://www.bfr.bund.de/bfr-giftgarten/schneerose/",
+      "https://www.berchtesgaden.de/nationalpark/pflanzen/die-schneerose"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Christbaumbeleuchtung",
+     "q": "Der erste elektrisch beleuchtete Weihnachtsbaum erstrahlte schon 1882.",
+     "answer": true,
+     "fact": "Edward Johnson, ein Geschäftspartner von Thomas Edison, schmückte seinen Baum in New York mit 80 kleinen Glühlampen.",
+     "visual": {
+      "type": "number",
+      "v": 80,
+      "label": "Glühlampen"
+     },
+     "sources": [
+      "https://spectrum.ieee.org/history-electric-christmas-lights",
+      "https://blogs.loc.gov/loc/2017/12/trending-who-invented-electric-christmas-lights/",
+      "https://www.history.com/news/electric-christmas-tree-lights"
+     ],
+     "say_fact": "Edward Dschonnsen, ein Geschäftspartner von Thomas Edison, schmückte seinen Baum in New York mit achtzig kleinen Glühlampen.",
+     "kurz_fakt": "Ein Partner von Thomas Edison schmückte seinen Baum mit 80 Glühlampen."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Petersplatz",
+     "q": "Auf dem Petersplatz im Vatikan steht seit dem Mittelalter ein Weihnachtsbaum.",
+     "answer": false,
+     "fact": "Den ersten Baum ließ erst Papst Johannes Paul II. 1982 aufstellen. Seither stiften ihn wechselnde Regionen Europas.",
+     "visual": {
+      "type": "number",
+      "v": 1982,
+      "label": "erster Baum",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.vatican.va/news_services/press/documentazione/documents/avvenimenti/albero-natale_elenco_it.html",
+      "https://aleteia.org/2021/12/14/why-john-paul-ii-started-the-vatican-christmas-tree-tradition"
+     ],
+     "say_fact": "Den ersten Baum ließ erst Papst Johannes Paul der Zweite 1982 aufstellen. Seither stiften ihn wechselnde Regionen Europas."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Clementine",
+     "q": "Die Clementine ist nach einem Ordensbruder namens Clément benannt.",
+     "answer": true,
+     "fact": "Bruder Clément Rodier entdeckte und vermehrte die Frucht um 1900 im Garten eines Waisenhauses in Algerien.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍊"
+     },
+     "sources": [
+      "https://citrusvariety.ucr.edu/crc279",
+      "https://fr.aleteia.org/2021/10/09/a-lorigine-de-la-clementine-etait-frere-clement-rodier/",
+      "https://en.wikipedia.org/wiki/Clementine"
+     ],
+     "say_q": "Die Clementine ist nach einem Ordensbruder namens Klemong benannt.",
+     "say_fact": "Bruder Klemong Rodjee entdeckte und vermehrte die Frucht um 1900 im Garten eines Waisenhauses in Algerien.",
+     "kurz_fakt": "Bruder Clément entdeckte die Frucht um 1900 in einem Garten in Algerien."
+    },
+    {
+     "cat": "Mathematik",
+     "thema": "Herrnhuter Stern",
+     "q": "Der Herrnhuter Stern soll im Mathematikunterricht eines Internats entstanden sein.",
+     "answer": true,
+     "fact": "Vor rund 200 Jahren sollen Schüler der Herrnhuter Brüdergemeine die Sterne im Unterricht gebaut haben. Heute haben sie 25 Zacken.",
+     "visual": {
+      "type": "number",
+      "v": 25,
+      "label": "Zacken"
+     },
+     "sources": [
+      "https://www.dpma.de/english/our_office/about_us/history/30yearsofgermanunity/eastbrands/herrnhuterstern/index.html",
+      "https://www.evangelisch.de/inhalte/140407/01-12-2016/herrnhuter-sterne-werden-seit-mehr-als-100-jahren-sachsen-gefertigt"
+     ],
+     "say_fact": "Vor rund zweihundert Jahren sollen Schüler der Herrnhuter Brüdergemeine die Sterne im Unterricht gebaut haben. Heute haben sie fünfundzwanzig Zacken.",
+     "kurz_fakt": "Schüler der Herrnhuter Brüdergemeine sollen die Sterne im Unterricht gebaut haben."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Weihnachtskaktus",
+     "q": "Der Weihnachtskaktus stammt aus den Wüsten Mexikos.",
+     "answer": false,
+     "fact": "Er stammt aus den feuchten Bergwäldern Brasiliens. Dort wächst er auf Bäumen und Felsen statt im Sand.",
+     "visual": {
+      "type": "flag",
+      "code": "br"
+     },
+     "sources": [
+      "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/ST/Schlumbergera",
+      "https://ucanr.edu/blog/real-dirt/article/cactus-rainforest-christmas-cactus"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du durchschaut?",
+  "tiers": [
+   {
+    "range": "0–15",
+    "label": "Gut geraten",
+    "sub": "Auch Glück zählt",
+    "ic": "🎲"
+   },
+   {
+    "range": "16–21",
+    "label": "Gutes Gespür",
+    "sub": "Vieles gewusst",
+    "ic": "👍"
+   },
+   {
+    "range": "22–26",
+    "label": "Festkenner",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "27–30",
+    "label": "Durchblicker",
+    "sub": "Dir macht keiner was vor",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreißig Behauptungen über Weihnachten. Wie viele hast du durchschaut?",
+   "Null bis fünfzehn: gut geraten. Sechzehn bis einundzwanzig: gutes Gespür. Zweiundzwanzig bis sechsundzwanzig: Festkenner. Und ab siebenundzwanzig bist du ein echter Durchblicker.",
+   "Schreib dein Ergebnis in die Kommentare. Und verrate uns: Was darf bei dir an Weihnachten auf keinen Fall fehlen?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-18",
+  "by": "drei Rechercheläufe (je Behauptung mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Auflösungen (nur WebSearch/WebFetch); alle 30 Auflösungen übereinstimmend",
+  "changed": [
+   "B1",
+   "B4",
+   "B6",
+   "B7",
+   "B8",
+   "B10",
+   "B11",
+   "B12",
+   "B13",
+   "B14",
+   "B15",
+   "B16",
+   "B17",
+   "B18",
+   "B19",
+   "B20",
+   "B24",
+   "B26",
+   "B27",
+   "B28",
+   "B29"
+  ]
+ },
+ "desc_intro": "Wahr oder falsch? In diesem Quiz warten 30 Behauptungen über Weihnachten auf dich: Bräuche, Lieder, Gebäck und Geschichte rund ums Fest. Du hast jeweils fünf Sekunden – dann folgt die Auflösung mit einer kurzen Erklärung. Allgemeinwissen zum Mitraten für die ganze Familie.",
+ "hashtags": [
+  "#WahrOderFalsch",
+  "#Quiz",
+  "#Weihnachten"
+ ],
+ "tags": [
+  "Wahr oder falsch",
+  "Wahr oder falsch Quiz",
+  "Weihnachtsquiz",
+  "Quiz Weihnachten",
+  "Weihnachten Quiz mit Antworten",
+  "Allgemeinwissen Quiz",
+  "Quiz deutsch",
+  "Gedächtnistraining",
+  "Wissensquiz",
+  "Fakt oder Mythos",
+  "Weihnachtsbräuche",
+  "Gehirnjogging"
+ ]
+}

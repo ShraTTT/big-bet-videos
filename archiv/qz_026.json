@@ -1,0 +1,250 @@
+{
+ "id": "qz_026",
+ "nr": 26,
+ "datum": "2026-12-19",
+ "titel": "Wahr oder falsch? Wie gut kennst du Weihnachten wirklich?",
+ "format": "wahr_falsch",
+ "thema": "Wahr oder falsch – Weihnachten (Bräuche, Lieder, Geschichte)",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Sprache",
+   "thema": "Weihnachten (Wort)",
+   "q": "Das Wort „Weihnachten“ bedeutet ursprünglich „heilige Nächte“.",
+   "a": "wahr",
+   "fakt": "Es kommt vom mittelhochdeutschen „ze wîhen nahten“. Belegt ist das Wort seit dem späten 12. Jahrhundert."
+  },
+  {
+   "n": 2,
+   "kat": "Kultur",
+   "thema": "Weihnachtsmann",
+   "q": "Den Weihnachtsmann im roten Mantel hat eine Limonadenfirma erfunden.",
+   "a": "falsch",
+   "fakt": "Rot gekleidet war er schon im 19. Jahrhundert. Die Coca-Cola-Werbung ab 1931 machte dieses Bild nur noch bekannter."
+  },
+  {
+   "n": 3,
+   "kat": "Natur",
+   "thema": "Weiße Weihnachten",
+   "q": "Im deutschen Flachland liegt an Weihnachten in den meisten Jahren Schnee.",
+   "a": "falsch",
+   "fakt": "Weiße Weihnachten sind im Flachland selten. Oft bringt das „Weihnachtstauwetter“ kurz vor dem Fest milde Luft."
+  },
+  {
+   "n": 4,
+   "kat": "Musik",
+   "thema": "O Tannenbaum",
+   "q": "Im Lied „O Tannenbaum“ hieß es ursprünglich „wie treu sind deine Blätter“.",
+   "a": "wahr",
+   "fakt": "Die Zeile stammt aus einem Liebeslied von August Zarnack, um 1820. Ernst Anschütz übernahm sie 1824; „wie grün“ kam später auf."
+  },
+  {
+   "n": 5,
+   "kat": "Weltall",
+   "thema": "Wintersonnenwende",
+   "q": "Der kürzeste Tag des Jahres ist bei uns der 24. Dezember.",
+   "a": "falsch",
+   "fakt": "Der kürzeste Tag ist die Wintersonnenwende am 21. oder 22. Dezember. An Heiligabend sind die Tage schon etwas länger."
+  },
+  {
+   "n": 6,
+   "kat": "Kultur",
+   "thema": "Christbaumkugel",
+   "q": "Der Glasbläserort Lauscha in Thüringen gilt als Geburtsort der Christbaumkugel.",
+   "a": "wahr",
+   "fakt": "Dort entstanden Mitte des 19. Jahrhunderts die ersten Glaskugeln. Vorher hingen vor allem Äpfel und Nüsse am Baum."
+  },
+  {
+   "n": 7,
+   "kat": "Kultur",
+   "thema": "Der kleine Lord",
+   "q": "Der Film „Der kleine Lord“ läuft seit den 80er-Jahren zur Weihnachtszeit im Ersten.",
+   "a": "wahr",
+   "fakt": "Seit 1982 zeigt die ARD den Film mit Alec Guinness rund um Weihnachten, heute meist am Freitag vor dem Fest."
+  },
+  {
+   "n": 8,
+   "kat": "Kultur",
+   "thema": "Weihnachtskrippe",
+   "q": "Ochs und Esel an der Krippe kommen in der Weihnachtsgeschichte der Bibel vor.",
+   "a": "falsch",
+   "fakt": "Die Evangelien nennen an der Krippe keine Tiere. Ochs und Esel kamen über ein Jesaja-Wort und spätere Legenden dazu."
+  },
+  {
+   "n": 9,
+   "kat": "Alltag",
+   "thema": "Zimtstern",
+   "q": "Klassische Zimtsterne werden ohne Mehl gebacken.",
+   "a": "wahr",
+   "fakt": "Der Teig besteht aus gemahlenen Mandeln, Zucker, Eiweiß und Zimt. Die weiße Haube ist Eischnee mit Puderzucker."
+  },
+  {
+   "n": 10,
+   "kat": "Musik",
+   "thema": "In der Weihnachtsbäckerei",
+   "q": "„In der Weihnachtsbäckerei“ ist ein Volkslied aus dem 19. Jahrhundert.",
+   "a": "falsch",
+   "fakt": "Rolf Zuckowski veröffentlichte das Lied erst 1987. Die Idee kam ihm bei einer Autofahrt, zu Hause wurde gebacken."
+  },
+  {
+   "n": 11,
+   "kat": "Sprache",
+   "thema": "Lametta",
+   "q": "Das Wort „Lametta“ kommt aus dem Italienischen.",
+   "a": "wahr",
+   "fakt": "„Lametta“ ist die Verkleinerung von „lama“, Metallblatt. Die Glitzerstreifen sollen an Eiszapfen erinnern."
+  },
+  {
+   "n": 12,
+   "kat": "Alltag",
+   "thema": "Glühwein",
+   "q": "Glühwein darf nur aus Rotwein hergestellt werden.",
+   "a": "falsch",
+   "fakt": "Glühwein darf auch aus Weiß- oder Roséwein gemacht sein. Vorgeschrieben sind mindestens 7 Prozent Alkohol."
+  },
+  {
+   "n": 13,
+   "kat": "Erdkunde",
+   "thema": "Weihnachtsinsel",
+   "q": "Die Weihnachtsinsel im Indischen Ozean gehört zu Großbritannien.",
+   "a": "falsch",
+   "fakt": "Die Insel gehört seit 1958 zu Australien. Ihren Namen gab ihr ein englischer Kapitän am Weihnachtstag 1643."
+  },
+  {
+   "n": 14,
+   "kat": "Kultur",
+   "thema": "Sternsinger",
+   "q": "Das „C+M+B“ der Sternsinger wird heute als lateinischer Segensspruch gedeutet.",
+   "a": "wahr",
+   "fakt": "„Christus mansionem benedicat“: Christus segne dieses Haus. Früher las man darin Caspar, Melchior und Balthasar."
+  },
+  {
+   "n": 15,
+   "kat": "Musik",
+   "thema": "White Christmas",
+   "q": "„White Christmas“ von Bing Crosby gilt als meistverkaufte Single der Welt.",
+   "a": "wahr",
+   "fakt": "Guinness schätzt rund 50 Millionen verkaufte Tonträger. Crosby sang das Lied erstmals Weihnachten 1941 im Radio."
+  },
+  {
+   "n": 16,
+   "kat": "Sprache",
+   "thema": "Boxing Day",
+   "q": "Der britische „Boxing Day“ am 26. Dezember ist nach dem Boxsport benannt.",
+   "a": "falsch",
+   "fakt": "Gemeint ist wohl die „box“, die Schachtel: Dienstboten und Arme bekamen an dem Tag Geschenke oder Geld."
+  },
+  {
+   "n": 17,
+   "kat": "Geschichte",
+   "thema": "Prinz Albert",
+   "q": "Den Weihnachtsbaum machte in England ein deutscher Prinz beliebt.",
+   "a": "wahr",
+   "fakt": "Prinz Albert aus Coburg war der Mann von Königin Victoria. Bäume gab es am Hof schon früher, doch ein Pressebild von 1848 machte sie populär."
+  },
+  {
+   "n": 18,
+   "kat": "Erdkunde",
+   "thema": "Rovaniemi",
+   "q": "Das Weihnachtsmanndorf am Polarkreis bei Rovaniemi liegt in Norwegen.",
+   "a": "falsch",
+   "fakt": "Rovaniemi liegt in Finnland, in der Region Lappland. Im Weihnachtsmanndorf ist der Polarkreis als Linie am Boden markiert."
+  },
+  {
+   "n": 19,
+   "kat": "Wissenschaft",
+   "thema": "Weihrauch",
+   "q": "Weihrauch ist das getrocknete Harz eines Baumes.",
+   "a": "wahr",
+   "fakt": "Weihrauchbäume wachsen in Ostafrika, Südarabien und Indien. Aus Schnitten in der Rinde tritt das Harz aus."
+  },
+  {
+   "n": 20,
+   "kat": "Kultur",
+   "thema": "Rudolph (Rentier)",
+   "q": "Rudolph, das Rentier mit der roten Nase, wurde für eine Kaufhaus-Werbung erfunden.",
+   "a": "wahr",
+   "fakt": "Werbetexter Robert May erfand ihn 1939 für ein Gratis-Kinderheft der US-Kette Montgomery Ward. Das Lied folgte 1949."
+  },
+  {
+   "n": 21,
+   "kat": "Geschichte",
+   "thema": "Weihnachtsdatum",
+   "q": "Der 25. Dezember wird in der Bibel als Geburtstag Jesu genannt.",
+   "a": "falsch",
+   "fakt": "Die Bibel nennt kein Datum. Als Weihnachtsfest ist der 25. Dezember erst im 4. Jahrhundert in Rom belegt."
+  },
+  {
+   "n": 22,
+   "kat": "Weltall",
+   "thema": "Apollo 8",
+   "q": "An Heiligabend 1968 umkreisten zum ersten Mal Menschen den Mond.",
+   "a": "wahr",
+   "fakt": "Die drei Astronauten von Apollo 8 schwenkten am 24. Dezember in die Umlaufbahn ein und grüßten live im Fernsehen."
+  },
+  {
+   "n": 23,
+   "kat": "Musik",
+   "thema": "Last Christmas",
+   "q": "„Last Christmas“ von Wham! stand schon 1984 auf Platz eins der britischen Charts.",
+   "a": "falsch",
+   "fakt": "1984 reichte es nur für Platz zwei. An die Spitze der britischen Charts kam das Lied erst am 1. Januar 2021."
+  },
+  {
+   "n": 24,
+   "kat": "Geschichte",
+   "thema": "Weihnachtskarte",
+   "q": "Die erste kommerzielle Weihnachtskarte erschien 1843 in England.",
+   "a": "wahr",
+   "fakt": "Der Beamte Henry Cole ließ rund 1.000 Karten drucken – ihm fehlte die Zeit für persönliche Weihnachtsbriefe."
+  },
+  {
+   "n": 25,
+   "kat": "Natur",
+   "thema": "Christrose",
+   "q": "Die Christrose gehört zur Familie der Rosengewächse.",
+   "a": "falsch",
+   "fakt": "Sie ist ein Hahnenfußgewächs und heißt auch Schneerose. Ihre weißen Blüten öffnen sich mitten im Winter."
+  },
+  {
+   "n": 26,
+   "kat": "Technik",
+   "thema": "Christbaumbeleuchtung",
+   "q": "Der erste elektrisch beleuchtete Weihnachtsbaum erstrahlte schon 1882.",
+   "a": "wahr",
+   "fakt": "Edward Johnson, ein Geschäftspartner von Thomas Edison, schmückte seinen Baum in New York mit 80 kleinen Glühlampen."
+  },
+  {
+   "n": 27,
+   "kat": "Geschichte",
+   "thema": "Petersplatz",
+   "q": "Auf dem Petersplatz im Vatikan steht seit dem Mittelalter ein Weihnachtsbaum.",
+   "a": "falsch",
+   "fakt": "Den ersten Baum ließ erst Papst Johannes Paul II. 1982 aufstellen. Seither stiften ihn wechselnde Regionen Europas."
+  },
+  {
+   "n": 28,
+   "kat": "Natur",
+   "thema": "Clementine",
+   "q": "Die Clementine ist nach einem Ordensbruder namens Clément benannt.",
+   "a": "wahr",
+   "fakt": "Bruder Clément Rodier entdeckte und vermehrte die Frucht um 1900 im Garten eines Waisenhauses in Algerien."
+  },
+  {
+   "n": 29,
+   "kat": "Mathematik",
+   "thema": "Herrnhuter Stern",
+   "q": "Der Herrnhuter Stern soll im Mathematikunterricht eines Internats entstanden sein.",
+   "a": "wahr",
+   "fakt": "Vor rund 200 Jahren sollen Schüler der Herrnhuter Brüdergemeine die Sterne im Unterricht gebaut haben. Heute haben sie 25 Zacken."
+  },
+  {
+   "n": 30,
+   "kat": "Natur",
+   "thema": "Weihnachtskaktus",
+   "q": "Der Weihnachtskaktus stammt aus den Wüsten Mexikos.",
+   "a": "falsch",
+   "fakt": "Er stammt aus den feuchten Bergwäldern Brasiliens. Dort wächst er auf Bäumen und Felsen statt im Sand."
+  }
+ ]
+}

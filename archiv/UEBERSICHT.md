@@ -1,12 +1,47 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**25 Folgen, 619 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**26 Folgen, 649 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (9 Folgen, 221 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (10 Folgen, 251 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 26 · 2026-12-19 · Wahr oder falsch? Wie gut kennst du Weihnachten wirklich?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Weihnachten (Wort) | Das Wort „Weihnachten“ bedeutet ursprünglich „heilige Nächte“. | wahr |
+| 2 | Weihnachtsmann | Den Weihnachtsmann im roten Mantel hat eine Limonadenfirma erfunden. | falsch |
+| 3 | Weiße Weihnachten | Im deutschen Flachland liegt an Weihnachten in den meisten Jahren Schnee. | falsch |
+| 4 | O Tannenbaum | Im Lied „O Tannenbaum“ hieß es ursprünglich „wie treu sind deine Blätter“. | wahr |
+| 5 | Wintersonnenwende | Der kürzeste Tag des Jahres ist bei uns der 24. Dezember. | falsch |
+| 6 | Christbaumkugel | Der Glasbläserort Lauscha in Thüringen gilt als Geburtsort der Christbaumkugel. | wahr |
+| 7 | Der kleine Lord | Der Film „Der kleine Lord“ läuft seit den 80er-Jahren zur Weihnachtszeit im Ersten. | wahr |
+| 8 | Weihnachtskrippe | Ochs und Esel an der Krippe kommen in der Weihnachtsgeschichte der Bibel vor. | falsch |
+| 9 | Zimtstern | Klassische Zimtsterne werden ohne Mehl gebacken. | wahr |
+| 10 | In der Weihnachtsbäckerei | „In der Weihnachtsbäckerei“ ist ein Volkslied aus dem 19. Jahrhundert. | falsch |
+| 11 | Lametta | Das Wort „Lametta“ kommt aus dem Italienischen. | wahr |
+| 12 | Glühwein | Glühwein darf nur aus Rotwein hergestellt werden. | falsch |
+| 13 | Weihnachtsinsel | Die Weihnachtsinsel im Indischen Ozean gehört zu Großbritannien. | falsch |
+| 14 | Sternsinger | Das „C+M+B“ der Sternsinger wird heute als lateinischer Segensspruch gedeutet. | wahr |
+| 15 | White Christmas | „White Christmas“ von Bing Crosby gilt als meistverkaufte Single der Welt. | wahr |
+| 16 | Boxing Day | Der britische „Boxing Day“ am 26. Dezember ist nach dem Boxsport benannt. | falsch |
+| 17 | Prinz Albert | Den Weihnachtsbaum machte in England ein deutscher Prinz beliebt. | wahr |
+| 18 | Rovaniemi | Das Weihnachtsmanndorf am Polarkreis bei Rovaniemi liegt in Norwegen. | falsch |
+| 19 | Weihrauch | Weihrauch ist das getrocknete Harz eines Baumes. | wahr |
+| 20 | Rudolph (Rentier) | Rudolph, das Rentier mit der roten Nase, wurde für eine Kaufhaus-Werbung erfunden. | wahr |
+| 21 | Weihnachtsdatum | Der 25. Dezember wird in der Bibel als Geburtstag Jesu genannt. | falsch |
+| 22 | Apollo 8 | An Heiligabend 1968 umkreisten zum ersten Mal Menschen den Mond. | wahr |
+| 23 | Last Christmas | „Last Christmas“ von Wham! stand schon 1984 auf Platz eins der britischen Charts. | falsch |
+| 24 | Weihnachtskarte | Die erste kommerzielle Weihnachtskarte erschien 1843 in England. | wahr |
+| 25 | Christrose | Die Christrose gehört zur Familie der Rosengewächse. | falsch |
+| 26 | Christbaumbeleuchtung | Der erste elektrisch beleuchtete Weihnachtsbaum erstrahlte schon 1882. | wahr |
+| 27 | Petersplatz | Auf dem Petersplatz im Vatikan steht seit dem Mittelalter ein Weihnachtsbaum. | falsch |
+| 28 | Clementine | Die Clementine ist nach einem Ordensbruder namens Clément benannt. | wahr |
+| 29 | Herrnhuter Stern | Der Herrnhuter Stern soll im Mathematikunterricht eines Internats entstanden sein. | wahr |
+| 30 | Weihnachtskaktus | Der Weihnachtskaktus stammt aus den Wüsten Mexikos. | falsch |
 
 ## Folge 25 · 2026-12-17 · Schulwissen-Quiz: Weißt du das noch? 23 Fragen zum Mitraten
 
@@ -336,32 +371,4 @@ Die neuesten 12 Folgen:
 | 28 | Tausendfüßer | Ein Tausendfüßer hat in der Regel genau tausend Beine. | falsch |
 | 29 | Koralle | Korallen sind Pflanzen. | falsch |
 | 30 | Peter und der Wolf | In „Peter und der Wolf“ wird jede Figur von eigenen Instrumenten dargestellt. | wahr |
-
-## Folge 14 · 2026-11-27 · Advents-Quiz: 23 Fragen von Nikolaus bis Nussknacker
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Marzipan | Welche norddeutsche Stadt ist für ihr Marzipan weltbekannt? | Lübeck |
-| 2 | Adventskalender | Womit wurde der Münchner Verleger Gerhard Lang Anfang des 20. Jahrhunderts bekannt? | Adventskalender |
-| 3 | Nürnberger Christkindlesmarkt | In welcher Stadt eröffnet das Christkind mit einem Prolog den Christkindlesmarkt? | Nürnberg |
-| 4 | Barbarazweig | An welchem Tag schneidet man nach altem Brauch die Barbarazweige? | 4. Dezember |
-| 5 | Nikolaus | In welchem heutigen Land war der heilige Nikolaus Bischof? | Türkei |
-| 6 | Adventskranz | Wer gilt als Erfinder des Adventskranzes? | Johann Hinrich Wichern |
-| 7 | Stille Nacht | In welchem Land erklang das Lied „Stille Nacht“ 1818 zum ersten Mal? | Österreich |
-| 8 | Nussknacker | Wer komponierte das Ballett „Der Nussknacker“? | Peter Tschaikowski |
-| 9 | Dickens' Weihnachtsgeschichte | Wie heißt der Geizhals in Charles Dickens’ „Weihnachtsgeschichte“? | Ebenezer Scrooge |
-| 10 | Knecht Ruprecht | Wer schrieb das Gedicht „Knecht Ruprecht“ – „Von drauß’ vom Walde komm ich her“? | Theodor Storm |
-| 11 | Drei Haselnüsse für Aschenbrödel | Welche zwei Länder produzierten gemeinsam „Drei Haselnüsse für Aschenbrödel“ (1973)? | ČSSR und DDR |
-| 12 | Jingle Bells | Welches Lied wurde 1965 als erstes im Weltall auf Musikinstrumenten gespielt? | Jingle Bells |
-| 13 | Christstollen | Woran soll die Form des Christstollens erinnern? | Das gewickelte Christkind |
-| 14 | Vanillekipferl | Die Vanille im Vanillekipferl ist die Frucht welcher Pflanze? | Einer Orchidee |
-| 15 | Weihnachtspyramide | Was bringt das Flügelrad einer Weihnachtspyramide zum Drehen? | Warme Luft der Kerzen |
-| 16 | Räuchermännchen | Aus welchem Gebirge stammen die Räuchermännchen? | Erzgebirge |
-| 17 | Schwibbogen | Auf welchen Berufsstand geht der Schwibbogen, der Lichterbogen im Fenster, zurück? | Bergleute |
-| 18 | Weihnachtsmarkt | Welche Stadt im Elsass lädt seit 1570 zum „Christkindelsmärik“? | Straßburg |
-| 19 | Luciafest | In welchem Land ziehen am 13. Dezember Mädchen mit einem Kerzenkranz zum Luciafest? | Schweden |
-| 20 | Mistelzweig | Wie kommt die Mistel an ihr Wasser? | Sie zapft Bäume an |
-| 21 | Weihnachtsstern (Pflanze) | Aus welchem Land stammt der Weihnachtsstern, die beliebte rote Topfpflanze? | Mexiko |
-| 22 | Wichteln | Unter welchem Namen aus Skandinavien ist das Wichteln auch bekannt? | Julklapp |
-| 23 | Weihnachtsoratorium | Aus wie vielen Kantaten besteht das Weihnachtsoratorium von Johann Sebastian Bach? | Sechs |
 
