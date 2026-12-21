@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18",
+ "stand": "2026-12-21",
  "hinweis": "Themen-Vorrat fuer Quiz um Fünf: Stichworte, zu denen sich gute Fragen schreiben lassen. 'tools/quiz_archiv.py plan' zieht daraus unbenutzte Stichworte. Ein Stichwort gilt als verbraucht, sobald es als Thema einer gesendeten Frage im Archiv steht. Neue Stichworte mit 'tools/quiz_archiv.py vorrat-neu <Kategorie> <Feld> \"A; B; C\"' ergaenzen (prueft Doppelte); die Kategorien entsprechen den Symbolen der Video-Vorlage.",
  "kategorien": {
   "Erdkunde": {
@@ -848,6 +848,25 @@
     "Faultier-Tempo",
     "Tierwanderung der Gnus",
     "Bienentanz"
+   ],
+   "Tiere im Winter": [
+    "Winterruhe",
+    "Siebenschläfer",
+    "Zugvögel",
+    "Schneehase",
+    "Hermelin",
+    "Alpenschneehuhn",
+    "Polarfuchs",
+    "Zitronenfalter",
+    "Kohlmeise",
+    "Haselmaus",
+    "Schneeeule",
+    "Gämse",
+    "Steinbock",
+    "Eichelhäher",
+    "Moschusochse",
+    "Seidenschwanz",
+    "Winterfell"
    ]
   },
   "Wissenschaft": {
@@ -1428,6 +1447,24 @@
     "Bonanza",
     "Dallas",
     "Die Biene Maja"
+   ],
+   "Silvester und Neujahr": [
+    "Silvester (Name)",
+    "Feuerwerk",
+    "Glücksklee",
+    "Schornsteinfeger",
+    "Glücksschwein",
+    "Hogmanay",
+    "Auld Lang Syne",
+    "Times Square Ball",
+    "Zwölf Trauben (Spanien)",
+    "Raclette",
+    "Radetzky-Marsch",
+    "Guter Rutsch",
+    "Prosit Neujahr",
+    "Sekt",
+    "Vierschanzentournee",
+    "Rummelpottlaufen"
    ]
   },
   "Sport": {
@@ -1692,6 +1729,22 @@
     "Lebertran",
     "Henkelmann",
     "Kolonialwarenladen"
+   ],
+   "Spielzeug von früher": [
+    "Kreisel",
+    "Steckenpferd",
+    "Märklin-Eisenbahn",
+    "Steiff-Teddybär",
+    "Käthe-Kruse-Puppe",
+    "Lego",
+    "Playmobil",
+    "Fischertechnik",
+    "Jo-Jo",
+    "Schaukelpferd",
+    "Carrera-Bahn",
+    "Matchbox-Auto",
+    "Halma",
+    "Rollschuhe"
    ]
   },
   "Technik": {
