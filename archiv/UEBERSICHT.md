@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**26 Folgen, 649 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**27 Folgen, 672 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (10 Folgen, 251 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (11 Folgen, 274 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 27 · 2026-12-22 · Weihnachts-Quiz: Wie gut kennst du das Fest in aller Welt?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Bethlehem | In welcher Stadt wurde Jesus nach der Bibel geboren? | Bethlehem |
+| 2 | Alle Jahre wieder | Wie geht das Lied weiter: „Alle Jahre wieder kommt das …“? | Christuskind |
+| 3 | Weihnachten in Australien | In welcher Jahreszeit feiern die Menschen in Australien Weihnachten? | Im Sommer |
+| 4 | Heiligabend | Welcher dieser Tage ist in Deutschland kein gesetzlicher Feiertag? | 24. Dezember |
+| 5 | Leise rieselt der Schnee | Was ist im Lied „Leise rieselt der Schnee“ „still und starr“? | Der See |
+| 6 | Befana | In welchem Land bringt die Hexe Befana den Kindern Geschenke? | In Italien |
+| 7 | Bescherung | Wann ist in Großbritannien und den USA traditionell Bescherung? | Am 25. Dezember morgens |
+| 8 | Ihr Kinderlein, kommet | Wohin sollen die Kinder im Lied „Ihr Kinderlein, kommet“ kommen? | Zur Krippe |
+| 9 | Trafalgar Square | Welches Land schenkt London jedes Jahr den Baum für den Trafalgar Square? | Norwegen |
+| 10 | Heilige Drei Könige | In welchem Land bringen traditionell die Heiligen Drei Könige die Geschenke? | In Spanien |
+| 11 | Stechpalme | Welche immergrüne Pflanze mit roten Beeren ist in England Weihnachtsschmuck? | Stechpalme |
+| 12 | Weihnachtskarpfen | Wo ist gebratener Karpfen das klassische Festessen an Heiligabend? | In Tschechien |
+| 13 | Panettone | Aus welcher Stadt stammt der italienische Weihnachtskuchen Panettone? | Mailand |
+| 14 | Himmelpfort | In welchem Bundesland liegt das Weihnachtspostamt Himmelpfort? | Brandenburg |
+| 15 | Rauhnächte | Wie viele Rauhnächte gibt es nach der verbreitetsten Zählung? | Zwölf |
+| 16 | Weihnachtsfrieden 1914 | In welchem Krieg ließen Soldaten an Weihnachten spontan die Waffen ruhen? | Erster Weltkrieg |
+| 17 | Weihnachtsgurke | In welchem Land hängt eine Gurke aus Glas im Weihnachtsbaum? | In den USA |
+| 18 | Zweiter Weihnachtsfeiertag | Welchem Heiligen ist der zweite Weihnachtsfeiertag gewidmet? | Stephanus |
+| 19 | Tochter Zion | Wer komponierte die Melodie von „Tochter Zion, freue dich“? | Georg Friedrich Händel |
+| 20 | Knut (Schweden) | Was geschieht in Schweden am Knutstag, dem 13. Januar? | Der Baum wird abgeschmückt |
+| 21 | Weihnachten in Japan | Welches Essen ist in Japan zu Weihnachten besonders beliebt? | Frittiertes Hähnchen |
+| 22 | Isländische Weihnachtsgesellen | Wie viele Weihnachtsgesellen besuchen in Island die Kinder? | Dreizehn |
+| 23 | O du fröhliche | Von welcher Insel soll die Melodie von „O du fröhliche“ stammen? | Sizilien |
 
 ## Folge 26 · 2026-12-19 · Wahr oder falsch? Wie gut kennst du Weihnachten wirklich?
 
@@ -336,39 +364,4 @@ Die neuesten 12 Folgen:
 | 21 | Ada Lovelace | Für wessen Rechenmaschine schrieb Ada Lovelace 1843 das wohl erste Computerprogramm? | Charles Babbage |
 | 22 | Luftkissenboot | Welcher britische Ingenieur gilt als Erfinder des Luftkissenboots? | Christopher Cockerell |
 | 23 | Proxima Centauri | Wie lange braucht das Licht des Nachbarsterns Proxima Centauri bis zu uns? | Rund 4 Jahre |
-
-## Folge 15 · 2026-11-28 · Wahr oder falsch? 30 Behauptungen über Tiere
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Schildkröte | Schildkröten können aus ihrem Panzer herausschlüpfen. | falsch |
-| 2 | Pferd | Pferde können im Stehen schlafen. | wahr |
-| 3 | Seepferdchen | Bei den Seepferdchen bringen die Männchen den Nachwuchs zur Welt. | wahr |
-| 4 | Tiger | Tiger leben in freier Wildbahn in Afrika. | falsch |
-| 5 | Marienkäfer | Die Zahl der Punkte verrät, wie alt ein Marienkäfer ist. | falsch |
-| 6 | Flamingo | Flamingos verdanken ihre rosa Farbe ihrer Nahrung. | wahr |
-| 7 | Eisbär | Unter seinem hellen Fell hat der Eisbär schwarze Haut. | wahr |
-| 8 | Der Froschkönig | Im Märchen der Brüder Grimm wird der Froschkönig durch einen Kuss erlöst. | falsch |
-| 9 | Kuh | Eine Kuh gibt erst Milch, nachdem sie ein Kalb geboren hat. | wahr |
-| 10 | Kolibri | Kolibris können rückwärts fliegen. | wahr |
-| 11 | Regenwurm | Ein durchtrennter Regenwurm lebt als zwei Würmer weiter. | falsch |
-| 12 | Hummel | Hummeln können stechen. | wahr |
-| 13 | Truthahn | Der Truthahn stammt ursprünglich aus der Türkei. | falsch |
-| 14 | Löwe | Löwen leben in freier Wildbahn nur in Afrika. | falsch |
-| 15 | Fuchs | Ein weiblicher Fuchs heißt in der Jägersprache Fähe. | wahr |
-| 16 | Schmetterling | Schmetterlinge leben nur einen einzigen Tag. | falsch |
-| 17 | Uhu | Ein Uhu kann seinen Kopf einmal ganz im Kreis drehen. | falsch |
-| 18 | Ziege | Ziegen haben waagerechte, fast rechteckige Pupillen. | wahr |
-| 19 | Walross | Beim Walross tragen nur die Männchen Stoßzähne. | falsch |
-| 20 | Birdie (Golf) | Ein Schlag unter Par heißt beim Golf „Birdie“ – auf Deutsch Vögelchen. | wahr |
-| 21 | Nilpferd | Flusspferde sind eng mit Pferden verwandt. | falsch |
-| 22 | Clownfisch | Clownfische können im Lauf ihres Lebens ihr Geschlecht wechseln. | wahr |
-| 23 | Schimpanse | Ein Schimpanse flog früher ins All als der erste Mensch. | wahr |
-| 24 | Hummer | Lebende Hummer sind leuchtend rot. | falsch |
-| 25 | Gecko | Geckos halten sich mit winzigen Saugnäpfen an glatten Wänden fest. | falsch |
-| 26 | Brieftaube | Der Gründer der Nachrichtenagentur Reuters übermittelte Nachrichten per Brieftaube. | wahr |
-| 27 | Kiwi | Die Kiwi-Frucht ist nach einem Vogel benannt. | wahr |
-| 28 | Tausendfüßer | Ein Tausendfüßer hat in der Regel genau tausend Beine. | falsch |
-| 29 | Koralle | Korallen sind Pflanzen. | falsch |
-| 30 | Peter und der Wolf | In „Peter und der Wolf“ wird jede Figur von eigenen Instrumenten dargestellt. | wahr |
 

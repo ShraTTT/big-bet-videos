@@ -1,0 +1,194 @@
+{
+ "id": "qz_027",
+ "nr": 27,
+ "datum": "2026-12-22",
+ "titel": "Weihnachts-Quiz: Wie gut kennst du das Fest in aller Welt?",
+ "format": "quiz",
+ "thema": "Weihnachts-Quiz: Weihnachten in aller Welt, Heiligabend und Weihnachtslieder",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Erdkunde",
+   "thema": "Bethlehem",
+   "q": "In welcher Stadt wurde Jesus nach der Bibel geboren?",
+   "a": "Bethlehem",
+   "fakt": "Bethlehem liegt nur rund zehn Kilometer südlich von Jerusalem. Die Geburtskirche dort ist seit 2012 Welterbe."
+  },
+  {
+   "n": 2,
+   "kat": "Musik",
+   "thema": "Alle Jahre wieder",
+   "q": "Wie geht das Lied weiter: „Alle Jahre wieder kommt das …“?",
+   "a": "Christuskind",
+   "fakt": "Den Text schrieb der Pfarrer Wilhelm Hey im Jahr 1837. Die Melodie wird Friedrich Silcher zugeschrieben."
+  },
+  {
+   "n": 3,
+   "kat": "Erdkunde",
+   "thema": "Weihnachten in Australien",
+   "q": "In welcher Jahreszeit feiern die Menschen in Australien Weihnachten?",
+   "a": "Im Sommer",
+   "fakt": "Auf der Südhalbkugel ist im Dezember Sommer. Viele Australier feiern mit einem Picknick oder am Strand."
+  },
+  {
+   "n": 4,
+   "kat": "Alltag",
+   "thema": "Heiligabend",
+   "q": "Welcher dieser Tage ist in Deutschland kein gesetzlicher Feiertag?",
+   "a": "24. Dezember",
+   "fakt": "Heiligabend ist kein gesetzlicher Feiertag. Das sind erst der erste und der zweite Weihnachtstag."
+  },
+  {
+   "n": 5,
+   "kat": "Musik",
+   "thema": "Leise rieselt der Schnee",
+   "q": "Was ist im Lied „Leise rieselt der Schnee“ „still und starr“?",
+   "a": "Der See",
+   "fakt": "Der Pfarrer Eduard Ebel veröffentlichte den Text 1895 als Gedicht. Er nannte es „Weihnachtsgruß“."
+  },
+  {
+   "n": 6,
+   "kat": "Kultur",
+   "thema": "Befana",
+   "q": "In welchem Land bringt die Hexe Befana den Kindern Geschenke?",
+   "a": "In Italien",
+   "fakt": "Die Befana kommt in der Nacht zum 6. Januar auf einem Besen. Unartige Kinder bekommen Kohle – heute meist aus Zucker."
+  },
+  {
+   "n": 7,
+   "kat": "Kultur",
+   "thema": "Bescherung",
+   "q": "Wann ist in Großbritannien und den USA traditionell Bescherung?",
+   "a": "Am 25. Dezember morgens",
+   "fakt": "Die Geschenke kommen dort in der Nacht. Kinder finden sie am Weihnachtsmorgen unter dem Baum und im Strumpf."
+  },
+  {
+   "n": 8,
+   "kat": "Musik",
+   "thema": "Ihr Kinderlein, kommet",
+   "q": "Wohin sollen die Kinder im Lied „Ihr Kinderlein, kommet“ kommen?",
+   "a": "Zur Krippe",
+   "fakt": "Den Text schrieb der Priester Christoph von Schmid; gedruckt wurde er 1811. Die Melodie stammt von Johann Abraham Peter Schulz."
+  },
+  {
+   "n": 9,
+   "kat": "Erdkunde",
+   "thema": "Trafalgar Square",
+   "q": "Welches Land schenkt London jedes Jahr den Baum für den Trafalgar Square?",
+   "a": "Norwegen",
+   "fakt": "Seit 1947 bedankt sich Norwegen so für die britische Hilfe im Zweiten Weltkrieg. Der Baum ist eine Fichte."
+  },
+  {
+   "n": 10,
+   "kat": "Kultur",
+   "thema": "Heilige Drei Könige",
+   "q": "In welchem Land bringen traditionell die Heiligen Drei Könige die Geschenke?",
+   "a": "In Spanien",
+   "fakt": "In Spanien kommen die „Reyes Magos“ in der Nacht zum 6. Januar. Am Vorabend ziehen sie in Umzügen durch die Städte."
+  },
+  {
+   "n": 11,
+   "kat": "Natur",
+   "thema": "Stechpalme",
+   "q": "Welche immergrüne Pflanze mit roten Beeren ist in England Weihnachtsschmuck?",
+   "a": "Stechpalme",
+   "fakt": "Auf Englisch heißt die Stechpalme „holly“. In Deutschland war sie der Baum des Jahres 2021."
+  },
+  {
+   "n": 12,
+   "kat": "Alltag",
+   "thema": "Weihnachtskarpfen",
+   "q": "Wo ist gebratener Karpfen das klassische Festessen an Heiligabend?",
+   "a": "In Tschechien",
+   "fakt": "In Tschechien werden die Karpfen vor dem Fest lebend auf der Straße verkauft. Eine Schuppe im Geldbeutel soll Glück bringen."
+  },
+  {
+   "n": 13,
+   "kat": "Alltag",
+   "thema": "Panettone",
+   "q": "Aus welcher Stadt stammt der italienische Weihnachtskuchen Panettone?",
+   "a": "Mailand",
+   "fakt": "Der hohe Hefekuchen mit Rosinen und kandierten Früchten kommt aus Mailand. Die Herstellung dauert oft mehr als einen Tag."
+  },
+  {
+   "n": 14,
+   "kat": "Erdkunde",
+   "thema": "Himmelpfort",
+   "q": "In welchem Bundesland liegt das Weihnachtspostamt Himmelpfort?",
+   "a": "Brandenburg",
+   "fakt": "Seit 1984 beantwortet die Post in Himmelpfort Wunschzettel. Heute kommen jedes Jahr mehr als 250.000 Briefe."
+  },
+  {
+   "n": 15,
+   "kat": "Kultur",
+   "thema": "Rauhnächte",
+   "q": "Wie viele Rauhnächte gibt es nach der verbreitetsten Zählung?",
+   "a": "Zwölf",
+   "fakt": "Die zwölf Nächte liegen meist zwischen Weihnachten und dem 6. Januar. Nach altem Volksglauben sollte dann keine Wäsche hängen."
+  },
+  {
+   "n": 16,
+   "kat": "Geschichte",
+   "thema": "Weihnachtsfrieden 1914",
+   "q": "In welchem Krieg ließen Soldaten an Weihnachten spontan die Waffen ruhen?",
+   "a": "Erster Weltkrieg",
+   "fakt": "An Weihnachten 1914 trafen sich deutsche und britische Soldaten zwischen den Schützengräben und tauschten Geschenke."
+  },
+  {
+   "n": 17,
+   "kat": "Kultur",
+   "thema": "Weihnachtsgurke",
+   "q": "In welchem Land hängt eine Gurke aus Glas im Weihnachtsbaum?",
+   "a": "In den USA",
+   "fakt": "Wer die versteckte Gurke zuerst findet, bekommt oft ein Extra-Geschenk. In den USA gilt das als deutscher Brauch."
+  },
+  {
+   "n": 18,
+   "kat": "Kultur",
+   "thema": "Zweiter Weihnachtsfeiertag",
+   "q": "Welchem Heiligen ist der zweite Weihnachtsfeiertag gewidmet?",
+   "a": "Stephanus",
+   "fakt": "Der 26. Dezember ist der Stephanstag. Stephanus gilt als der erste Märtyrer des Christentums."
+  },
+  {
+   "n": 19,
+   "kat": "Musik",
+   "thema": "Tochter Zion",
+   "q": "Wer komponierte die Melodie von „Tochter Zion, freue dich“?",
+   "a": "Georg Friedrich Händel",
+   "fakt": "Händel schrieb die Melodie für ein Oratorium. Den deutschen Text dichtete Friedrich Heinrich Ranke um 1820."
+  },
+  {
+   "n": 20,
+   "kat": "Kultur",
+   "thema": "Knut (Schweden)",
+   "q": "Was geschieht in Schweden am Knutstag, dem 13. Januar?",
+   "a": "Der Baum wird abgeschmückt",
+   "fakt": "Mit dem Knutstag endet in Schweden die Weihnachtszeit. Der Baum wird „geplündert“ und kommt aus dem Haus."
+  },
+  {
+   "n": 21,
+   "kat": "Alltag",
+   "thema": "Weihnachten in Japan",
+   "q": "Welches Essen ist in Japan zu Weihnachten besonders beliebt?",
+   "a": "Frittiertes Hähnchen",
+   "fakt": "Eine Werbeaktion von 1974 machte Hähnchen vom Schnellimbiss zum Festessen. Viele bestellen Wochen im Voraus."
+  },
+  {
+   "n": 22,
+   "kat": "Kultur",
+   "thema": "Isländische Weihnachtsgesellen",
+   "q": "Wie viele Weihnachtsgesellen besuchen in Island die Kinder?",
+   "a": "Dreizehn",
+   "fakt": "Ab dem 12. Dezember kommt jede Nacht einer aus den Bergen. Brave Kinder finden etwas im Schuh am Fenster."
+  },
+  {
+   "n": 23,
+   "kat": "Musik",
+   "thema": "O du fröhliche",
+   "q": "Von welcher Insel soll die Melodie von „O du fröhliche“ stammen?",
+   "a": "Sizilien",
+   "fakt": "Sie gehört zum Marienlied „O sanctissima“. Johannes Daniel Falk schrieb die erste Strophe für Waisenkinder in Weimar."
+  }
+ ]
+}

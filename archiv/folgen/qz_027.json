@@ -1,0 +1,712 @@
+{
+ "id": "qz_027",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Weihnachts-Quiz: Wie gut kennst du das Fest in aller Welt?",
+ "theme": "Weihnachts-Quiz: Weihnachten in aller Welt, Heiligabend und Weihnachtslieder",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Weihnachts-Quiz",
+  "fragen": [
+   [
+    3,
+    6,
+    12,
+    17,
+    21
+   ],
+   [
+    2,
+    5,
+    9,
+    15,
+    22
+   ]
+  ],
+  "hook": [
+   "Weihnachten in aller Welt – weißt du das?",
+   "Wie gut kennst du Weihnachten?"
+  ],
+  "titel": [
+   "Weihnachten in aller Welt: Kennst du diese Bräuche?",
+   "Weihnachts-Quiz: Wie viele von 5 Fragen weißt du?",
+   "Weihnachtslieder und Bräuche: Schaffst du diese 5 Fragen?"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wie gut kennst du <em>Weihnachten</em>?",
+  "headline": "Weihnachts-Quiz",
+  "sub": "Quiz um Fünf · Folge 27",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "23 Fragen",
+    "s": "Bräuche, Lieder, Weihnachten in aller Welt"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jeder Antwort"
+   }
+  ],
+  "say": [
+   "Wie gut kennst du Weihnachten?",
+   "Dreiundzwanzig Fragen, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es etwas schwerer.",
+   "questions": [
+    {
+     "cat": "Erdkunde",
+     "thema": "Bethlehem",
+     "q": "In welcher Stadt wurde Jesus nach der Bibel geboren?",
+     "opts": [
+      "Nazareth",
+      "Jerusalem",
+      "Bethlehem",
+      "Jericho"
+     ],
+     "answer": 2,
+     "fact": "Bethlehem liegt nur rund zehn Kilometer südlich von Jerusalem. Die Geburtskirche dort ist seit 2012 Welterbe.",
+     "visual": {
+      "type": "emoji",
+      "v": "⭐"
+     },
+     "sources": [
+      "https://www.vaticannews.va/de/welt/news/2019-07/palaestina-geburt-jesu-kirche-bethlehem-unesco-welterbe-pilgern.html",
+      "https://www.planet-wissen.de/kultur/religion/jesus_von_nazareth/pwiebethlehem100.html",
+      "https://www.sn.at/kultur/kunst/geburtskirche-kommt-auf-weltkulturerbe-liste-art-185154"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "Alle Jahre wieder",
+     "q": "Wie geht das Lied weiter: „Alle Jahre wieder kommt das …“?",
+     "opts": [
+      "Christuskind",
+      "Weihnachtsfest",
+      "Lichterlein",
+      "Englein"
+     ],
+     "answer": 0,
+     "fact": "Den Text schrieb der Pfarrer Wilhelm Hey im Jahr 1837. Die Melodie wird Friedrich Silcher zugeschrieben.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎶"
+     },
+     "sources": [
+      "https://IMSLP.org/wiki/Alle_Jahre_wieder_(Silcher,_Friedrich)",
+      "https://web.de/magazine/ratgeber/kind-familie/weihnachtslieder-mitsingen-texte-beliebtesten-klassiker-37521060",
+      "https://www.lieder.net/lieder/get_text.html?TextId=24491",
+      "https://en.wikipedia.org/wiki/Alle_Jahre_wieder"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Weihnachten in Australien",
+     "q": "In welcher Jahreszeit feiern die Menschen in Australien Weihnachten?",
+     "opts": [
+      "Im Frühling",
+      "Im Sommer",
+      "Im Herbst",
+      "Im Winter"
+     ],
+     "answer": 1,
+     "fact": "Auf der Südhalbkugel ist im Dezember Sommer. Viele Australier feiern mit einem Picknick oder am Strand.",
+     "visual": {
+      "type": "flag",
+      "code": "au"
+     },
+     "sources": [
+      "https://www.t-online.de/leben/weihnachten/id_51677630/weihnachten-in-australien-feiern-am-strand.html",
+      "https://www.sbs.com.au/language/english/en/podcast-episode/whats-christmas-like-in-australia/g427bt6vh"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Heiligabend",
+     "q": "Welcher dieser Tage ist in Deutschland kein gesetzlicher Feiertag?",
+     "opts": [
+      "24. Dezember",
+      "25. Dezember",
+      "26. Dezember",
+      "1. Mai"
+     ],
+     "answer": 0,
+     "fact": "Heiligabend ist kein gesetzlicher Feiertag. Das sind erst der erste und der zweite Weihnachtstag.",
+     "visual": {
+      "type": "number",
+      "v": 24,
+      "label": "Dezember"
+     },
+     "sources": [
+      "https://www.stuttgarter-zeitung.de/wissen/heiligabend-werktag-mhsd-78855156.html",
+      "https://web.de/magazine/ratgeber/job-gehalt/arbeit-weihnachten-wichtigen-regeln-ueberblick-40382272",
+      "https://www.personalwirtschaft.de/news/hr-organisation/feier-und-brueckentage-2022-96126/"
+     ],
+     "say_opts": [
+      "vierundzwanzigster Dezember",
+      "fünfundzwanzigster Dezember",
+      "sechsundzwanzigster Dezember",
+      "erster Mai"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "Leise rieselt der Schnee",
+     "q": "Was ist im Lied „Leise rieselt der Schnee“ „still und starr“?",
+     "opts": [
+      "Der Wald",
+      "Das Feld",
+      "Die Stadt",
+      "Der See"
+     ],
+     "answer": 3,
+     "fact": "Der Pfarrer Eduard Ebel veröffentlichte den Text 1895 als Gedicht. Er nannte es „Weihnachtsgruß“.",
+     "visual": {
+      "type": "emoji",
+      "v": "❄️"
+     },
+     "sources": [
+      "https://www.lieder.net/lieder/get_text.html?TextId=346657",
+      "https://www.kath-kirche-kaernten.at/images/downloads/17.-dezember.pdf",
+      "https://www.uni-paderborn.de/fileadmin/presse-kommunikation-marketing/flashmob/Advents-flashmob_Texte.pdf",
+      "https://en.wikipedia.org/wiki/Leise_rieselt_der_Schnee"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Befana",
+     "q": "In welchem Land bringt die Hexe Befana den Kindern Geschenke?",
+     "opts": [
+      "In Frankreich",
+      "In Italien",
+      "In Ungarn",
+      "In Irland"
+     ],
+     "answer": 1,
+     "fact": "Die Befana kommt in der Nacht zum 6. Januar auf einem Besen. Unartige Kinder bekommen Kohle – heute meist aus Zucker.",
+     "visual": {
+      "type": "flag",
+      "code": "it"
+     },
+     "sources": [
+      "https://www.italia.it/de/italien/erlebnisse-und-sehenswertes/geschichte--traditionen-und-veranstaltungen-rund-um-die-befana",
+      "https://www.heidelberg24.de/welt/mit-besen-und-gondel-italiens-tradition-um-die-weihnachtshexe-zr-94634018.html",
+      "https://www.thelocal.it/20240103/la-befana-how-italy-celebrates-a-witch-on-january-6th"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Bescherung",
+     "q": "Wann ist in Großbritannien und den USA traditionell Bescherung?",
+     "opts": [
+      "Am 24. Dezember abends",
+      "Am 26. Dezember mittags",
+      "Am 25. Dezember morgens",
+      "Am 6. Januar"
+     ],
+     "answer": 2,
+     "fact": "Die Geschenke kommen dort in der Nacht. Kinder finden sie am Weihnachtsmorgen unter dem Baum und im Strumpf.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎁"
+     },
+     "sources": [
+      "https://www.stuttgarter-zeitung.de/wissen/wann-darf-man-an-weihnachten-geschenke-oeffnen-rep-mhsd-78935817.html",
+      "https://www.familie.de/feiern/weihnachten/weihnachtsbraeuche-so-feiern-unsere-nachbarn-in-europa/",
+      "https://www.ebsco.com/research-starters/religion-and-philosophy/christmas-traditions-around-world"
+     ],
+     "say_opts": [
+      "Am vierundzwanzigsten Dezember abends",
+      "Am sechsundzwanzigsten Dezember mittags",
+      "Am fünfundzwanzigsten Dezember morgens",
+      "Am sechsten Januar"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "Ihr Kinderlein, kommet",
+     "q": "Wohin sollen die Kinder im Lied „Ihr Kinderlein, kommet“ kommen?",
+     "opts": [
+      "Zum Festessen",
+      "In die Schule",
+      "Auf den Markt",
+      "Zur Krippe"
+     ],
+     "answer": 3,
+     "fact": "Den Text schrieb der Priester Christoph von Schmid; gedruckt wurde er 1811. Die Melodie stammt von Johann Abraham Peter Schulz.",
+     "visual": {
+      "type": "emoji",
+      "v": "👶"
+     },
+     "sources": [
+      "https://www.sonntagsblatt.de/artikel/kirche/ihr-kinderlein-kommet-wo-das-weihnachtslied-entstand",
+      "https://www.echo24.de/welt/dem-weihnachtslied-ihr-kinderlein-kommet-auf-der-spur-zr-94632557.html",
+      "https://hymnary.org/hymn/EKGB1957/408",
+      "https://www.liederkiste.com/embed/ihr_kinderlein_kommet_c.pdf"
+     ],
+     "say_fact": "Den Text schrieb der Priester Christoph von Schmitt; gedruckt wurde er 1811. Die Melodie stammt von Johann Abraham Peter Schulz."
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Bräuche hier und anderswo",
+   "level": 2,
+   "say": "Runde zwei. Bräuche hier und anderswo.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt kommt das Finale.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Im Finale warten die schwersten Fragen.",
+   "questions": [
+    {
+     "cat": "Erdkunde",
+     "thema": "Trafalgar Square",
+     "q": "Welches Land schenkt London jedes Jahr den Baum für den Trafalgar Square?",
+     "opts": [
+      "Norwegen",
+      "Schweden",
+      "Kanada",
+      "Finnland"
+     ],
+     "answer": 0,
+     "fact": "Seit 1947 bedankt sich Norwegen so für die britische Hilfe im Zweiten Weltkrieg. Der Baum ist eine Fichte.",
+     "visual": {
+      "type": "flag",
+      "code": "no"
+     },
+     "sources": [
+      "https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/trafalgar-square/christmas",
+      "https://www.oslo.kommune.no/english/politics/the-city-council/the-mayor/the-trafalgar-square-christmas-tree/",
+      "https://www.gov.uk/government/news/70th-anniversary-of-oslos-christmas-tree-gift-to-london"
+     ],
+     "say_q": "Welches Land schenkt London jedes Jahr den Baum für den Trafalgar Square?"
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Heilige Drei Könige",
+     "q": "In welchem Land bringen traditionell die Heiligen Drei Könige die Geschenke?",
+     "opts": [
+      "In Dänemark",
+      "In Polen",
+      "In Spanien",
+      "In Irland"
+     ],
+     "answer": 2,
+     "fact": "In Spanien kommen die „Reyes Magos“ in der Nacht zum 6. Januar. Am Vorabend ziehen sie in Umzügen durch die Städte.",
+     "visual": {
+      "type": "flag",
+      "code": "es"
+     },
+     "sources": [
+      "https://www.eldiario.es/spin/espana-son-reyes-magos-entrega-regalos-paises-pm_1_12866494.html",
+      "https://www.lonelyplanet.com/articles/epiphany-spain",
+      "https://www.thelocal.es/20180103/why-spain-loves-the-three-kings-more-than-santa",
+      "https://notesfrompoland.com/2020/12/21/why-does-poland-have-multiple-bringers-of-christmas-presents/"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Stechpalme",
+     "q": "Welche immergrüne Pflanze mit roten Beeren ist in England Weihnachtsschmuck?",
+     "opts": [
+      "Sanddorn",
+      "Stechpalme",
+      "Hagebutte",
+      "Preiselbeere"
+     ],
+     "answer": 1,
+     "fact": "Auf Englisch heißt die Stechpalme „holly“. In Deutschland war sie der Baum des Jahres 2021.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌿"
+     },
+     "sources": [
+      "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/laubbaeume/die-europaeische-stechpalme",
+      "https://www.sdw-nrw.de/fileadmin/Landesverband-Nordrhein-Westfalen/Pressemitteilungen_SDW-NRW/PM_Baum_des_Jahres_2021.pdf",
+      "https://www.nationaltrust.org.uk/discover/nature/trees-plants/five-things-you-never-knew-about-holly"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Weihnachtskarpfen",
+     "q": "Wo ist gebratener Karpfen das klassische Festessen an Heiligabend?",
+     "opts": [
+      "In Spanien",
+      "In Dänemark",
+      "In England",
+      "In Tschechien"
+     ],
+     "answer": 3,
+     "fact": "In Tschechien werden die Karpfen vor dem Fest lebend auf der Straße verkauft. Eine Schuppe im Geldbeutel soll Glück bringen.",
+     "visual": {
+      "type": "flag",
+      "code": "cz"
+     },
+     "sources": [
+      "https://english.radio.cz/carp-tanks-appear-streets-ahead-christmas-8600843",
+      "https://www.euronews.com/2021/12/22/christmas-across-europe-carp-in-your-bathtub-and-other-czech-traditions",
+      "https://www.visitczechia.com/de-de/b2b/germany/press-and-media/press-releases/2023/2023-10-pm-weihnachtskulinarik",
+      "https://www.wissen.de/europaeische-weihnachtsbraeuche-von-den-geschenken-bis-zum-essen"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Panettone",
+     "q": "Aus welcher Stadt stammt der italienische Weihnachtskuchen Panettone?",
+     "opts": [
+      "Mailand",
+      "Venedig",
+      "Neapel",
+      "Florenz"
+     ],
+     "answer": 0,
+     "fact": "Der hohe Hefekuchen mit Rosinen und kandierten Früchten kommt aus Mailand. Die Herstellung dauert oft mehr als einen Tag.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍰"
+     },
+     "sources": [
+      "https://www.alimentarium.org/en/story/panettone",
+      "https://www.saveur.com/techniques/how-to-make-panettone/",
+      "https://www.nssmag.com/de/lifestyle/39143/erklarung-der-beliebtheit-des-handwerklich-hergestellten-panettone",
+      "https://en.wikipedia.org/wiki/Panettone"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Himmelpfort",
+     "q": "In welchem Bundesland liegt das Weihnachtspostamt Himmelpfort?",
+     "opts": [
+      "Hessen",
+      "Sachsen",
+      "Brandenburg",
+      "Nordrhein-Westfalen"
+     ],
+     "answer": 2,
+     "fact": "Seit 1984 beantwortet die Post in Himmelpfort Wunschzettel. Heute kommen jedes Jahr mehr als 250.000 Briefe.",
+     "visual": {
+      "type": "emoji",
+      "v": "✉️"
+     },
+     "sources": [
+      "https://www.deutschepost.de/de/w/weihnachtspost/weihnachtsmann-christkind/himmelpfort.html",
+      "https://www.evangelisch.de/inhalte/248963/28-10-2025/weihnachtspostfiliale-himmelpfort-vor-saisonstart",
+      "https://www.reiseland-brandenburg.de/erlebnisberichte/ruppiner-seenland/vom-nordpol-direkt-nach-brandenburg/",
+      "https://group.dhl.com/de/presse/pressemitteilungen/2024/bilanz-weihnachtspostfilialen-2024.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Rauhnächte",
+     "q": "Wie viele Rauhnächte gibt es nach der verbreitetsten Zählung?",
+     "opts": [
+      "Sieben",
+      "Zwölf",
+      "Vierundzwanzig",
+      "Vierzig"
+     ],
+     "answer": 1,
+     "fact": "Die zwölf Nächte liegen meist zwischen Weihnachten und dem 6. Januar. Nach altem Volksglauben sollte dann keine Wäsche hängen.",
+     "visual": {
+      "type": "number",
+      "v": 12,
+      "label": "Nächte"
+     },
+     "sources": [
+      "https://www.stuttgarter-zeitung.de/wissen/zwischen-den-jahren-wann-beginnen-die-rauhnaechte-79034849.html",
+      "https://www.uibk.ac.at/de/geschichte-ekw/datenbanken/feste-und-braeuche/rauhnacht/",
+      "https://www.wissen.de/zwischen-den-jahren-rauhnaechte-und-lostage",
+      "https://www.austria.info/de-ch/inspiration/rauhnachtsbraeuche/"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Weihnachtsfrieden 1914",
+     "q": "In welchem Krieg ließen Soldaten an Weihnachten spontan die Waffen ruhen?",
+     "opts": [
+      "Dreißigjähriger Krieg",
+      "Siebenjähriger Krieg",
+      "Deutsch-Französischer Krieg",
+      "Erster Weltkrieg"
+     ],
+     "answer": 3,
+     "fact": "An Weihnachten 1914 trafen sich deutsche und britische Soldaten zwischen den Schützengräben und tauschten Geschenke.",
+     "visual": {
+      "type": "number",
+      "v": 1914,
+      "anim": "none",
+      "plain": true,
+      "label": "Westfront"
+     },
+     "sources": [
+      "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+      "https://www.history.com/this-day-in-history/December-25/the-christmas-truce",
+      "https://www.deutschlandmuseum.de/en/?p=24742"
+     ],
+     "kurz_fakt": "Weihnachten 1914 tauschten deutsche und britische Soldaten Geschenke."
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Weihnachtskenner",
+   "level": 3,
+   "say": "Runde drei. Für Weihnachtskenner.",
+   "questions": [
+    {
+     "cat": "Kultur",
+     "thema": "Weihnachtsgurke",
+     "q": "In welchem Land hängt eine Gurke aus Glas im Weihnachtsbaum?",
+     "opts": [
+      "In Polen",
+      "In den USA",
+      "In Schweden",
+      "In Ungarn"
+     ],
+     "answer": 1,
+     "fact": "Wer die versteckte Gurke zuerst findet, bekommt oft ein Extra-Geschenk. In den USA gilt das als deutscher Brauch.",
+     "visual": {
+      "type": "flag",
+      "code": "us"
+     },
+     "sources": [
+      "https://www.evangelisch.de/inhalte/249513/16-12-2025/advent-alte-braeuche-neue-waerme-das-raetsel-um-die-weihnachtsgurke",
+      "https://yougov.com/de-de/artikel/17261-brauchtum-weihnachtsgurke-deutschland-weitgehend-u",
+      "https://en.wikipedia.org/wiki/Christmas_pickle"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Zweiter Weihnachtsfeiertag",
+     "q": "Welchem Heiligen ist der zweite Weihnachtsfeiertag gewidmet?",
+     "opts": [
+      "Stephanus",
+      "Silvester",
+      "Valentin",
+      "Florian"
+     ],
+     "answer": 0,
+     "fact": "Der 26. Dezember ist der Stephanstag. Stephanus gilt als der erste Märtyrer des Christentums.",
+     "visual": {
+      "type": "number",
+      "v": 26,
+      "label": "Dezember"
+     },
+     "sources": [
+      "https://www.vaticannews.va/de/kirche/news/2017-12/zweiter-weihnachtstag--hl--stephanus.html",
+      "https://www.sonntagsblatt.de/artikel/glaube/was-wir-am-2-weihnachtsfeiertag-feiern-und-warum-es-frueher-noch-mehr-gab",
+      "https://austria-forum.org/af/Heimatlexikon/Stephanitag"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "Tochter Zion",
+     "q": "Wer komponierte die Melodie von „Tochter Zion, freue dich“?",
+     "opts": [
+      "Franz Schubert",
+      "Johannes Brahms",
+      "Georg Philipp Telemann",
+      "Georg Friedrich Händel"
+     ],
+     "answer": 3,
+     "fact": "Händel schrieb die Melodie für ein Oratorium. Den deutschen Text dichtete Friedrich Heinrich Ranke um 1820.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎼"
+     },
+     "sources": [
+      "https://www.erzbistum-koeln.de/export/sites/ebkportal/seelsorge_und_glaube/lebensphase-alter/.content/.galleries/Altenheimseelsorge_Downloads/Tochter-ZionText.pdf",
+      "https://sonntagsblatt.de/artikel/kultur/die-fraenkisch-schottischen-wurzeln-des-weihnachtslieds-tochter-zion",
+      "https://en.wikipedia.org/wiki/Tochter_Zion,_freue_dich"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Knut (Schweden)",
+     "q": "Was geschieht in Schweden am Knutstag, dem 13. Januar?",
+     "opts": [
+      "Es gibt die Geschenke",
+      "Ein Feuerwerk wird gezündet",
+      "Der Baum wird abgeschmückt",
+      "Die Schule beginnt wieder"
+     ],
+     "answer": 2,
+     "fact": "Mit dem Knutstag endet in Schweden die Weihnachtszeit. Der Baum wird „geplündert“ und kommt aus dem Haus.",
+     "visual": {
+      "type": "flag",
+      "code": "se"
+     },
+     "sources": [
+      "https://nordstjernan.com/news/traditions/7295",
+      "https://www.takemetosweden.com/knutsdagen-the-end-of-the-christmas-season/",
+      "https://en.wikipedia.org/wiki/Saint_Knut%27s_Day"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Weihnachten in Japan",
+     "q": "Welches Essen ist in Japan zu Weihnachten besonders beliebt?",
+     "opts": [
+      "Frittiertes Hähnchen",
+      "Gebratene Gans",
+      "Lachs mit Dill",
+      "Linsensuppe"
+     ],
+     "answer": 0,
+     "fact": "Eine Werbeaktion von 1974 machte Hähnchen vom Schnellimbiss zum Festessen. Viele bestellen Wochen im Voraus.",
+     "visual": {
+      "type": "flag",
+      "code": "jp"
+     },
+     "sources": [
+      "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960",
+      "https://fortune.com/2025/12/22/christmas-traditions-kfc-japan-since-1970s/",
+      "https://www.timeout.com/tokyo/things-to-do/whats-the-deal-with-kfc-and-christmas-in-japan"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Isländische Weihnachtsgesellen",
+     "q": "Wie viele Weihnachtsgesellen besuchen in Island die Kinder?",
+     "opts": [
+      "Drei",
+      "Sieben",
+      "Neun",
+      "Dreizehn"
+     ],
+     "answer": 3,
+     "fact": "Ab dem 12. Dezember kommt jede Nacht einer aus den Bergen. Brave Kinder finden etwas im Schuh am Fenster.",
+     "visual": {
+      "type": "number",
+      "v": 13,
+      "label": "Gesellen"
+     },
+     "sources": [
+      "https://visitreykjavik.is/index.php/thirteen-footsteps-snow-story-icelands-yule-lads",
+      "https://www.ferdamalastofa.is/en/news/the-13-yule-lads-and-christmas-in-iceland-1",
+      "https://www.history.co.uk/articles/yule-lads-iceland-christmas"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "O du fröhliche",
+     "q": "Von welcher Insel soll die Melodie von „O du fröhliche“ stammen?",
+     "opts": [
+      "Korsika",
+      "Sizilien",
+      "Kreta",
+      "Irland"
+     ],
+     "answer": 1,
+     "fact": "Sie gehört zum Marienlied „O sanctissima“. Johannes Daniel Falk schrieb die erste Strophe für Waisenkinder in Weimar.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔔"
+     },
+     "sources": [
+      "https://www.evangelisch.de/inhalte/140334/27-11-2016/o-du-froehliche-stammt-aus-trauriger-zeit",
+      "https://www.erzbistum-koeln.de/export/sites/ebkportal/seelsorge_und_glaube/lebensphase-alter/.content/.galleries/Altenheimseelsorge_Downloads/O-du-froehlicheText.pdf",
+      "https://www.carus-verlag.com/en/music-scores-and-recordings/martin-carbow-o-du-froehliche-338230.html",
+      "https://en.wikipedia.org/wiki/O_du_fr%C3%B6hliche"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du gewusst?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Viel Neues gelernt",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Gut dabei",
+    "sub": "Schönes Wissen",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "Sehr gut",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Festtagsprofi",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du gewusst?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: gut dabei. Sechzehn bis zwanzig: sehr gut. Und ab einundzwanzig bist du Festtagsprofi.",
+   "Schreib dein Ergebnis in die Kommentare. Und was kommt bei dir an Heiligabend auf den Tisch?",
+   "Frohe Weihnachten – und bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-21",
+  "by": "drei Rechercheläufe (je Frage mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Lösungen (nur WebSearch/WebFetch)",
+  "changed": [
+   3,
+   4,
+   5,
+   8,
+   11,
+   13,
+   14,
+   15,
+   17,
+   21,
+   23
+  ]
+ },
+ "desc_intro": "Wie gut kennst du Weihnachten? Im Weihnachts-Quiz warten 23 Fragen zu Bräuchen in aller Welt, zu Heiligabend und zu bekannten Weihnachtsliedern – von Bethlehem bis Island. Pro Frage hast du 7 Sekunden Zeit, und zu jeder Antwort gibt es eine kurze Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten für die ganze Familie.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#Weihnachten"
+ ],
+ "tags": [
+  "Quiz",
+  "Weihnachtsquiz",
+  "Weihnachten Quiz",
+  "Weihnachten in aller Welt",
+  "Allgemeinwissen Quiz",
+  "Gedächtnistraining",
+  "Quiz deutsch",
+  "Quiz mit Antworten",
+  "Quizfragen",
+  "Weihnachtslieder",
+  "Weihnachtsbräuche",
+  "Quiz für Senioren"
+ ]
+}
