@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**27 Folgen, 672 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**28 Folgen, 695 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (11 Folgen, 274 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (12 Folgen, 297 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 28 · 2026-12-24 · Spielzeug von früher: Weißt du es noch? 23 Fragen
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Abzählreim | Wie endet der Abzählreim: „Ene, mene, muh – und raus bist …“? | du |
+| 2 | Murmeln | Was sind „Klicker“, „Schusser“ oder „Knicker“? | Murmeln |
+| 3 | Lego | Aus welchem Land kommen die Lego-Steine? | Dänemark |
+| 4 | Steiff-Teddybär | Woran erkennt man ein Stofftier von Steiff? | Knopf im Ohr |
+| 5 | Jo-Jo | Welches Spielzeug wickelt sich an seiner Schnur auf und ab? | Jo-Jo |
+| 6 | Poesiealbum | Was schrieben Freunde früher ins Poesiealbum? | Verse und Sprüche |
+| 7 | Seifenkiste | Wie kommt eine Seifenkiste beim Rennen in Fahrt? | Sie rollt bergab |
+| 8 | Tintenfass | Wozu diente das runde Loch in alten Schulbänken? | Für das Tintenfass |
+| 9 | Hula-Hoop-Reifen | In welchem Jahrzehnt brach das Hula-Hoop-Fieber aus? | 1950er |
+| 10 | Steckenpferd | Was ist gemeint, wenn jemand von seinem „Steckenpferd“ spricht? | Sein liebstes Hobby |
+| 11 | Matchbox-Auto | Woher haben Matchbox-Autos ihren Namen? | Von der Streichholzschachtel |
+| 12 | Himmel und Hölle (Hüpfspiel) | Was ist ein „Hickelkasten“? | Ein Hüpfspiel |
+| 13 | Playmobil | In welchem Jahr kamen die Playmobil-Figuren auf den Markt? | 1974 |
+| 14 | Schulranzen | Woraus war ein Schulranzen früher meist gemacht? | Leder |
+| 15 | Bonanzarad | Woran erkannte man ein Bonanzarad? | Bananensattel, hoher Lenker |
+| 16 | Märklin-Eisenbahn | In welcher Stadt ist die Modellbahn-Firma Märklin zu Hause? | Göppingen |
+| 17 | Fischertechnik | Was erfand Artur Fischer außer dem Baukasten Fischertechnik? | Den Spreizdübel |
+| 18 | Käthe-Kruse-Puppe | Was war Käthe Kruse, bevor sie Puppen machte? | Schauspielerin |
+| 19 | Carrera-Bahn | Was bedeutet das spanische Wort „Carrera“? | Rennen |
+| 20 | Pixi (Bilderbuchreihe) | Wie groß ist ein klassisches Pixi-Buch? | 10 mal 10 cm |
+| 21 | Halma | Was bedeutet das griechische Wort „Halma“? | Sprung |
+| 22 | Barbie | Wie hieß die deutsche Puppe, die Vorbild für Barbie war? | Lilli |
+| 23 | Mensch ärgere dich nicht | In welcher Stadt entstand „Mensch ärgere dich nicht“? | München |
 
 ## Folge 27 · 2026-12-22 · Weihnachts-Quiz: Wie gut kennst du das Fest in aller Welt?
 
@@ -336,32 +364,4 @@ Die neuesten 12 Folgen:
 | 21 | Atacama | In welchem Land liegt der größte Teil der Atacama-Wüste? | Chile |
 | 22 | Marianengraben | Wie tief ist die tiefste bekannte Stelle der Ozeane ungefähr? | Rund 11.000 Meter |
 | 23 | Euphrat und Tigris | Wie heißt das historische „Zweistromland“ zwischen Euphrat und Tigris? | Mesopotamien |
-
-## Folge 16 · 2026-11-30 · Allgemeinwissen-Quiz: 23 Fragen von Monopoly bis Pompeji
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Römische Zahlen | Für welche Zahl steht das römische Zahlzeichen C? | 100 |
-| 2 | Monopoly | Welche Straße ist im deutschen Monopoly die teuerste? | Schlossallee |
-| 3 | Der Apfel fällt nicht weit vom Stamm | Wie endet das Sprichwort: „Der Apfel fällt nicht weit vom …“? | Stamm |
-| 4 | Niere | Welches Organ filtert das Blut und bildet den Urin? | Niere |
-| 5 | Sommerzeit | Wie wird die Uhr im Frühjahr zum Beginn der Sommerzeit umgestellt? | Eine Stunde vor |
-| 6 | Feuersalamander | Welche Farben hat der Feuersalamander? | Schwarz und Gelb |
-| 7 | Cello | Wie viele Saiten hat ein Cello? | Vier |
-| 8 | Buchdruck | Wer erfand um 1450 in Mainz den Buchdruck mit beweglichen Lettern? | Johannes Gutenberg |
-| 9 | Riga | Riga ist die Hauptstadt welches Landes? | Lettland |
-| 10 | Kreis | Wie heißt die Strecke vom Mittelpunkt eines Kreises bis zur Kreislinie? | Radius |
-| 11 | Karneval | Mit welchem Tag endet der Karneval und beginnt die Fastenzeit? | Aschermittwoch |
-| 12 | Pompeji | Welcher Vulkan verschüttete im Jahr 79 nach Christus die Stadt Pompeji? | Vesuv |
-| 13 | Federball | Unter welchem Namen ist Federball eine olympische Sportart? | Badminton |
-| 14 | Knorpel | Woraus besteht das stützende Gerüst der Ohrmuschel? | Knorpel |
-| 15 | Joseph Haydn | Wer komponierte die Melodie der deutschen Nationalhymne? | Joseph Haydn |
-| 16 | Tyrannosaurus rex | Was bedeutet der Name Tyrannosaurus rex? | Tyrannenechsen-König |
-| 17 | Kalorie | Welche Einheit hat die Kalorie als offizielle Einheit der Energie abgelöst? | Joule |
-| 18 | Portugal | In welchem Land liegt der westlichste Punkt des europäischen Festlands? | Portugal |
-| 19 | Tutanchamun | Wer entdeckte 1922 das Grab des Pharaos Tutanchamun? | Howard Carter |
-| 20 | Fenster | Aus welcher Sprache stammt das deutsche Wort „Fenster“? | Latein |
-| 21 | Ada Lovelace | Für wessen Rechenmaschine schrieb Ada Lovelace 1843 das wohl erste Computerprogramm? | Charles Babbage |
-| 22 | Luftkissenboot | Welcher britische Ingenieur gilt als Erfinder des Luftkissenboots? | Christopher Cockerell |
-| 23 | Proxima Centauri | Wie lange braucht das Licht des Nachbarsterns Proxima Centauri bis zu uns? | Rund 4 Jahre |
 

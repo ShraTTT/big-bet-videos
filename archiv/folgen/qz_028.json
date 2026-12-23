@@ -1,0 +1,748 @@
+{
+ "id": "qz_028",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Spielzeug von früher: Weißt du es noch? 23 Fragen",
+ "theme": "Weißt du es noch? Kindheit und Spielzeug von früher",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Spielzeug von früher",
+  "hook": [
+   "Spielzeug von früher – weißt du es noch?",
+   "Fünf Fragen aus der Kinderzeit – weißt du sie noch?"
+  ],
+  "fragen": [
+   [
+    2,
+    1,
+    9,
+    16,
+    18
+   ],
+   [
+    4,
+    3,
+    10,
+    12,
+    17
+   ]
+  ],
+  "titel": [
+   "Spielzeug von früher: Kennst du das noch? 5 Fragen",
+   "Kindheit früher: Wie viele von 5 Fragen weißt du?",
+   "Murmeln, Jo-Jo, Poesiealbum – erinnerst du dich?"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Spielzeug von <em>früher</em> – weißt du es noch?",
+  "headline": "Spielzeug von früher",
+  "sub": "Quiz um Fünf · Folge 28",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "23 Fragen",
+    "s": "Spielzeug, Spiele und Schulzeit von früher"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jeder Antwort"
+   }
+  ],
+  "say": [
+   "Spielzeug von früher – weißt du es noch?",
+   "Dreiundzwanzig Fragen, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Kinderleicht",
+   "level": 1,
+   "say": "Runde eins. Kinderleicht.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es etwas schwerer.",
+   "questions": [
+    {
+     "cat": "Sprache",
+     "thema": "Abzählreim",
+     "q": "Wie endet der Abzählreim: „Ene, mene, muh – und raus bist …“?",
+     "opts": [
+      "ich",
+      "du",
+      "er",
+      "wir"
+     ],
+     "answer": 1,
+     "fact": "Abzählreime bestimmen, wer anfängt oder fangen muss. Es gibt sie in vielen Sprachen.",
+     "visual": {
+      "type": "emoji",
+      "v": "👆"
+     },
+     "sources": [
+      "https://www.pedocs.de/volltexte/2020/14369/pdf/ZfPaed_1985_06_Ulich_Eene_meene_muh_raus_bist_du.pdf",
+      "https://perlentaucher.de/buch/anke-kuhl/ene-mene-muuh.html",
+      "https://www.wordorigins.org/big-list-entries/eeny-meany-miney-moe",
+      "https://www.dictionary.com/e/american-childrens-rhyme-isnt-american/"
+     ],
+     "say_q": "Wie endet der Abzählreim: Ene, mene, muh – und raus bist?"
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Murmeln",
+     "q": "Was sind „Klicker“, „Schusser“ oder „Knicker“?",
+     "opts": [
+      "Murmeln",
+      "Bonbons",
+      "Holzschuhe",
+      "Knallerbsen"
+     ],
+     "answer": 0,
+     "fact": "Der Name kommt vom Marmor, aus dem man die Kugeln früher fertigte. Später waren sie aus Ton oder Glas.",
+     "visual": {
+      "type": "emoji",
+      "v": "⚪"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Murmel",
+      "https://www.duden.de/synonyme/Schusser",
+      "https://de.wiktionary.org/wiki/Murmel",
+      "https://www.etymonline.com/de/word/marbles"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Lego",
+     "q": "Aus welchem Land kommen die Lego-Steine?",
+     "opts": [
+      "Schweden",
+      "Niederlande",
+      "Dänemark",
+      "Deutschland"
+     ],
+     "answer": 2,
+     "fact": "Der Name kommt vom dänischen „leg godt“ – „spiel gut“. Die Firma begann 1932 in Billund – zunächst mit Holzspielzeug.",
+     "visual": {
+      "type": "flag",
+      "code": "dk"
+     },
+     "sources": [
+      "https://www.lego.com/aboutus/lego-group/the-lego-group-history",
+      "https://lemelson.mit.edu/resources/ole-christiansen",
+      "https://snl.no/Lego"
+     ],
+     "say_fact": "Der Name kommt vom dänischen lai gott, spiel gut. Die Firma begann 1932 in Billund, zunächst mit Holzspielzeug."
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Steiff-Teddybär",
+     "q": "Woran erkennt man ein Stofftier von Steiff?",
+     "opts": [
+      "Schleife am Hals",
+      "Stern auf der Pfote",
+      "Glöckchen am Schwanz",
+      "Knopf im Ohr"
+     ],
+     "answer": 3,
+     "fact": "Den Knopf im Ohr gibt es seit 1904. Margarete Steiff gründete die Firma in Giengen an der Brenz.",
+     "visual": {
+      "type": "number",
+      "v": 1904,
+      "label": "Knopf im Ohr",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://corporate.steiff.com/en/company/history/",
+      "https://www.deutsche-biographie.de/sfz45411.html",
+      "https://encyclopedia.com/books/politics-and-business-magazines/margarete-steiff-gmbh"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Jo-Jo",
+     "q": "Welches Spielzeug wickelt sich an seiner Schnur auf und ab?",
+     "opts": [
+      "Bumerang",
+      "Jo-Jo",
+      "Springseil",
+      "Kreisel"
+     ],
+     "answer": 1,
+     "fact": "Das Jo-Jo ist uralt. Schon eine griechische Trinkschale aus der Zeit um 440 vor Christus zeigt einen Jo-Jo-Spieler.",
+     "visual": {
+      "type": "emoji",
+      "v": "🪀"
+     },
+     "sources": [
+      "https://www.deutsche-digitale-bibliothek.de/item/BGQ2D7HALAJSJD7SO2MDLK7I76GCYSIQ?lang=en",
+      "https://www.ancientpages.com/?p=39138",
+      "https://www.thevintagenews.com/2018/03/03/origins-of-the-yo-yo/"
+     ],
+     "say_fact": "Das Jo-Jo ist uralt. Schon eine griechische Trinkschale aus der Zeit um vierhundertvierzig vor Christus zeigt einen Jo-Jo-Spieler."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Poesiealbum",
+     "q": "Was schrieben Freunde früher ins Poesiealbum?",
+     "opts": [
+      "Verse und Sprüche",
+      "Schulnoten",
+      "Kochrezepte",
+      "Telefonnummern"
+     ],
+     "answer": 0,
+     "fact": "Vorläufer war das Stammbuch der Studenten im 16. Jahrhundert. Später klebte man Glanzbilder dazu.",
+     "visual": {
+      "type": "emoji",
+      "v": "📖"
+     },
+     "sources": [
+      "https://www.volkskundemuseum.at/jart/prj3/volkskundemuseum/data/publikation/1524345938280/1524345938280.pdf",
+      "https://ub.fau.de/?p=14710",
+      "https://uol.de/aktuelles/artikel/ins-album-geschrieben",
+      "https://www.emmaus.de/paternoster/paternoster1_2006/1_2006_2.pdf"
+     ],
+     "say_fact": "Vorläufer war das Stammbuch der Studenten im sechzehnten Jahrhundert. Später klebte man Glanzbilder dazu."
+    },
+    {
+     "cat": "Sport",
+     "thema": "Seifenkiste",
+     "q": "Wie kommt eine Seifenkiste beim Rennen in Fahrt?",
+     "opts": [
+      "Mit Pedalen",
+      "Mit einem Motor",
+      "Mit einem Segel",
+      "Sie rollt bergab"
+     ],
+     "answer": 3,
+     "fact": "Seifenkisten haben keinen Motor. Schon 1904 fuhren Kinder in Oberursel im Taunus ein Rennen mit Holzwagen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏁"
+     },
+     "sources": [
+      "https://www.opelpost.com/?p=11029",
+      "https://www.beobachter.ch/arbeit/freizeit/null-ps-viel-spass-3296"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Tintenfass",
+     "q": "Wozu diente das runde Loch in alten Schulbänken?",
+     "opts": [
+      "Für die Kreide",
+      "Für den Schwamm",
+      "Für das Tintenfass",
+      "Für das Pausenbrot"
+     ],
+     "answer": 2,
+     "fact": "Die Kinder tauchten ihre Stahlfeder in die Tinte. Das Tintenfass war in die Schulbank eingelassen.",
+     "visual": {
+      "type": "emoji",
+      "v": "✒️"
+     },
+     "sources": [
+      "https://www.blick.ch/schweiz/geschichte-der-schreibutensilien-in-schulen/xtfyxcw",
+      "https://owl.museum-digital.de/pdf/object/1718.pdf?lang=en",
+      "https://www.zobodat.at/pdf/Matreier-Gespraeche_1996a_0184-0240.pdf",
+      "https://owl.museum-digital.de/pdf/object/1713.pdf?lang=de",
+      "https://hessen.museum-digital.de/pdf/object/170837.pdf?lang=de"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Aus der Spielzeugkiste",
+   "level": 2,
+   "say": "Runde zwei. Aus der Spielzeugkiste.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt kommt das Finale.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Im Finale warten die schwersten Fragen.",
+   "questions": [
+    {
+     "cat": "Sport",
+     "thema": "Hula-Hoop-Reifen",
+     "q": "In welchem Jahrzehnt brach das Hula-Hoop-Fieber aus?",
+     "opts": [
+      "1930er",
+      "1950er",
+      "1970er",
+      "1990er"
+     ],
+     "answer": 1,
+     "fact": "1958 brachte die US-Firma Wham-O den Reifen aus Kunststoff heraus. In wenigen Monaten wurden Millionen verkauft.",
+     "visual": {
+      "type": "number",
+      "v": 1958,
+      "label": "Hula-Hoop-Fieber",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://csmonitor.com/Business/2011/1213/Hot-toys-through-the-ages-VIDEO/Hula-hoop-1958",
+      "https://www.encyclopedia.com/history/culture-magazines/hula-hoop",
+      "https://www.museumofplay.org/toys/hula-hoop/"
+     ],
+     "say_fact": "1958 brachte die U S Firma Wämmo den Reifen aus Kunststoff heraus. In wenigen Monaten wurden Millionen verkauft.",
+     "say_q": "In welchem Jahrzehnt brach das Hula-Huhp-Fieber aus?",
+     "say_opts": [
+      "in den Dreißigern",
+      "in den Fünfzigern",
+      "in den Siebzigern",
+      "in den Neunzigern"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Steckenpferd",
+     "q": "Was ist gemeint, wenn jemand von seinem „Steckenpferd“ spricht?",
+     "opts": [
+      "Sein erstes Auto",
+      "Seine größte Sorge",
+      "Sein liebstes Hobby",
+      "Sein ältester Freund"
+     ],
+     "answer": 2,
+     "fact": "Das Steckenpferd ist ein Stab mit Pferdekopf. Auf Englisch heißt es „hobby horse“ – daher die Bedeutung.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐴"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Steckenpferd",
+      "https://de.wiktionary.org/wiki/Steckenpferd",
+      "https://wordhistories.net/2018/01/04/hobby-origin-robert/"
+     ],
+     "say_fact": "Das Steckenpferd ist ein Stab mit Pferdekopf. Auf Englisch heißt es Hobbi Hors, daher die Bedeutung."
+    },
+    {
+     "cat": "Technik",
+     "thema": "Matchbox-Auto",
+     "q": "Woher haben Matchbox-Autos ihren Namen?",
+     "opts": [
+      "Von der Streichholzschachtel",
+      "Von einem Rennfahrer",
+      "Von einem Boxkampf",
+      "Von einer Stadt"
+     ],
+     "answer": 0,
+     "fact": "Die kleinen Autos kamen 1953 aus England. Verkauft wurden sie in Schachteln wie für Streichhölzer.",
+     "visual": {
+      "type": "number",
+      "v": 1953,
+      "label": "erste Matchbox-Autos",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://museum-collection.hackney.gov.uk/names/AUTH4710",
+      "https://blog.nationalarchives.gov.uk/lesney-toys-fit-inside-matchbox",
+      "https://gracesguide.co.uk/Matchbox",
+      "https://en.wikipedia.org/wiki/Matchbox_(brand)"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Himmel und Hölle (Hüpfspiel)",
+     "q": "Was ist ein „Hickelkasten“?",
+     "opts": [
+      "Ein Schulranzen",
+      "Eine Spardose",
+      "Ein Vogelkäfig",
+      "Ein Hüpfspiel"
+     ],
+     "answer": 3,
+     "fact": "Man hüpft, meist auf einem Bein, durch aufgemalte Felder. Das Spiel heißt auch „Himmel und Hölle“.",
+     "visual": {
+      "type": "emoji",
+      "v": "🦶"
+     },
+     "sources": [
+      "https://owad.de/word/hopscotch",
+      "https://mk.niedersachsen.de/download/69816",
+      "https://www.obi.de/magazin/garten/freizeit/gartenspiele-kinder"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Playmobil",
+     "q": "In welchem Jahr kamen die Playmobil-Figuren auf den Markt?",
+     "opts": [
+      "1954",
+      "1964",
+      "1974",
+      "1984"
+     ],
+     "answer": 2,
+     "fact": "Erfunden hat sie Hans Beck. Die ersten Figuren waren Ritter, Bauarbeiter und Indianer.",
+     "visual": {
+      "type": "number",
+      "v": 1974,
+      "label": "erste Playmobil-Figuren",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.dpma.de/fileadmin/user_upload/Dokumente/Entdecken/Postergalerie/35_playmobil-figur.pdf",
+      "https://www.tagesspiegel.de/wirtschaft/kleine-figuren-grosser-erfolg-6639022.html",
+      "https://www.srf.ch/radio-srf-1/playmobil-wird-50-jahre-alt-darum-fasziniert-playmobil-seit-jahrzehnten"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Schulranzen",
+     "q": "Woraus war ein Schulranzen früher meist gemacht?",
+     "opts": [
+      "Leder",
+      "Blech",
+      "Filz",
+      "Bast"
+     ],
+     "answer": 0,
+     "fact": "Lederranzen waren robust, aber schwer. 1975 kam mit dem „Scout“ ein besonders leichter Schulranzen auf den Markt.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎒"
+     },
+     "sources": [
+      "https://www.freitag.de/autoren/der-freitag/schulranzen",
+      "https://www.stuttgarter-zeitung.de/wissen/schulranzen-fuer-kinder-welche-schultasche-darf-s-denn-sein-78953368.html",
+      "https://www.ergobag.com/en/history-german-schulranzen",
+      "https://www.familie.de/testberichte/schulranzen-marken-diese-11-hersteller-stehen-fuer-gute-schultaschen--01J0R1AAXXYG83QSH22TK6F57E"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Bonanzarad",
+     "q": "Woran erkannte man ein Bonanzarad?",
+     "opts": [
+      "Drei Räder",
+      "Bananensattel, hoher Lenker",
+      "Riesiges Vorderrad",
+      "Klappbarer Rahmen"
+     ],
+     "answer": 1,
+     "fact": "Vorbild war ein Fahrrad aus den USA. Manche Bonanzaräder hatten einen Schalthebel auf dem Oberrohr.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚲"
+     },
+     "sources": [
+      "https://www.tuev-nord.de/de/wissen/explore/eine-kurze-geschichte-des-fahrrads-teil-2/",
+      "https://www.echo24.de/leben/kino-tv/bares-fuer-rares-haendler-ueberbietet-sich-bei-bonanzarad-mehrfach-selbst-zr-94641991.html",
+      "https://edison.media/erleben/das-bonanzarad-kommt-zurueck-in-kleinstauflage/21087484.html",
+      "https://www.schwaebische.de/regional/tuttlingen/spaichingen/kindheitserinnerungen-das-kultfahrrad-der-70er-jahre-3873671"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Märklin-Eisenbahn",
+     "q": "In welcher Stadt ist die Modellbahn-Firma Märklin zu Hause?",
+     "opts": [
+      "Solingen",
+      "Jena",
+      "Wolfsburg",
+      "Göppingen"
+     ],
+     "answer": 3,
+     "fact": "Märklin wurde 1859 gegründet. Anfangs baute die Firma Zubehör für Puppenküchen.",
+     "visual": {
+      "type": "number",
+      "v": 1859,
+      "label": "Märklin gegründet",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.bahndampf.de/erlebnisbahnen/deutschland/museen/maerklineum-goeppingen",
+      "https://www.fundinguniverse.com/company-histories/m%C3%A4rklin-holding-gmbh-history/",
+      "https://en.wikipedia.org/wiki/M%C3%A4rklin"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Kenner",
+   "level": 3,
+   "say": "Runde drei. Für Kenner.",
+   "questions": [
+    {
+     "cat": "Technik",
+     "thema": "Fischertechnik",
+     "q": "Was erfand Artur Fischer außer dem Baukasten Fischertechnik?",
+     "opts": [
+      "Den Reißverschluss",
+      "Den Spreizdübel",
+      "Die Büroklammer",
+      "Den Kronkorken"
+     ],
+     "answer": 1,
+     "fact": "Fischertechnik entstand Mitte der 1960er als Weihnachtsgeschenk für Geschäftskunden. Den Dübel meldete Fischer 1958 zum Patent an.",
+     "visual": {
+      "type": "number",
+      "v": 1958,
+      "label": "Dübel-Patent",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.dpma.de/fileadmin/user_upload/Dokumente/Entdecken/Postergalerie/31_spreizduebel.pdf",
+      "https://epo.org/learning-events/european-inventor/finalists/2014/fischer.html",
+      "https://www.fischertechnik.de/en/about-us",
+      "https://www.ingenieur.de/wirtschaft/fischertechnik-die-haben-ordentlich-was-auf-dem-kasten/"
+     ],
+     "say_fact": "Fischertechnik entstand Mitte der Sechzigerjahre als Weihnachtsgeschenk für Geschäftskunden. Den Dübel meldete Fischer 1958 zum Patent an."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Käthe-Kruse-Puppe",
+     "q": "Was war Käthe Kruse, bevor sie Puppen machte?",
+     "opts": [
+      "Lehrerin",
+      "Krankenschwester",
+      "Schauspielerin",
+      "Köchin"
+     ],
+     "answer": 2,
+     "fact": "Ihre erste Puppe bastelte sie um 1905 für ihre Tochter Maria. Als Schauspielerin trat sie in Berlin auf.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎭"
+     },
+     "sources": [
+      "https://www.deutsche-biographie.de/ppn118567284.html",
+      "https://www.juedische-allgemeine.de/kultur/die-puppe-mit-dem-hitlergruss-das-turbulente-leben-der-unternehmerin-kaethe-kruse/",
+      "https://www.dailynewsegypt.com/?p=666844"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Carrera-Bahn",
+     "q": "Was bedeutet das spanische Wort „Carrera“?",
+     "opts": [
+      "Rennen",
+      "Kurve",
+      "Motor",
+      "Sieger"
+     ],
+     "answer": 0,
+     "fact": "Die Carrera-Bahn aus Fürth kam 1963 auf den Markt. Ihre kleinen Rennwagen fahren elektrisch.",
+     "visual": {
+      "type": "number",
+      "v": 1963,
+      "label": "erste Carrera-Bahn",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.larousse.com/en/dictionaries/german-spanish/Wettrennen/42815",
+      "https://en.langenscheidt.com/german-spanish/wagenrennen",
+      "https://carrera-toys.com/en/about",
+      "https://www.autobild.de/artikel/spielzeug-jubilaeum-41363.html"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Pixi (Bilderbuchreihe)",
+     "q": "Wie groß ist ein klassisches Pixi-Buch?",
+     "opts": [
+      "5 mal 5 cm",
+      "15 mal 15 cm",
+      "20 mal 20 cm",
+      "10 mal 10 cm"
+     ],
+     "answer": 3,
+     "fact": "Die kleinen Pixi-Bücher erscheinen seit 1954 im Carlsen Verlag. Jedes hat 24 Seiten.",
+     "visual": {
+      "type": "number",
+      "v": 10,
+      "label": "Zentimeter im Quadrat"
+     },
+     "sources": [
+      "https://www.carlsen.de/sites/default/files/2025-02/Pixi_Pressemappe_70stes%20Jubil%C3%A4um_Febr%202025.pdf",
+      "https://www.evangelisch.de/inhalte/228289/25-03-2024/quadratisch-erfolgreich-die-pixi-buecher-werden-70-jahre-alt",
+      "https://www.srf.ch/kultur/literatur/70-jahre-pixi-buecher-wie-der-zwerg-unter-den-kinderbuechern-zum-riesen-wurde"
+     ],
+     "say_opts": [
+      "fünf mal fünf Zentimeter",
+      "fünfzehn mal fünfzehn Zentimeter",
+      "zwanzig mal zwanzig Zentimeter",
+      "zehn mal zehn Zentimeter"
+     ],
+     "say_fact": "Die kleinen Pixi-Bücher erscheinen seit 1954 im Carlsen Verlag. Jedes hat vierundzwanzig Seiten."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Halma",
+     "q": "Was bedeutet das griechische Wort „Halma“?",
+     "opts": [
+      "Stern",
+      "Sprung",
+      "Stein",
+      "Ecke"
+     ],
+     "answer": 1,
+     "fact": "Beim Halma überspringen die Figuren einander. Erfunden wurde das Spiel in den 1880er-Jahren in den USA.",
+     "visual": {
+      "type": "emoji",
+      "v": "♟️"
+     },
+     "sources": [
+      "https://www.merriam-webster.com/dictionary/halma",
+      "https://tradgames.org.uk/games/Halma.htm",
+      "https://en.wikipedia.org/wiki/Halma"
+     ],
+     "say_fact": "Beim Halma überspringen die Figuren einander. Erfunden wurde das Spiel in den Achtzehnhundertachtzigerjahren in den USA."
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Barbie",
+     "q": "Wie hieß die deutsche Puppe, die Vorbild für Barbie war?",
+     "opts": [
+      "Lilli",
+      "Heidi",
+      "Gretel",
+      "Susi"
+     ],
+     "answer": 0,
+     "fact": "Die Puppe „Bild-Lilli“ entstand nach einer Zeitungsfigur. Barbie kam 1959 in den USA auf den Markt.",
+     "visual": {
+      "type": "number",
+      "v": 1959,
+      "label": "erste Barbie",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.history.com/articles/barbie-inspiration-bild-lilli",
+      "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_100215634/barbie-das-hat-die-bild-zeitung-mit-der-erfindung-der-puppe-zu-tun.html",
+      "https://www.srf.ch/radio-srf-musikwelle/barbie-wird-60-60-jahre-und-kein-bisschen-gealtert-1"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Mensch ärgere dich nicht",
+     "q": "In welcher Stadt entstand „Mensch ärgere dich nicht“?",
+     "opts": [
+      "Berlin",
+      "Hamburg",
+      "München",
+      "Ravensburg"
+     ],
+     "answer": 2,
+     "fact": "Josef Friedrich Schmidt entwickelte das Spiel um 1907 für seine Kinder. Der große Erfolg kam ab 1914.",
+     "visual": {
+      "type": "number",
+      "v": 1914,
+      "label": "Durchbruch",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://schmidtspiele.de/history.html",
+      "https://www.abendzeitung-muenchen.de/panorama/100-jahre-freude-am-aergern-art-235011",
+      "https://www.goethe.de/ins/it/de/kul/den/24865927.html",
+      "https://st.museum-digital.de/pdf/object/90961.pdf?lang=de",
+      "https://www.vienna.at/mensch-argere-dich-nicht-kultspiel-wird-110-jahre/8531680"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du gewusst?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Schön, dass du da warst",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Gut gemerkt",
+    "sub": "Vieles sitzt noch",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "Sehr gut",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Spielkind",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du gewusst?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: gut gemerkt. Sechzehn bis zwanzig: sehr gut. Und ab einundzwanzig bist du ein echtes Spielkind geblieben.",
+   "Schreib dein Ergebnis in die Kommentare. Und was war dein liebstes Spielzeug?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-23",
+  "by": "drei Rechercheläufe (je Frage mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Lösungen (nur WebSearch/WebFetch); alle 23 Lösungen übereinstimmend",
+  "changed": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12,
+   14,
+   15,
+   17,
+   18,
+   19,
+   20,
+   23
+  ]
+ },
+ "desc_intro": "Spielzeug von früher – weißt du es noch? In diesem Quiz warten 23 Fragen zu Spielzeug, Spielen und Schulzeit von früher: von Murmeln, Jo-Jo und Poesiealbum bis zu Märklin, Playmobil und Bonanzarad. Pro Frage hast du 7 Sekunden Zeit, und zu jeder Antwort gibt es eine kurze Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#Früher"
+ ],
+ "tags": [
+  "Quiz",
+  "Spielzeug von früher",
+  "Kindheit früher",
+  "Weißt du es noch",
+  "Allgemeinwissen Quiz",
+  "Gedächtnistraining",
+  "Quiz deutsch",
+  "Quiz mit Antworten",
+  "Quizfragen",
+  "Nostalgie Quiz",
+  "Quiz für Senioren",
+  "früher"
+ ]
+}
