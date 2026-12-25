@@ -1,0 +1,250 @@
+{
+ "id": "qz_029",
+ "nr": 29,
+ "datum": "2026-12-26",
+ "titel": "Wahr oder falsch? Tiere im Winter – durchschaust du alle 30?",
+ "format": "wahr_falsch",
+ "thema": "Wahr oder falsch – Tiere im Winter (Winterschlaf, Winterfell, Wintergäste)",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Natur",
+   "thema": "Schneehase",
+   "q": "Der Schneehase trägt im Winter ein weißes Fell.",
+   "a": "wahr",
+   "fakt": "Nur die Spitzen der Ohren bleiben schwarz. In Deutschland lebt der Schneehase nur in den Alpen."
+  },
+  {
+   "n": 2,
+   "kat": "Natur",
+   "thema": "Wintergoldhähnchen",
+   "q": "Das Wintergoldhähnchen, Europas kleinster Vogel, wiegt nur fünf bis sechs Gramm.",
+   "a": "wahr",
+   "fakt": "Trotzdem verbringt der Winzling auch den Winter bei uns. In Nadelbäumen sucht er nach kleinen Insekten."
+  },
+  {
+   "n": 3,
+   "kat": "Natur",
+   "thema": "Kohlmeise",
+   "q": "Kohlmeisen fressen im Winter ausschließlich Insekten.",
+   "a": "falsch",
+   "fakt": "Im Winter stellt die Kohlmeise auf Samen und Nüsse um. Am Futterhaus gehört sie zu den häufigsten Gästen."
+  },
+  {
+   "n": 4,
+   "kat": "Natur",
+   "thema": "Murmeltier",
+   "q": "Murmeltiere in den Alpen halten rund ein halbes Jahr Winterschlaf.",
+   "a": "wahr",
+   "fakt": "Die ganze Familie schläft gemeinsam im Bau. Das Herz schlägt dabei nur noch wenige Male pro Minute."
+  },
+  {
+   "n": 5,
+   "kat": "Erdkunde",
+   "thema": "Zugvögel",
+   "q": "Alle Zugvögel aus Deutschland überwintern in Afrika.",
+   "a": "falsch",
+   "fakt": "Viele Zugvögel fliegen nur bis nach West- oder Südeuropa. Man nennt sie Kurzstreckenzieher."
+  },
+  {
+   "n": 6,
+   "kat": "Alltag",
+   "thema": "Vogelfütterung",
+   "q": "Brot ist ein gutes Winterfutter für Gartenvögel.",
+   "a": "falsch",
+   "fakt": "Brot quillt im Vogelmagen auf und enthält zu viel Salz. Besser sind Sonnenblumenkerne und Haferflocken."
+  },
+  {
+   "n": 7,
+   "kat": "Wissenschaft",
+   "thema": "Winterfell",
+   "q": "Den Wechsel zum Winterfell steuert vor allem die Tageslänge.",
+   "a": "wahr",
+   "fakt": "Werden die Tage kürzer, wächst das dichte Fell. Hormone geben das Signal; die Temperatur wirkt nur mit."
+  },
+  {
+   "n": 8,
+   "kat": "Natur",
+   "thema": "Winterruhe",
+   "q": "Im Winterlager kühlt der Braunbär fast bis zum Gefrierpunkt aus.",
+   "a": "falsch",
+   "fakt": "Der Bär kühlt nur um wenige Grad ab. Deshalb spricht man meist von Winterruhe – er wacht leicht auf."
+  },
+  {
+   "n": 9,
+   "kat": "Natur",
+   "thema": "Polarfuchs",
+   "q": "Der Polarfuchs hält Frost von minus 50 Grad aus.",
+   "a": "wahr",
+   "fakt": "Sein Pelz gilt als einer der wärmsten im Tierreich. Sogar die Pfoten sind im Winter rundum dicht behaart."
+  },
+  {
+   "n": 10,
+   "kat": "Sprache",
+   "thema": "Siebenschläfer",
+   "q": "Der Siebenschläfer heißt so, weil er sieben Wochen Winterschlaf hält.",
+   "a": "falsch",
+   "fakt": "Der Siebenschläfer schläft sieben Monate und länger. Mit dem Siebenschläfertag hat das Tier nichts zu tun."
+  },
+  {
+   "n": 11,
+   "kat": "Wissenschaft",
+   "thema": "Zitronenfalter",
+   "q": "Der Zitronenfalter überwintert als fertiger Falter im Freien.",
+   "a": "wahr",
+   "fakt": "Ein körpereigenes Frostschutzmittel schützt ihn bis etwa minus 20 Grad. Er sitzt fast ungeschützt im Efeu, unter Blättern oder im Gras."
+  },
+  {
+   "n": 12,
+   "kat": "Natur",
+   "thema": "Hermelin",
+   "q": "Das Hermelin wird im Winter bis zur Schwanzspitze schneeweiß.",
+   "a": "falsch",
+   "fakt": "Die Schwanzspitze des Hermelins bleibt immer schwarz. Der weiße Winterpelz zierte früher Königsmäntel."
+  },
+  {
+   "n": 13,
+   "kat": "Erdkunde",
+   "thema": "Schneeleopard",
+   "q": "Der Schneeleopard lebt in den Eiswüsten der Arktis.",
+   "a": "falsch",
+   "fakt": "Der Schneeleopard lebt in den Hochgebirgen Zentralasiens. Den buschigen Schwanz legt er beim Ruhen wie einen Schal um sich."
+  },
+  {
+   "n": 14,
+   "kat": "Natur",
+   "thema": "Alpenschneehuhn",
+   "q": "Das Alpenschneehuhn gräbt sich zum Schlafen in den Schnee ein.",
+   "a": "wahr",
+   "fakt": "In der Schneehöhle ist es viel wärmer als draußen. Befiederte Füße tragen das Huhn wie Schneeschuhe."
+  },
+  {
+   "n": 15,
+   "kat": "Erdkunde",
+   "thema": "Japanmakak",
+   "q": "In Japan wärmen sich wilde Affen im Winter in heißen Quellen.",
+   "a": "wahr",
+   "fakt": "Berühmt sind die Schneeaffen von Jigokudani. Kein anderer Affe lebt so weit im Norden."
+  },
+  {
+   "n": 16,
+   "kat": "Natur",
+   "thema": "Gämse",
+   "q": "Gämsen tragen im Winter ein helleres Fell als im Sommer.",
+   "a": "falsch",
+   "fakt": "Im Winter ist das Fell der Gämse fast schwarz, im Sommer gelbbraun. Dunkles Fell nimmt mehr Sonnenwärme auf."
+  },
+  {
+   "n": 17,
+   "kat": "Natur",
+   "thema": "Kranich",
+   "q": "Kraniche fliegen in Keilform, um Kraft zu sparen.",
+   "a": "wahr",
+   "fakt": "Schräg hinter dem Vordermann fliegt es sich leichter. An der Spitze wechseln sich die Vögel ab."
+  },
+  {
+   "n": 18,
+   "kat": "Geschichte",
+   "thema": "Bernhardiner",
+   "q": "Bernhardiner trugen bei der Bergrettung ein Fässchen Schnaps am Hals.",
+   "a": "falsch",
+   "fakt": "Das Fässchen am Hals ist eine Legende. Die Hunde vom Großen Sankt Bernhard fanden aber wirklich Verirrte im Schnee."
+  },
+  {
+   "n": 19,
+   "kat": "Natur",
+   "thema": "Haselmaus",
+   "q": "Die Haselmaus gehört zu den echten Mäusen.",
+   "a": "falsch",
+   "fakt": "Die Haselmaus ist ein Bilch. Den Winter verschläft sie meist in einem Nest am Boden."
+  },
+  {
+   "n": 20,
+   "kat": "Erdkunde",
+   "thema": "Gans",
+   "q": "Hunderttausende Wildgänse aus der Arktis überwintern in Deutschland.",
+   "a": "wahr",
+   "fakt": "Sie kommen vor allem aus der Tundra Nordrusslands und Sibiriens. Auf Wiesen und Äckern finden sie hier noch Futter."
+  },
+  {
+   "n": 21,
+   "kat": "Natur",
+   "thema": "Steinbock",
+   "q": "Steinböcke senken im Winter ihren Herzschlag, um Energie zu sparen.",
+   "a": "wahr",
+   "fakt": "Ihr Puls sinkt im Winter deutlich. Morgens wärmen sich die Tiere in der Sonne wieder auf."
+  },
+  {
+   "n": 22,
+   "kat": "Natur",
+   "thema": "Schneeeule",
+   "q": "Die Schneeeule jagt nur bei Dunkelheit.",
+   "a": "falsch",
+   "fakt": "Die Schneeeule jagt auch am Tag. In ihrer Heimat, der Arktis, wird es im Sommer wochenlang gar nicht dunkel."
+  },
+  {
+   "n": 23,
+   "kat": "Natur",
+   "thema": "Seidenschwanz",
+   "q": "Der Seidenschwanz kommt nur in manchen Wintern in großen Schwärmen zu uns.",
+   "a": "wahr",
+   "fakt": "Der Vogel brütet in der Taiga. Fehlen dort die Beeren, ziehen ganze Scharen nach Mitteleuropa."
+  },
+  {
+   "n": 24,
+   "kat": "Natur",
+   "thema": "Vielfraß",
+   "q": "Der Vielfraß gehört zur Familie der Bären.",
+   "a": "falsch",
+   "fakt": "Der Vielfraß ist ein großer Marder. Er lebt im hohen Norden von Europa, Asien und Amerika."
+  },
+  {
+   "n": 25,
+   "kat": "Natur",
+   "thema": "Rotkehlchen",
+   "q": "Beim Rotkehlchen singen im Winter auch die Weibchen.",
+   "a": "wahr",
+   "fakt": "Beide verteidigen im Winter ein eigenes Revier. Bei vielen heimischen Singvögeln singt vor allem das Männchen."
+  },
+  {
+   "n": 26,
+   "kat": "Natur",
+   "thema": "Moschusochse",
+   "q": "Moschusochsen stellen sich bei Gefahr im Kreis um ihre Kälber.",
+   "a": "wahr",
+   "fakt": "So schützen sie den Nachwuchs vor Wölfen. Gegen die Kälte hilft eine feine Unterwolle unter dem langen Fell."
+  },
+  {
+   "n": 27,
+   "kat": "Natur",
+   "thema": "Feldhase",
+   "q": "Der Feldhase verbringt den Winter in einem unterirdischen Bau.",
+   "a": "falsch",
+   "fakt": "Der Feldhase ruht in einer flachen Mulde, der Sasse. Bei Schneefall lässt er sich dort einfach einschneien."
+  },
+  {
+   "n": 28,
+   "kat": "Natur",
+   "thema": "Hamster",
+   "q": "Der Feldhamster wacht im Winterschlaf immer wieder auf, um zu fressen.",
+   "a": "wahr",
+   "fakt": "Dafür hamstert er in Sommer und Herbst Körner in seinen Bau. In Deutschland ist er vom Aussterben bedroht."
+  },
+  {
+   "n": 29,
+   "kat": "Sport",
+   "thema": "Schlittenhund",
+   "q": "Das berühmte Schlittenhunderennen Iditarod führt durch Grönland.",
+   "a": "falsch",
+   "fakt": "Das Iditarod führt durch Alaska und endet in Nome. Die Strecke ist rund 1.600 Kilometer lang."
+  },
+  {
+   "n": 30,
+   "kat": "Natur",
+   "thema": "Elch",
+   "q": "Elchen macht Sommerhitze mehr zu schaffen als strenger Frost.",
+   "a": "wahr",
+   "fakt": "Elche sind für Kälte gebaut. Schon an milden Tagen kann ihnen zu warm werden – dann suchen sie Schatten und Wasser."
+  }
+ ]
+}

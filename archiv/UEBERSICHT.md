@@ -1,12 +1,47 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**28 Folgen, 695 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**29 Folgen, 725 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (12 Folgen, 297 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (13 Folgen, 327 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 29 · 2026-12-26 · Wahr oder falsch? Tiere im Winter – durchschaust du alle 30?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Schneehase | Der Schneehase trägt im Winter ein weißes Fell. | wahr |
+| 2 | Wintergoldhähnchen | Das Wintergoldhähnchen, Europas kleinster Vogel, wiegt nur fünf bis sechs Gramm. | wahr |
+| 3 | Kohlmeise | Kohlmeisen fressen im Winter ausschließlich Insekten. | falsch |
+| 4 | Murmeltier | Murmeltiere in den Alpen halten rund ein halbes Jahr Winterschlaf. | wahr |
+| 5 | Zugvögel | Alle Zugvögel aus Deutschland überwintern in Afrika. | falsch |
+| 6 | Vogelfütterung | Brot ist ein gutes Winterfutter für Gartenvögel. | falsch |
+| 7 | Winterfell | Den Wechsel zum Winterfell steuert vor allem die Tageslänge. | wahr |
+| 8 | Winterruhe | Im Winterlager kühlt der Braunbär fast bis zum Gefrierpunkt aus. | falsch |
+| 9 | Polarfuchs | Der Polarfuchs hält Frost von minus 50 Grad aus. | wahr |
+| 10 | Siebenschläfer | Der Siebenschläfer heißt so, weil er sieben Wochen Winterschlaf hält. | falsch |
+| 11 | Zitronenfalter | Der Zitronenfalter überwintert als fertiger Falter im Freien. | wahr |
+| 12 | Hermelin | Das Hermelin wird im Winter bis zur Schwanzspitze schneeweiß. | falsch |
+| 13 | Schneeleopard | Der Schneeleopard lebt in den Eiswüsten der Arktis. | falsch |
+| 14 | Alpenschneehuhn | Das Alpenschneehuhn gräbt sich zum Schlafen in den Schnee ein. | wahr |
+| 15 | Japanmakak | In Japan wärmen sich wilde Affen im Winter in heißen Quellen. | wahr |
+| 16 | Gämse | Gämsen tragen im Winter ein helleres Fell als im Sommer. | falsch |
+| 17 | Kranich | Kraniche fliegen in Keilform, um Kraft zu sparen. | wahr |
+| 18 | Bernhardiner | Bernhardiner trugen bei der Bergrettung ein Fässchen Schnaps am Hals. | falsch |
+| 19 | Haselmaus | Die Haselmaus gehört zu den echten Mäusen. | falsch |
+| 20 | Gans | Hunderttausende Wildgänse aus der Arktis überwintern in Deutschland. | wahr |
+| 21 | Steinbock | Steinböcke senken im Winter ihren Herzschlag, um Energie zu sparen. | wahr |
+| 22 | Schneeeule | Die Schneeeule jagt nur bei Dunkelheit. | falsch |
+| 23 | Seidenschwanz | Der Seidenschwanz kommt nur in manchen Wintern in großen Schwärmen zu uns. | wahr |
+| 24 | Vielfraß | Der Vielfraß gehört zur Familie der Bären. | falsch |
+| 25 | Rotkehlchen | Beim Rotkehlchen singen im Winter auch die Weibchen. | wahr |
+| 26 | Moschusochse | Moschusochsen stellen sich bei Gefahr im Kreis um ihre Kälber. | wahr |
+| 27 | Feldhase | Der Feldhase verbringt den Winter in einem unterirdischen Bau. | falsch |
+| 28 | Hamster | Der Feldhamster wacht im Winterschlaf immer wieder auf, um zu fressen. | wahr |
+| 29 | Schlittenhund | Das berühmte Schlittenhunderennen Iditarod führt durch Grönland. | falsch |
+| 30 | Elch | Elchen macht Sommerhitze mehr zu schaffen als strenger Frost. | wahr |
 
 ## Folge 28 · 2026-12-24 · Spielzeug von früher: Weißt du es noch? 23 Fragen
 
@@ -336,32 +371,4 @@ Die neuesten 12 Folgen:
 | 21 | Westfälischer Friede | In welchen Städten wurde 1648 der Westfälische Friede geschlossen? | Münster und Osnabrück |
 | 22 | Maria Theresia | Wie viele Kinder brachte Maria Theresia zur Welt? | 16 |
 | 23 | Französische Revolution | Welches Ereignis vom 14. Juli 1789 gilt als symbolischer Beginn der Französischen Revolution? | Sturm auf die Bastille |
-
-## Folge 17 · 2026-12-01 · Reise-Quiz: 23 Fragen von Mallorca bis Galapagos
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Themse | Durch welche Hauptstadt fließt die Themse? | London |
-| 2 | Flagge Kanadas | Welches Blatt zeigt die Flagge Kanadas? | Ahornblatt |
-| 3 | Mallorca | Zu welcher Inselgruppe gehört Mallorca? | Balearen |
-| 4 | Flagge der Schweiz | Welche Form hat die Nationalflagge der Schweiz? | Quadratisch |
-| 5 | Ärmelkanal | Welche Länder verbindet der Eurotunnel unter dem Ärmelkanal? | Frankreich und England |
-| 6 | Helgoland | Welche Insel gilt als Deutschlands einzige Hochseeinsel? | Helgoland |
-| 7 | Europaflagge | Wie viele Sterne zeigt die Europaflagge? | Zwölf |
-| 8 | Fuji | Wie heißt der höchste Berg Japans? | Fuji |
-| 9 | Indien | Welches Land hat seit 2023 die meisten Einwohner der Erde? | Indien |
-| 10 | Kilimandscharo | In welchem Land steht der Kilimandscharo? | Tansania |
-| 11 | Grand Canyon | Welcher Fluss hat den Grand Canyon gegraben? | Colorado |
-| 12 | Russland | Wie viele Zeitzonen hat Russland? | Elf |
-| 13 | Belgien | Welche Sprache ist neben Niederländisch und Französisch Amtssprache in Belgien? | Deutsch |
-| 14 | Neuseeland | Aus wie vielen Hauptinseln besteht Neuseeland? | Zwei |
-| 15 | Nordkap | In welchem Land liegt das Nordkap? | Norwegen |
-| 16 | Złoty | In welchem Land bezahlt man mit dem Złoty? | Polen |
-| 17 | Galapagosinseln | Zu welchem Land gehören die Galapagosinseln? | Ecuador |
-| 18 | Union Jack | Welcher Landesteil ist auf der britischen Flagge, dem Union Jack, nicht vertreten? | Wales |
-| 19 | Andorra | Wer ist neben dem Bischof von Urgell Staatsoberhaupt von Andorra? | Der Präsident Frankreichs |
-| 20 | Victoriafälle | An welchem Fluss liegen die Victoriafälle? | Sambesi |
-| 21 | Atacama | In welchem Land liegt der größte Teil der Atacama-Wüste? | Chile |
-| 22 | Marianengraben | Wie tief ist die tiefste bekannte Stelle der Ozeane ungefähr? | Rund 11.000 Meter |
-| 23 | Euphrat und Tigris | Wie heißt das historische „Zweistromland“ zwischen Euphrat und Tigris? | Mesopotamien |
 

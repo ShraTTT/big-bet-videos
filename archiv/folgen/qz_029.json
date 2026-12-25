@@ -1,0 +1,685 @@
+{
+ "id": "qz_029",
+ "format": "wahr_falsch",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Wahr oder falsch? Tiere im Winter – durchschaust du alle 30?",
+ "theme": "Wahr oder falsch – Tiere im Winter (Winterschlaf, Winterfell, Wintergäste)",
+ "think_seconds": 5,
+ "shorts": {
+  "kopf": "Wahr oder falsch?",
+  "fragen": [
+   [
+    18,
+    1,
+    15,
+    13,
+    30
+   ],
+   [
+    6,
+    4,
+    10,
+    20,
+    22
+   ],
+   [
+    5,
+    3,
+    12,
+    14,
+    26
+   ]
+  ],
+  "hook": [
+   "Wahr oder falsch? Fünf Behauptungen über Tiere im Winter.",
+   "Stimmt das? Tiere im Winter im Schnelltest.",
+   "Wie gut kennst du die Tiere im Winter?"
+  ],
+  "titel": [
+   "Wahr oder falsch? 5 Behauptungen über Tiere im Winter",
+   "Tiere im Winter im Schnelltest: Stimmt das wirklich?",
+   "Winterschlaf oder nicht? Wahr oder falsch – 5 Behauptungen"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wahr oder <em>falsch</em>?",
+  "headline": "Wahr oder falsch?",
+  "sub": "Quiz um Fünf · Wochenend-Spezial",
+  "bullets": [
+   {
+    "ic": "❄️",
+    "t": "30 Behauptungen",
+    "s": "über Tiere im Winter – in 3 Runden"
+   },
+   {
+    "ic": "⏱️",
+    "t": "5 Sekunden",
+    "s": "pro Behauptung – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Auflösung",
+    "s": "und Erklärung zu jeder Behauptung"
+   }
+  ],
+  "say": [
+   "Wahr oder falsch?",
+   "Dreißig Behauptungen über Tiere im Winter, fünf Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Zehn sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es kniffliger.",
+   "questions": [
+    {
+     "cat": "Natur",
+     "thema": "Schneehase",
+     "q": "Der Schneehase trägt im Winter ein weißes Fell.",
+     "answer": true,
+     "fact": "Nur die Spitzen der Ohren bleiben schwarz. In Deutschland lebt der Schneehase nur in den Alpen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐇"
+     },
+     "sources": [
+      "https://www.berchtesgaden.de/nationalpark/tiere/der-alpenschneehase",
+      "https://www.rote-liste-zentrum.de/detail/pdf/53940",
+      "https://www.vetmeduni.ac.at/fileadmin/v/fiwi/Publikationen/Populaerwissenschaftliche/Valencak_Schneehasen_Weidwerk_2_2006.pdf"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Wintergoldhähnchen",
+     "q": "Das Wintergoldhähnchen, Europas kleinster Vogel, wiegt nur fünf bis sechs Gramm.",
+     "answer": true,
+     "fact": "Trotzdem verbringt der Winzling auch den Winter bei uns. In Nadelbäumen sucht er nach kleinen Insekten.",
+     "visual": {
+      "type": "number",
+      "v": 5,
+      "label": "bis 6 Gramm"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wintergoldhaehnchen",
+      "https://formulare.birdlife.at/page/wintergoldhaehnchen",
+      "https://www.leinetal24.de/leben/wohnen/wintergoldhaehnchen-vogel-voegel-groesse-europa-zaunfink-kolibri-zentimeter-federkleid-amerika-zr-92104355.html"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Kohlmeise",
+     "q": "Kohlmeisen fressen im Winter ausschließlich Insekten.",
+     "answer": false,
+     "fact": "Im Winter stellt die Kohlmeise auf Samen und Nüsse um. Am Futterhaus gehört sie zu den häufigsten Gästen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐦"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kohlmeise",
+      "https://www.tagesspiegel.de/gesundheit/warum-halt-es-die-meise-auch-im-winter-hier-aus-1193266.html",
+      "https://www.oekotest.de/freizeit-technik/Stunde-der-Wintervoegel-Haussperling-am-haeufigsten-gesichtet_12393_1.html"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Murmeltier",
+     "q": "Murmeltiere in den Alpen halten rund ein halbes Jahr Winterschlaf.",
+     "answer": true,
+     "fact": "Die ganze Familie schläft gemeinsam im Bau. Das Herz schlägt dabei nur noch wenige Male pro Minute.",
+     "visual": {
+      "type": "number",
+      "v": 6,
+      "label": "Monate etwa"
+     },
+     "sources": [
+      "https://www.berchtesgaden.de/nationalpark/tiere/mankei-das-alpenmurmeltier",
+      "https://www.zobodat.at/pdf/STAPFIA_0063_0043-0056.pdf",
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/wissen-ueber-saeugetiere/wie-tiere-den-winter-ueberstehen",
+      "https://nationalpark.ch/wp-content/uploads/2023/10/Murmeltiere_Fredy_Frey.pdf"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Zugvögel",
+     "q": "Alle Zugvögel aus Deutschland überwintern in Afrika.",
+     "answer": false,
+     "fact": "Viele Zugvögel fliegen nur bis nach West- oder Südeuropa. Man nennt sie Kurzstreckenzieher.",
+     "visual": {
+      "type": "map",
+      "id": "724",
+      "zoom": 2.0
+     },
+     "sources": [
+      "https://www.nabu.de/imperia/md/content/nabude/birdwatch/nabu-infopapier_vogelzug_final.pdf",
+      "https://www.mpg.de/14532205/zugvoegel-verschwinden"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Vogelfütterung",
+     "q": "Brot ist ein gutes Winterfutter für Gartenvögel.",
+     "answer": false,
+     "fact": "Brot quillt im Vogelmagen auf und enthält zu viel Salz. Besser sind Sonnenblumenkerne und Haferflocken.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍞"
+     },
+     "sources": [
+      "https://www.nabu.de/winterfuetterung",
+      "https://www.lbv.de/files/user_upload/Dokumente/Positionen%20und%20Politika/Vogelfuetterung/Positionspapier-Vogelfuetterung-LBV.pdf",
+      "https://www.zdfheute.de/ratgeber/voegel-fuettern-winter-fettfutter-100.html"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Winterfell",
+     "q": "Den Wechsel zum Winterfell steuert vor allem die Tageslänge.",
+     "answer": true,
+     "fact": "Werden die Tage kürzer, wächst das dichte Fell. Hormone geben das Signal; die Temperatur wirkt nur mit.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌗"
+     },
+     "sources": [
+      "https://par.nsf.gov/servlets/purl/10100891",
+      "https://www.zobodat.at/pdf/nat-land_2020_4_0014-0017.pdf",
+      "https://www.techno-science.net/de/nachrichten/warum-wechseln-tiere-im-herbst-ihr-fell-N25856.html"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Winterruhe",
+     "q": "Im Winterlager kühlt der Braunbär fast bis zum Gefrierpunkt aus.",
+     "answer": false,
+     "fact": "Der Bär kühlt nur um wenige Grad ab. Deshalb spricht man meist von Winterruhe – er wacht leicht auf.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐻"
+     },
+     "sources": [
+      "https://www.pharmazeutische-zeitung.de/ein-metabolischer-magier/",
+      "https://web.de/magazine/wissen/tiere/unterschiede-winterruhe-winterstarre-winterschlaf-41700138",
+      "https://www.popsci.com/environment/do-bears-hibernate/",
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/wissen-ueber-saeugetiere/wie-tiere-den-winter-ueberstehen"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Polarfuchs",
+     "q": "Der Polarfuchs hält Frost von minus 50 Grad aus.",
+     "answer": true,
+     "fact": "Sein Pelz gilt als einer der wärmsten im Tierreich. Sogar die Pfoten sind im Winter rundum dicht behaart.",
+     "visual": {
+      "type": "number",
+      "v": 50,
+      "label": "Grad Frost"
+     },
+     "sources": [
+      "https://www.wissenschaft.de/bildervideos/bild-der-woche/der-polarfuchs-ein-arktischer-ueberlebenskuenstler/",
+      "https://t-online.de/leben/familie/id_70563350/polarfuchs-ueberleben-in-der-arktis.html",
+      "https://www.ifaw.org/animals/arctic-foxes"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Siebenschläfer",
+     "q": "Der Siebenschläfer heißt so, weil er sieben Wochen Winterschlaf hält.",
+     "answer": false,
+     "fact": "Der Siebenschläfer schläft sieben Monate und länger. Mit dem Siebenschläfertag hat das Tier nichts zu tun.",
+     "visual": {
+      "type": "number",
+      "v": 7,
+      "label": "Monate"
+     },
+     "sources": [
+      "https://www.spektrum.de/kolumne/eulbergs-toenende-tierwelt-der-siebenschlaefer/2228692",
+      "https://www.t-online.de/leben/familie/freizeit/id_73839882/siebenschlaefer-daher-hat-das-tier-seinen-namen.html",
+      "https://www.planet-wissen.de/gesellschaft/landwirtschaft/geschichte_der_landwirtschaft/pwiedersiebenschlaefer100.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Jetzt wird's kniffliger",
+   "level": 2,
+   "say": "Runde zwei. Jetzt wird es kniffliger.",
+   "score_say": "Zwei Runden sind geschafft. Zwanzig Punkte waren bisher möglich. Jetzt kommt die Runde für Kenner.",
+   "score_text": "Runde 2 geschafft!",
+   "score_sub": "Zum Schluss: die Runde für Kenner.",
+   "questions": [
+    {
+     "cat": "Wissenschaft",
+     "thema": "Zitronenfalter",
+     "q": "Der Zitronenfalter überwintert als fertiger Falter im Freien.",
+     "answer": true,
+     "fact": "Ein körpereigenes Frostschutzmittel schützt ihn bis etwa minus 20 Grad. Er sitzt fast ungeschützt im Efeu, unter Blättern oder im Gras.",
+     "visual": {
+      "type": "number",
+      "v": 20,
+      "label": "Grad Frost"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+      "https://www.waldwissen.net/de/lebensraum-wald/tiere-im-wald/insekten-wirbellose/zitronenfalter",
+      "https://www.tuev-nord.de/explore/de/wissen/wie-ueberwintern-insekten/"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Hermelin",
+     "q": "Das Hermelin wird im Winter bis zur Schwanzspitze schneeweiß.",
+     "answer": false,
+     "fact": "Die Schwanzspitze des Hermelins bleibt immer schwarz. Der weiße Winterpelz zierte früher Königsmäntel.",
+     "visual": {
+      "type": "emoji",
+      "v": "👑"
+     },
+     "sources": [
+      "https://www.waldwissen.net/de/lebensraum-wald/tiere-im-wald/saeugetiere/das-hermelin-im-kanton-luzern",
+      "https://www.natur-in-nrw.de/HTML/Tiere/Saeugetiere/TM-29.html",
+      "https://naturblick.museumfuernaturkunde.berlin/species/portrait/509?lang=en"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Schneeleopard",
+     "q": "Der Schneeleopard lebt in den Eiswüsten der Arktis.",
+     "answer": false,
+     "fact": "Der Schneeleopard lebt in den Hochgebirgen Zentralasiens. Den buschigen Schwanz legt er beim Ruhen wie einen Schal um sich.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐆"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/schneeleopard/artensteckbrief-schneeleopard",
+      "https://wwf.at/referat/referat-der-schneeleopard/teampanda_wissen_schneeleopard"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Alpenschneehuhn",
+     "q": "Das Alpenschneehuhn gräbt sich zum Schlafen in den Schnee ein.",
+     "answer": true,
+     "fact": "In der Schneehöhle ist es viel wärmer als draußen. Befiederte Füße tragen das Huhn wie Schneeschuhe.",
+     "visual": {
+      "type": "emoji",
+      "v": "❄️"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/alpenschneehuhn",
+      "https://www.lfu.bayern.de/natur/artenhilfsprogramme_voegel/raufusshuehner/index.htm",
+      "https://nationalpark-gesaeuse.at/wp-content/uploads//FB17-Schneehuhn.pdf"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Japanmakak",
+     "q": "In Japan wärmen sich wilde Affen im Winter in heißen Quellen.",
+     "answer": true,
+     "fact": "Berühmt sind die Schneeaffen von Jigokudani. Kein anderer Affe lebt so weit im Norden.",
+     "visual": {
+      "type": "flag",
+      "code": "jp"
+     },
+     "sources": [
+      "https://www.nationalgeographic.com/photography/article/snow-macaque-monkeys?beta=true",
+      "https://www.pairidaiza.eu/de/die-welten/the-islands-of-the-rising-sun/der-japanmakak/",
+      "https://www.travelbook.de/natur/tiere/in-diesem-park-baden-affen-taeglich-in-heissen-quellen"
+     ],
+     "say_fact": "Berühmt sind die Schneeaffen von Dschigokudani. Kein anderer Affe lebt so weit im Norden."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Gämse",
+     "q": "Gämsen tragen im Winter ein helleres Fell als im Sommer.",
+     "answer": false,
+     "fact": "Im Winter ist das Fell der Gämse fast schwarz, im Sommer gelbbraun. Dunkles Fell nimmt mehr Sonnenwärme auf.",
+     "visual": {
+      "type": "emoji",
+      "v": "⛰️"
+     },
+     "sources": [
+      "https://nationalpark.ch/wp-content/uploads/2023/10/Focus_Gaemse.pdf",
+      "https://www.parcs.ch/mmds/pdf_public/3143_campell_wildtiere_allegra_2009.pdf",
+      "https://www.berchtesgaden.de/nationalpark/tiere/gams-die-gaemse"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Kranich",
+     "q": "Kraniche fliegen in Keilform, um Kraft zu sparen.",
+     "answer": true,
+     "fact": "Schräg hinter dem Vordermann fliegt es sich leichter. An der Spitze wechseln sich die Vögel ab.",
+     "visual": {
+      "type": "emoji",
+      "v": "✈️"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelwissen-und-verhalten/tipps-zum-erkennen-von-kranichen",
+      "https://www.planet-wissen.de/natur/voegel/zugvoegel/pwiekeilformation100.html",
+      "https://www.t-online.de/leben/familie/id_66231774/flugformation-warum-brauchen-zugvoegel-die-ordnung-.html"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Bernhardiner",
+     "q": "Bernhardiner trugen bei der Bergrettung ein Fässchen Schnaps am Hals.",
+     "answer": false,
+     "fact": "Das Fässchen am Hals ist eine Legende. Die Hunde vom Großen Sankt Bernhard fanden aber wirklich Verirrte im Schnee.",
+     "visual": {
+      "type": "flag",
+      "code": "ch"
+     },
+     "sources": [
+      "https://www.nmbe.ch/sites/default/files/2021-12/Barry_Broschuere_14_D.pdf",
+      "https://www.srf.ch/news/bern-freiburg-wallis-museum-entzaubert-beruehmten-barry-und-pflegt-die-legende-weiter",
+      "https://www.fondation-barry.ch/files/dossier_presse_10ppA4_DE.pdf"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Haselmaus",
+     "q": "Die Haselmaus gehört zu den echten Mäusen.",
+     "answer": false,
+     "fact": "Die Haselmaus ist ein Bilch. Den Winter verschläft sie meist in einem Nest am Boden.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌰"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/kleiner-bilch-ganz-gross",
+      "https://www.bundesforste.at/fileadmin/wienerwald/PDF-DATEIEN/Projekte/Blick_ins_Dickicht/Leitfaden_Haselmaus.pdf",
+      "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/umweltbildung/steckbrief-haselmaus"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Gans",
+     "q": "Hunderttausende Wildgänse aus der Arktis überwintern in Deutschland.",
+     "answer": true,
+     "fact": "Sie kommen vor allem aus der Tundra Nordrusslands und Sibiriens. Auf Wiesen und Äckern finden sie hier noch Futter.",
+     "visual": {
+      "type": "map",
+      "id": "276",
+      "zoom": 2.2
+     },
+     "sources": [
+      "https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Naturschutz/bestand_wasservoegel_lage_natur_2020_bf.pdf",
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/tundrasaatgans",
+      "https://www.nabu.de/natur-erleben/naturtipps/wintergaeste-aus-dem-hohen-norden"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Kenner",
+   "level": 3,
+   "say": "Runde drei. Für Kenner.",
+   "questions": [
+    {
+     "cat": "Natur",
+     "thema": "Steinbock",
+     "q": "Steinböcke senken im Winter ihren Herzschlag, um Energie zu sparen.",
+     "answer": true,
+     "fact": "Ihr Puls sinkt im Winter deutlich. Morgens wärmen sich die Tiere in der Sonne wieder auf.",
+     "visual": {
+      "type": "emoji",
+      "v": "💓"
+     },
+     "sources": [
+      "https://sciencedaily.com/releases/2011/02/110201083936.htm",
+      "https://digitalcollection.zhaw.ch/handle/11475/15470?mode=full",
+      "https://idw-online.de/en/pdfnews688488"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Schneeeule",
+     "q": "Die Schneeeule jagt nur bei Dunkelheit.",
+     "answer": false,
+     "fact": "Die Schneeeule jagt auch am Tag. In ihrer Heimat, der Arktis, wird es im Sommer wochenlang gar nicht dunkel.",
+     "visual": {
+      "type": "emoji",
+      "v": "🦉"
+     },
+     "sources": [
+      "https://thecanadianencyclopedia.ca/index.php/en/article/snowy-owl",
+      "https://dnr.wisconsin.gov/topic/WildlifeHabitat/SnowyOwls",
+      "https://www.outdoor-magazin.com/wandertipps/schneeeule-alles-ueber-hedwigs-artgenossen/"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Seidenschwanz",
+     "q": "Der Seidenschwanz kommt nur in manchen Wintern in großen Schwärmen zu uns.",
+     "answer": true,
+     "fact": "Der Vogel brütet in der Taiga. Fehlen dort die Beeren, ziehen ganze Scharen nach Mitteleuropa.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍒"
+     },
+     "sources": [
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/seidenschwanz",
+      "https://www.zobodat.at/pdf/VOSCHOE_051_0006-0007.pdf",
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelwissen-und-verhalten/was-seidenschwaenze-und-andere-invasionsvoegel-zu-uns-fuehrt"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Vielfraß",
+     "q": "Der Vielfraß gehört zur Familie der Bären.",
+     "answer": false,
+     "fact": "Der Vielfraß ist ein großer Marder. Er lebt im hohen Norden von Europa, Asien und Amerika.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐾"
+     },
+     "sources": [
+      "https://www.spektrum.de/lexikon/biologie-kompakt/vielfrass/12520",
+      "https://snl.no/jerv",
+      "https://www.wissen.de/lexikon/vielfrass"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Rotkehlchen",
+     "q": "Beim Rotkehlchen singen im Winter auch die Weibchen.",
+     "answer": true,
+     "fact": "Beide verteidigen im Winter ein eigenes Revier. Bei vielen heimischen Singvögeln singt vor allem das Männchen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎶"
+     },
+     "sources": [
+      "https://camargue.unibas.ch/fileadmin/user_upload/camargue/Amrhein_2022_Ornis_Vogelgesang_ausserhalb_Brutzeit.pdf",
+      "https://www.spektrum.de/kolumne/eulbergs-toenende-tierwelt-das-rotkehlchen/2228698",
+      "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rotkehlchen"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Moschusochse",
+     "q": "Moschusochsen stellen sich bei Gefahr im Kreis um ihre Kälber.",
+     "answer": true,
+     "fact": "So schützen sie den Nachwuchs vor Wölfen. Gegen die Kälte hilft eine feine Unterwolle unter dem langen Fell.",
+     "visual": {
+      "type": "emoji",
+      "v": "🛡️"
+     },
+     "sources": [
+      "https://www.nps.gov/gaar/learn/nature/muskox-circle-defense.htm",
+      "https://adfg.alaska.gov/static/education/wns/muskox.pdf",
+      "https://www.uaf.edu/lars/qiviut.php"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Feldhase",
+     "q": "Der Feldhase verbringt den Winter in einem unterirdischen Bau.",
+     "answer": false,
+     "fact": "Der Feldhase ruht in einer flachen Mulde, der Sasse. Bei Schneefall lässt er sich dort einfach einschneien.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐰"
+     },
+     "sources": [
+      "https://www.berlin.de/ba-lichtenberg/auf-einen-blick/freizeit/gruen/wildtiere/artikel.1304998.php",
+      "https://jagd-bayern.de/download/231/dezember/20275/feldhase-zusatzinformationen.pdf",
+      "https://www.schleswig-holstein.dvl.org/fileadmin/user_upload/Feldhase.pdf"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Hamster",
+     "q": "Der Feldhamster wacht im Winterschlaf immer wieder auf, um zu fressen.",
+     "answer": true,
+     "fact": "Dafür hamstert er in Sommer und Herbst Körner in seinen Bau. In Deutschland ist er vom Aussterben bedroht.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐹"
+     },
+     "sources": [
+      "https://www.nabu.de/tiere-und-pflanzen/saeugetiere/nager/29537.html",
+      "https://hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Saeugetiere/Steckbriefe/Artensteckbrief_2023_Feldhamster_Cricetus_cricetus.pdf",
+      "https://www.rote-liste-zentrum.de/detail/pdf/53954"
+     ]
+    },
+    {
+     "cat": "Sport",
+     "thema": "Schlittenhund",
+     "q": "Das berühmte Schlittenhunderennen Iditarod führt durch Grönland.",
+     "answer": false,
+     "fact": "Das Iditarod führt durch Alaska und endet in Nome. Die Strecke ist rund 1.600 Kilometer lang.",
+     "visual": {
+      "type": "number",
+      "v": 1600,
+      "label": "Kilometer"
+     },
+     "sources": [
+      "https://iditarod.com/race-map/",
+      "https://www.travelalaska.com/node/36226",
+      "https://www.ksl.com/article/sports/racing/the-worlds-most-famous-sled-dog-race-is-longer-than-ever-heres-a-look-at-iditarod-by-the-numbers/51265108"
+     ],
+     "say_q": "Das berühmte Schlittenhunderennen Eidittarodd führt durch Grönland.",
+     "say_fact": "Das Eidittarodd führt durch Alaska und endet in Nohm. Die Strecke ist rund 1600 Kilometer lang."
+    },
+    {
+     "cat": "Natur",
+     "thema": "Elch",
+     "q": "Elchen macht Sommerhitze mehr zu schaffen als strenger Frost.",
+     "answer": true,
+     "fact": "Elche sind für Kälte gebaut. Schon an milden Tagen kann ihnen zu warm werden – dann suchen sie Schatten und Wasser.",
+     "visual": {
+      "type": "emoji",
+      "v": "☀️"
+     },
+     "sources": [
+      "https://link.springer.com/10.1186/s40462-020-00223-9",
+      "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Artenschutz/WWF-Hintergrundpapier-Elch.pdf",
+      "https://www.d.umn.edu/biology/documents/Moen1.pdf",
+      "https://www.deutschewildtierstiftung.de/media/pages/presse/9c773e0e39-1760002013/09102025_ruckkehr-des-elchs.pdf"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du durchschaut?",
+  "tiers": [
+   {
+    "range": "0–15",
+    "label": "Gut geraten",
+    "sub": "Auch Glück zählt",
+    "ic": "🎲"
+   },
+   {
+    "range": "16–21",
+    "label": "Gutes Gespür",
+    "sub": "Vieles gewusst",
+    "ic": "👍"
+   },
+   {
+    "range": "22–26",
+    "label": "Tierkenner",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "27–30",
+    "label": "Durchblicker",
+    "sub": "Dir macht keiner was vor",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreißig Behauptungen über Tiere im Winter. Wie viele hast du durchschaut?",
+   "Null bis fünfzehn: gut geraten. Sechzehn bis einundzwanzig: gutes Gespür. Zweiundzwanzig bis sechsundzwanzig: Tierkenner. Und ab siebenundzwanzig bist du ein echter Durchblicker.",
+   "Schreib dein Ergebnis in die Kommentare. Und verrate uns: Welche Tiere besuchen dich im Winter im Garten oder auf dem Balkon?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-25",
+  "by": "drei Rechercheläufe (je Behauptung mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Auflösungen (nur WebSearch/WebFetch); alle 30 Auflösungen übereinstimmend",
+  "changed": [
+   "B2",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9",
+   "B10",
+   "B11",
+   "B13",
+   "B17",
+   "B19",
+   "B20",
+   "B21",
+   "B24",
+   "B25",
+   "B28",
+   "B29",
+   "B30"
+  ]
+ },
+ "desc_intro": "Wahr oder falsch? In diesem Quiz warten 30 Behauptungen über Tiere im Winter auf dich: Winterschlaf, Winterfell, Zugvögel und Wintergäste am Futterhaus. Du hast jeweils fünf Sekunden – dann folgt die Auflösung mit einer kurzen Erklärung. Allgemeinwissen zum Mitraten für die ganze Familie.",
+ "hashtags": [
+  "#WahrOderFalsch",
+  "#Quiz",
+  "#Tiere"
+ ],
+ "tags": [
+  "Wahr oder falsch",
+  "Wahr oder falsch Quiz",
+  "Tierquiz",
+  "Tiere im Winter",
+  "Quiz Tiere",
+  "Allgemeinwissen Quiz",
+  "Quiz deutsch",
+  "Gedächtnistraining",
+  "Wissensquiz",
+  "Fakt oder Mythos",
+  "Winterschlaf",
+  "Gehirnjogging"
+ ]
+}
