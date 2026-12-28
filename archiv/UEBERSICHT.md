@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**29 Folgen, 725 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**30 Folgen, 748 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (13 Folgen, 327 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (14 Folgen, 350 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 30 · 2026-12-29 · Deutschland-Quiz: Kennst du diese 23 Städte und Regionen?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Isar | An welchem Fluss liegt München? | Isar |
+| 2 | Berlin (Bundesland) | Welches Tier zeigt das Wappen von Berlin? | Bär |
+| 3 | Stuttgart | In welcher Stadt haben Mercedes-Benz und Porsche ihren Sitz? | Stuttgart |
+| 4 | Holstentor | In welcher Stadt steht das Holstentor? | Lübeck |
+| 5 | Kiel | Welche Stadt lädt jedes Jahr im Juni zu einer berühmten Segelwoche ein? | Kiel |
+| 6 | Ostfriesland | Wie viele bewohnte Ostfriesische Inseln gibt es? | Sieben |
+| 7 | Nordrhein-Westfalen | Welche Stadt ist die Hauptstadt von Nordrhein-Westfalen? | Düsseldorf |
+| 8 | Lüneburger Heide | Wann blüht die Lüneburger Heide? | Im August und September |
+| 9 | Potsdam | In welcher Stadt liegt das Filmstudio Babelsberg? | Potsdam |
+| 10 | Watzmann | Welcher Berg erhebt sich über Berchtesgaden und dem Königssee? | Watzmann |
+| 11 | Sylt | Welcher Ort auf Sylt ist die nördlichste Gemeinde Deutschlands? | List |
+| 12 | Walpurgisnacht | In welchem Gebirge wird die Walpurgisnacht besonders groß gefeiert? | Harz |
+| 13 | Wiesbaden | Welche Stadt ist die Hauptstadt von Hessen? | Wiesbaden |
+| 14 | Chiemsee | Welcher See wird auch „Bayerisches Meer“ genannt? | Chiemsee |
+| 15 | Neckar | An welchem Fluss liegt die Universitätsstadt Tübingen? | Neckar |
+| 16 | Allgäu | Wie heißt im Allgäu das Fest, wenn das Vieh im Herbst von der Alpe kommt? | Viehscheid |
+| 17 | Rostock | Zu welcher Stadt gehört das Seebad Warnemünde? | Rostock |
+| 18 | Freistaat | Wie viele Bundesländer nennen sich „Freistaat“? | Drei |
+| 19 | Meißen | Aus welcher Stadt kommt das Porzellan mit den gekreuzten Schwertern? | Meißen |
+| 20 | Feldberg | Welcher ist der höchste deutsche Berg außerhalb der Alpen? | Feldberg |
+| 21 | Schwerin | Welche Landeshauptstadt hat die wenigsten Einwohner? | Schwerin |
+| 22 | Bundesrat | Wie viele Stimmen haben die 16 Länder zusammen im Bundesrat? | 69 |
+| 23 | Magdeburg | Nach welcher Stadt sind die Halbkugeln des Otto von Guericke benannt? | Magdeburg |
 
 ## Folge 29 · 2026-12-26 · Wahr oder falsch? Tiere im Winter – durchschaust du alle 30?
 
@@ -343,32 +371,4 @@ Die neuesten 12 Folgen:
 | 21 | Gänsehaut | Was richtet bei Gänsehaut die Körperhaare auf? | Winzige Muskeln |
 | 22 | Schädel | Wie heißen die weichen Lücken zwischen den Schädelknochen eines Babys? | Fontanellen |
 | 23 | Blutgruppen | Wer entdeckte 1901 die Blutgruppen A, B und 0? | Karl Landsteiner |
-
-## Folge 18 · 2026-12-02 · Geschichts-Quiz: 23 Fragen von Kleopatra bis Kolumbus
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Julius Cäsar | Welcher Monat ist nach Julius Cäsar benannt? | Juli |
-| 2 | Kleopatra | Über welches Land herrschte Königin Kleopatra? | Ägypten |
-| 3 | Olympische Spiele der Antike | In welchem Abstand fanden die Olympischen Spiele der Antike statt? | Alle vier Jahre |
-| 4 | Kolosseum | Wofür wurde das Kolosseum vor allem gebaut? | Gladiatorenkämpfe |
-| 5 | Sieben Weltwunder | Welches der sieben Weltwunder der Antike ist bis heute erhalten? | Pyramiden von Gizeh |
-| 6 | Limes | Was war der Limes? | Grenze des Römischen Reichs |
-| 7 | Alexander der Große | Welcher Philosoph war der Lehrer Alexanders des Großen? | Aristoteles |
-| 8 | Troja | Welcher deutsche Forscher grub ab 1871 nach dem antiken Troja? | Heinrich Schliemann |
-| 9 | Friedrich Barbarossa | Was bedeutet der Beiname „Barbarossa“ von Kaiser Friedrich I.? | Rotbart |
-| 10 | Burgen | Wie heißt der Hauptturm einer mittelalterlichen Burg? | Bergfried |
-| 11 | Johanna von Orléans | Für welches Land kämpfte Johanna von Orléans? | Frankreich |
-| 12 | Karl der Große | Welche Stadt war die Lieblingsresidenz Karls des Großen? | Aachen |
-| 13 | Marco Polo | Aus welcher Stadt stammte der Kaufmann Marco Polo? | Venedig |
-| 14 | Dschingis Khan | Welches Reich begründete Dschingis Khan? | Mongolisches Reich |
-| 15 | Magna Carta | In welchem Land wurde 1215 die Magna Carta besiegelt? | England |
-| 16 | Hildegard von Bingen | Welchem Orden gehörte Hildegard von Bingen an? | Benediktiner |
-| 17 | Christoph Kolumbus | Wie hieß das Flaggschiff von Kolumbus auf seiner ersten Reise 1492? | Santa María |
-| 18 | Ferdinand Magellan | Welchen Ozean benannte Ferdinand Magellan? | Pazifik |
-| 19 | Martin Luther | Auf welcher Burg übersetzte Martin Luther das Neue Testament? | Wartburg |
-| 20 | Ludwig XIV. | Mit wie vielen Jahren wurde Ludwig XIV. König von Frankreich? | Mit 4 Jahren |
-| 21 | Westfälischer Friede | In welchen Städten wurde 1648 der Westfälische Friede geschlossen? | Münster und Osnabrück |
-| 22 | Maria Theresia | Wie viele Kinder brachte Maria Theresia zur Welt? | 16 |
-| 23 | Französische Revolution | Welches Ereignis vom 14. Juli 1789 gilt als symbolischer Beginn der Französischen Revolution? | Sturm auf die Bastille |
 

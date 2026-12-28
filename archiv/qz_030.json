@@ -1,0 +1,194 @@
+{
+ "id": "qz_030",
+ "nr": 30,
+ "datum": "2026-12-29",
+ "titel": "Deutschland-Quiz: Kennst du diese 23 Städte und Regionen?",
+ "format": "quiz",
+ "thema": "Wie gut kennst du Deutschland? Städte und Regionen",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Erdkunde",
+   "thema": "Isar",
+   "q": "An welchem Fluss liegt München?",
+   "a": "Isar",
+   "fakt": "Die Isar entspringt im Karwendel in Tirol. Bis zur Mündung ist sie knapp 300 Kilometer lang."
+  },
+  {
+   "n": 2,
+   "kat": "Kultur",
+   "thema": "Berlin (Bundesland)",
+   "q": "Welches Tier zeigt das Wappen von Berlin?",
+   "a": "Bär",
+   "fakt": "Zwei Bären zeigt schon ein Berliner Stadtsiegel von 1280. Vermutlich spielt das Tier auf den Stadtnamen an."
+  },
+  {
+   "n": 3,
+   "kat": "Technik",
+   "thema": "Stuttgart",
+   "q": "In welcher Stadt haben Mercedes-Benz und Porsche ihren Sitz?",
+   "a": "Stuttgart",
+   "fakt": "Beide Autobauer haben in Stuttgart auch ein eigenes Museum. Porsche sitzt im Stadtteil Zuffenhausen."
+  },
+  {
+   "n": 4,
+   "kat": "Kultur",
+   "thema": "Holstentor",
+   "q": "In welcher Stadt steht das Holstentor?",
+   "a": "Lübeck",
+   "fakt": "Das Holstentor in Lübeck wurde 1478 fertig. Seine lateinische Inschrift bedeutet: Eintracht innen, Frieden draußen."
+  },
+  {
+   "n": 5,
+   "kat": "Sport",
+   "thema": "Kiel",
+   "q": "Welche Stadt lädt jedes Jahr im Juni zu einer berühmten Segelwoche ein?",
+   "a": "Kiel",
+   "fakt": "Die Kieler Woche gibt es seit 1882. Zum Segeln kommt ein großes Volksfest mit Millionen Besuchern."
+  },
+  {
+   "n": 6,
+   "kat": "Erdkunde",
+   "thema": "Ostfriesland",
+   "q": "Wie viele bewohnte Ostfriesische Inseln gibt es?",
+   "a": "Sieben",
+   "fakt": "Von West nach Ost: Borkum, Juist, Norderney, Baltrum, Langeoog, Spiekeroog und Wangerooge."
+  },
+  {
+   "n": 7,
+   "kat": "Erdkunde",
+   "thema": "Nordrhein-Westfalen",
+   "q": "Welche Stadt ist die Hauptstadt von Nordrhein-Westfalen?",
+   "a": "Düsseldorf",
+   "fakt": "Düsseldorf ist seit 1946 Landeshauptstadt. Köln ist mit über einer Million Einwohnern deutlich größer."
+  },
+  {
+   "n": 8,
+   "kat": "Natur",
+   "thema": "Lüneburger Heide",
+   "q": "Wann blüht die Lüneburger Heide?",
+   "a": "Im August und September",
+   "fakt": "Die Heide blüht etwa von Anfang August bis Mitte September. Faustregel: vom 8.8. bis zum 9.9."
+  },
+  {
+   "n": 9,
+   "kat": "Kultur",
+   "thema": "Potsdam",
+   "q": "In welcher Stadt liegt das Filmstudio Babelsberg?",
+   "a": "Potsdam",
+   "fakt": "Seit 1912 werden in Babelsberg Filme gedreht. Es gilt als ältestes Großatelier-Filmstudio der Welt."
+  },
+  {
+   "n": 10,
+   "kat": "Erdkunde",
+   "thema": "Watzmann",
+   "q": "Welcher Berg erhebt sich über Berchtesgaden und dem Königssee?",
+   "a": "Watzmann",
+   "fakt": "Der Watzmann ist 2.713 Meter hoch. Damit ist er der höchste Berg im Berchtesgadener Land."
+  },
+  {
+   "n": 11,
+   "kat": "Erdkunde",
+   "thema": "Sylt",
+   "q": "Welcher Ort auf Sylt ist die nördlichste Gemeinde Deutschlands?",
+   "a": "List",
+   "fakt": "List liegt ganz im Norden von Sylt. Dort ragt die Halbinsel Ellenbogen in die Nordsee."
+  },
+  {
+   "n": 12,
+   "kat": "Kultur",
+   "thema": "Walpurgisnacht",
+   "q": "In welchem Gebirge wird die Walpurgisnacht besonders groß gefeiert?",
+   "a": "Harz",
+   "fakt": "Gefeiert wird in der Nacht zum 1. Mai. Der Name geht auf die heilige Walburga zurück."
+  },
+  {
+   "n": 13,
+   "kat": "Erdkunde",
+   "thema": "Wiesbaden",
+   "q": "Welche Stadt ist die Hauptstadt von Hessen?",
+   "a": "Wiesbaden",
+   "fakt": "Wiesbaden ist für heiße Quellen bekannt. Aus dem Kochbrunnen sprudelt über 66 Grad heißes Wasser."
+  },
+  {
+   "n": 14,
+   "kat": "Erdkunde",
+   "thema": "Chiemsee",
+   "q": "Welcher See wird auch „Bayerisches Meer“ genannt?",
+   "a": "Chiemsee",
+   "fakt": "Der Chiemsee ist rund 80 Quadratkilometer groß. Auf der Herreninsel ließ Ludwig II. ein Schloss bauen."
+  },
+  {
+   "n": 15,
+   "kat": "Erdkunde",
+   "thema": "Neckar",
+   "q": "An welchem Fluss liegt die Universitätsstadt Tübingen?",
+   "a": "Neckar",
+   "fakt": "In Tübingen fährt man auf dem Neckar im Stocherkahn. Jedes Jahr gibt es dort ein Stocherkahnrennen."
+  },
+  {
+   "n": 16,
+   "kat": "Kultur",
+   "thema": "Allgäu",
+   "q": "Wie heißt im Allgäu das Fest, wenn das Vieh im Herbst von der Alpe kommt?",
+   "a": "Viehscheid",
+   "fakt": "Beim Viehscheid bekommen die Bauern ihre Tiere zurück. Den Sommer über hüten Hirten sie auf den Alpen."
+  },
+  {
+   "n": 17,
+   "kat": "Erdkunde",
+   "thema": "Rostock",
+   "q": "Zu welcher Stadt gehört das Seebad Warnemünde?",
+   "a": "Rostock",
+   "fakt": "Warnemünde gehört schon seit 1323 zu Rostock. Früher war es ein kleines Fischerdorf."
+  },
+  {
+   "n": 18,
+   "kat": "Sprache",
+   "thema": "Freistaat",
+   "q": "Wie viele Bundesländer nennen sich „Freistaat“?",
+   "a": "Drei",
+   "fakt": "Es sind Bayern, Sachsen und Thüringen. „Freistaat“ ist ein altes deutsches Wort für Republik."
+  },
+  {
+   "n": 19,
+   "kat": "Geschichte",
+   "thema": "Meißen",
+   "q": "Aus welcher Stadt kommt das Porzellan mit den gekreuzten Schwertern?",
+   "a": "Meißen",
+   "fakt": "In Meißen entstand 1710 die erste Porzellanmanufaktur Europas. Die Schwerter sind ihr Markenzeichen."
+  },
+  {
+   "n": 20,
+   "kat": "Erdkunde",
+   "thema": "Feldberg",
+   "q": "Welcher ist der höchste deutsche Berg außerhalb der Alpen?",
+   "a": "Feldberg",
+   "fakt": "Der Feldberg im Schwarzwald ist 1.493 Meter hoch. Bei klarer Sicht reicht der Blick bis zu den Alpen."
+  },
+  {
+   "n": 21,
+   "kat": "Erdkunde",
+   "thema": "Schwerin",
+   "q": "Welche Landeshauptstadt hat die wenigsten Einwohner?",
+   "a": "Schwerin",
+   "fakt": "Schwerin hat knapp 100.000 Einwohner. Sein Schloss auf einer Insel gehört seit 2024 zum Welterbe."
+  },
+  {
+   "n": 22,
+   "kat": "Alltag",
+   "thema": "Bundesrat",
+   "q": "Wie viele Stimmen haben die 16 Länder zusammen im Bundesrat?",
+   "a": "69",
+   "fakt": "Es sind 69 Stimmen. Je nach Einwohnerzahl hat ein Land drei bis sechs davon."
+  },
+  {
+   "n": 23,
+   "kat": "Wissenschaft",
+   "thema": "Magdeburg",
+   "q": "Nach welcher Stadt sind die Halbkugeln des Otto von Guericke benannt?",
+   "a": "Magdeburg",
+   "fakt": "Guericke war Bürgermeister von Magdeburg. Er pumpte die Luft heraus – die Hälften hielten fest zusammen."
+  }
+ ]
+}

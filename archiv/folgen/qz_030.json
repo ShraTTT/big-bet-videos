@@ -1,0 +1,677 @@
+{
+ "id": "qz_030",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Deutschland-Quiz: Kennst du diese 23 Städte und Regionen?",
+ "theme": "Wie gut kennst du Deutschland? Städte und Regionen",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Deutschland-Quiz",
+  "hook": [
+   "Wie gut kennst du Deutschland?",
+   "Fünf Fragen zu deutschen Städten – schaffst du alle?"
+  ],
+  "titel": [
+   "Wie gut kennst du Deutschland? 5 schnelle Fragen",
+   "Deutsche Städte im Schnelltest: Wie viele von 5 weißt du?",
+   "5 Fragen quer durch Deutschland – schaffst du alle?"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wie gut kennst du <em>Deutschland</em>?",
+  "headline": "Deutschland-Quiz",
+  "sub": "Quiz um Fünf · Folge 30",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "23 Fragen",
+    "s": "3 Runden, von leicht bis knifflig"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jeder Antwort"
+   }
+  ],
+  "say": [
+   "Wie gut kennst du Deutschland?",
+   "Dreiundzwanzig Fragen, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es etwas schwerer.",
+   "questions": [
+    {
+     "cat": "Erdkunde",
+     "thema": "Isar",
+     "q": "An welchem Fluss liegt München?",
+     "opts": [
+      "Isar",
+      "Inn",
+      "Lech",
+      "Main"
+     ],
+     "answer": 0,
+     "fact": "Die Isar entspringt im Karwendel in Tirol. Bis zur Mündung ist sie knapp 300 Kilometer lang.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏞️"
+     },
+     "sources": [
+      "https://www.muenchen.travel/pois/sport-freizeit/isar",
+      "https://austria-forum.org/af/AustriaWiki/Isar"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Berlin (Bundesland)",
+     "q": "Welches Tier zeigt das Wappen von Berlin?",
+     "opts": [
+      "Löwe",
+      "Adler",
+      "Bär",
+      "Hirsch"
+     ],
+     "answer": 2,
+     "fact": "Zwei Bären zeigt schon ein Berliner Stadtsiegel von 1280. Vermutlich spielt das Tier auf den Stadtnamen an.",
+     "visual": {
+      "type": "emoji",
+      "v": "🐻"
+     },
+     "sources": [
+      "https://www.berlin.de/sen/inneres/buerger-und-staat/verfassungs-und-verwaltungsrecht/hoheitszeichen/landeswappen/artikel.24365.php",
+      "https://en.wikipedia.org/wiki/Coat_of_arms_of_Berlin"
+     ]
+    },
+    {
+     "cat": "Technik",
+     "thema": "Stuttgart",
+     "q": "In welcher Stadt haben Mercedes-Benz und Porsche ihren Sitz?",
+     "opts": [
+      "München",
+      "Stuttgart",
+      "Wolfsburg",
+      "Ingolstadt"
+     ],
+     "answer": 1,
+     "fact": "Beide Autobauer haben in Stuttgart auch ein eigenes Museum. Porsche sitzt im Stadtteil Zuffenhausen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚗"
+     },
+     "sources": [
+      "https://group.mercedes-benz.com/unternehmen/ueberblick.html",
+      "https://www.stuttgart.de/tourismus/sehenswuerdigkeiten/porsche-museum.php",
+      "https://www.stuttgart.de/tourismus/sehenswuerdigkeiten/mercedes-benz-museum.php"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Holstentor",
+     "q": "In welcher Stadt steht das Holstentor?",
+     "opts": [
+      "Stralsund",
+      "Wismar",
+      "Lüneburg",
+      "Lübeck"
+     ],
+     "answer": 3,
+     "fact": "Das Holstentor in Lübeck wurde 1478 fertig. Seine lateinische Inschrift bedeutet: Eintracht innen, Frieden draußen.",
+     "visual": {
+      "type": "number",
+      "v": 1478,
+      "anim": "none",
+      "plain": true,
+      "label": "Holstentor"
+     },
+     "sources": [
+      "https://visit-luebeck.com/old-town/poi/holsten-gate",
+      "https://en.wikipedia.org/wiki/Holsten_Gate"
+     ]
+    },
+    {
+     "cat": "Sport",
+     "thema": "Kiel",
+     "q": "Welche Stadt lädt jedes Jahr im Juni zu einer berühmten Segelwoche ein?",
+     "opts": [
+      "Kiel",
+      "Flensburg",
+      "Stralsund",
+      "Cuxhaven"
+     ],
+     "answer": 0,
+     "fact": "Die Kieler Woche gibt es seit 1882. Zum Segeln kommt ein großes Volksfest mit Millionen Besuchern.",
+     "visual": {
+      "type": "number",
+      "v": 1882,
+      "anim": "none",
+      "plain": true,
+      "label": "Kieler Woche"
+     },
+     "sources": [
+      "https://www.yacht.de/regatta/kieler-woche/kieler-woche-2026-die-groesste-segel-regattawoche-der-welt/",
+      "https://www.deutschland.de/de/topic/leben/sport-freizeit/das-weltgroesste-segel-event-kieler-woche"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Ostfriesland",
+     "q": "Wie viele bewohnte Ostfriesische Inseln gibt es?",
+     "opts": [
+      "Fünf",
+      "Sechs",
+      "Sieben",
+      "Neun"
+     ],
+     "answer": 2,
+     "fact": "Von West nach Ost: Borkum, Juist, Norderney, Baltrum, Langeoog, Spiekeroog und Wangerooge.",
+     "visual": {
+      "type": "number",
+      "v": 7,
+      "label": "Inseln"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/kultur/nordsee/die_ostfriesischen_inseln/index.html",
+      "https://www.adac.de/reise-freizeit/reiseplanung/inspirationen/deutschland/norderney-borkum-langeoog-ostfriesische-inseln-tipps"
+     ],
+     "kurz_fakt": "Die westlichste ist Borkum, die östlichste Wangerooge."
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Nordrhein-Westfalen",
+     "q": "Welche Stadt ist die Hauptstadt von Nordrhein-Westfalen?",
+     "opts": [
+      "Köln",
+      "Düsseldorf",
+      "Dortmund",
+      "Essen"
+     ],
+     "answer": 1,
+     "fact": "Düsseldorf ist seit 1946 Landeshauptstadt. Köln ist mit über einer Million Einwohnern deutlich größer.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏛️"
+     },
+     "sources": [
+      "https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/landeshauptstadt-duesseldorf",
+      "https://www.duesseldorf.de/touristik/duesseldorf-vom-fischerdorf-zur-metropole/?L=0",
+      "https://www.stadt-koeln.de/politik-und-verwaltung/statistik/statistik-bevoelkerung-koeln"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Lüneburger Heide",
+     "q": "Wann blüht die Lüneburger Heide?",
+     "opts": [
+      "Im März und April",
+      "Im Mai und Juni",
+      "Im Oktober",
+      "Im August und September"
+     ],
+     "answer": 3,
+     "fact": "Die Heide blüht etwa von Anfang August bis Mitte September. Faustregel: vom 8.8. bis zum 9.9.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌸"
+     },
+     "sources": [
+      "https://lueneburger-heide.de/en/heidebluete",
+      "https://maps.adac.de/show/lueneburger-heide/wann-blueht-die-lueneburger-heide"
+     ],
+     "say_fact": "Die Heide blüht etwa von Anfang August bis Mitte September. Faustregel: vom achten August bis zum neunten September."
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Jetzt wird's kniffliger",
+   "level": 2,
+   "say": "Runde zwei. Jetzt wird's kniffliger.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt kommt das Finale.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Im Finale warten die schwersten Fragen.",
+   "questions": [
+    {
+     "cat": "Kultur",
+     "thema": "Potsdam",
+     "q": "In welcher Stadt liegt das Filmstudio Babelsberg?",
+     "opts": [
+      "Potsdam",
+      "Leipzig",
+      "Köln",
+      "München"
+     ],
+     "answer": 0,
+     "fact": "Seit 1912 werden in Babelsberg Filme gedreht. Es gilt als ältestes Großatelier-Filmstudio der Welt.",
+     "visual": {
+      "type": "number",
+      "v": 1912,
+      "anim": "none",
+      "plain": true,
+      "label": "Babelsberg"
+     },
+     "sources": [
+      "https://www.reiseland-brandenburg.de/poi/potsdam/themenparks-und-erlebnisausstellungen/studio-babelsberg/",
+      "https://www.filmportal.de/print/1175275"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Watzmann",
+     "q": "Welcher Berg erhebt sich über Berchtesgaden und dem Königssee?",
+     "opts": [
+      "Wendelstein",
+      "Nebelhorn",
+      "Watzmann",
+      "Kampenwand"
+     ],
+     "answer": 2,
+     "fact": "Der Watzmann ist 2.713 Meter hoch. Damit ist er der höchste Berg im Berchtesgadener Land.",
+     "visual": {
+      "type": "number",
+      "v": 2713,
+      "suffix": " m",
+      "label": "Watzmann"
+     },
+     "sources": [
+      "https://www.alpenverein.de/watzmann",
+      "https://www.berchtesgaden.de/region/berge/watzmann/watzmannsage",
+      "https://www.muenchen.de/freizeit/ausflugsziele/watzmann"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Sylt",
+     "q": "Welcher Ort auf Sylt ist die nördlichste Gemeinde Deutschlands?",
+     "opts": [
+      "Kampen",
+      "List",
+      "Westerland",
+      "Hörnum"
+     ],
+     "answer": 1,
+     "fact": "List liegt ganz im Norden von Sylt. Dort ragt die Halbinsel Ellenbogen in die Nordsee.",
+     "visual": {
+      "type": "emoji",
+      "v": "🧭"
+     },
+     "sources": [
+      "https://www.travelbook.de/ziele/inseln/list-insel-sylt-die-besten-reisetipps",
+      "https://de.wikivoyage.org/wiki/List",
+      "https://www.sylt.de/en/list"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Walpurgisnacht",
+     "q": "In welchem Gebirge wird die Walpurgisnacht besonders groß gefeiert?",
+     "opts": [
+      "Taunus",
+      "Rhön",
+      "Hunsrück",
+      "Harz"
+     ],
+     "answer": 3,
+     "fact": "Gefeiert wird in der Nacht zum 1. Mai. Der Name geht auf die heilige Walburga zurück.",
+     "visual": {
+      "type": "emoji",
+      "v": "🧙"
+     },
+     "sources": [
+      "https://sonntagsblatt.de/artikel/walpurgisnacht-harz-hexe-heilige-geschichte",
+      "https://www.wissen.de/walpurgisnacht-hexenfest-zu-ehren-einer-heiligen"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Wiesbaden",
+     "q": "Welche Stadt ist die Hauptstadt von Hessen?",
+     "opts": [
+      "Wiesbaden",
+      "Frankfurt am Main",
+      "Kassel",
+      "Darmstadt"
+     ],
+     "answer": 0,
+     "fact": "Wiesbaden ist für heiße Quellen bekannt. Aus dem Kochbrunnen sprudelt über 66 Grad heißes Wasser.",
+     "visual": {
+      "type": "emoji",
+      "v": "♨️"
+     },
+     "sources": [
+      "https://maps.adac.de/poi/kochbrunnen-wiesbaden-2",
+      "https://tourismus.wiesbaden.de/en/entdecken/sehenswertes/kochbrunnenplatz",
+      "https://www.bahn.de/angebot/urlaub/bahnreisen/summerrail/wiesbaden"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Chiemsee",
+     "q": "Welcher See wird auch „Bayerisches Meer“ genannt?",
+     "opts": [
+      "Ammersee",
+      "Tegernsee",
+      "Chiemsee",
+      "Starnberger See"
+     ],
+     "answer": 2,
+     "fact": "Der Chiemsee ist rund 80 Quadratkilometer groß. Auf der Herreninsel ließ Ludwig II. ein Schloss bauen.",
+     "visual": {
+      "type": "number",
+      "v": 80,
+      "suffix": " km²",
+      "label": "Chiemsee"
+     },
+     "sources": [
+      "https://www.muenchen.de/freizeit/seen/chiemsee",
+      "https://www.munich.travel/pois/berge-seen/chiemsee",
+      "https://de.wikivoyage.org/wiki/Chiemsee"
+     ],
+     "say_fact": "Der Chiemsee ist rund achtzig Quadratkilometer groß. Auf der Herreninsel ließ Ludwig der Zweite ein Schloss bauen."
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Neckar",
+     "q": "An welchem Fluss liegt die Universitätsstadt Tübingen?",
+     "opts": [
+      "Main",
+      "Neckar",
+      "Mosel",
+      "Lahn"
+     ],
+     "answer": 1,
+     "fact": "In Tübingen fährt man auf dem Neckar im Stocherkahn. Jedes Jahr gibt es dort ein Stocherkahnrennen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚣"
+     },
+     "sources": [
+      "https://www.stuttgarter-zeitung.de/lokales/baden-wuerttemberg/stocherkahnrennen-in-tuebingen-an-fronleichnam-verwandelt-sich-der-neckar-wieder-in-eine-rennstrecke-78894243.html",
+      "https://uni-tuebingen.de/de/94573"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Allgäu",
+     "q": "Wie heißt im Allgäu das Fest, wenn das Vieh im Herbst von der Alpe kommt?",
+     "opts": [
+      "Kirchweih",
+      "Schäferlauf",
+      "Almrausch",
+      "Viehscheid"
+     ],
+     "answer": 3,
+     "fact": "Beim Viehscheid bekommen die Bauern ihre Tiere zurück. Den Sommer über hüten Hirten sie auf den Alpen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔔"
+     },
+     "sources": [
+      "https://www.alpen-guide.de/artikel/almabtriebe-3466",
+      "https://www.deutsche-handwerks-zeitung.de/rueckkehr-der-sommerfrischler-145249/"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Das Finale",
+   "level": 3,
+   "say": "Runde drei. Das Finale.",
+   "questions": [
+    {
+     "cat": "Erdkunde",
+     "thema": "Rostock",
+     "q": "Zu welcher Stadt gehört das Seebad Warnemünde?",
+     "opts": [
+      "Rostock",
+      "Wismar",
+      "Stralsund",
+      "Greifswald"
+     ],
+     "answer": 0,
+     "fact": "Warnemünde gehört schon seit 1323 zu Rostock. Früher war es ein kleines Fischerdorf.",
+     "visual": {
+      "type": "number",
+      "v": 1323,
+      "anim": "none",
+      "plain": true,
+      "label": "zu Rostock"
+     },
+     "sources": [
+      "https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/hansestadt-rostock",
+      "https://www.yacht.de/reisen-chartern/deutschland/hotspots-der-ostsee-warnemuende-zwischen-teepott-und-regatta/"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Freistaat",
+     "q": "Wie viele Bundesländer nennen sich „Freistaat“?",
+     "opts": [
+      "Eins",
+      "Zwei",
+      "Drei",
+      "Fünf"
+     ],
+     "answer": 2,
+     "fact": "Es sind Bayern, Sachsen und Thüringen. „Freistaat“ ist ein altes deutsches Wort für Republik.",
+     "visual": {
+      "type": "number",
+      "v": 3,
+      "label": "Freistaaten"
+     },
+     "sources": [
+      "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320325/freistaat/",
+      "https://www.lztthueringen.de/media/eschichte_des_begriffes.pdf"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Meißen",
+     "q": "Aus welcher Stadt kommt das Porzellan mit den gekreuzten Schwertern?",
+     "opts": [
+      "Selb",
+      "Meißen",
+      "Weimar",
+      "Fürstenberg"
+     ],
+     "answer": 1,
+     "fact": "In Meißen entstand 1710 die erste Porzellanmanufaktur Europas. Die Schwerter sind ihr Markenzeichen.",
+     "visual": {
+      "type": "number",
+      "v": 1710,
+      "anim": "none",
+      "plain": true,
+      "label": "Meißen"
+     },
+     "sources": [
+      "https://www.dpma.de/english/our_office/about_us/history/30yearsofgermanunity/eastbrands/crossed_swords/index.html",
+      "https://www.meissen.com/de/uber-die-manufaktur",
+      "https://en.wikipedia.org/wiki/Meissen_porcelain"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Feldberg",
+     "q": "Welcher ist der höchste deutsche Berg außerhalb der Alpen?",
+     "opts": [
+      "Großer Arber",
+      "Fichtelberg",
+      "Wasserkuppe",
+      "Feldberg"
+     ],
+     "answer": 3,
+     "fact": "Der Feldberg im Schwarzwald ist 1.493 Meter hoch. Bei klarer Sicht reicht der Blick bis zu den Alpen.",
+     "visual": {
+      "type": "number",
+      "v": 1493,
+      "suffix": " m",
+      "label": "Feldberg"
+     },
+     "sources": [
+      "https://www.hochschwarzwald.de/attraktionen/feldberg-im-schwarzwald-d620c10d2a",
+      "https://www.heidelberg24.de/region/der-hoechste-gipfel-deutschlands-ausserhalb-der-alpen-baden-wuerttemberg-feldberg-93642417.html"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Schwerin",
+     "q": "Welche Landeshauptstadt hat die wenigsten Einwohner?",
+     "opts": [
+      "Schwerin",
+      "Saarbrücken",
+      "Mainz",
+      "Potsdam"
+     ],
+     "answer": 0,
+     "fact": "Schwerin hat knapp 100.000 Einwohner. Sein Schloss auf einer Insel gehört seit 2024 zum Welterbe.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏰"
+     },
+     "sources": [
+      "https://www.schwerin.de/export/sites/default/.galleries/Dokumente/Stadtportraet/Nachrichten_SN_STT_30062025.pdf",
+      "https://www.potsdam.de/system/files/document/StiB01_2023_4.pdf",
+      "https://www.ihk.de/schwerin/standort-westmecklenburg/regional-und-stadtentwicklung/stadt-und-regionalmarketing/lokale-strategien/schwerin-weltkulturerbe-3034152"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Bundesrat",
+     "q": "Wie viele Stimmen haben die 16 Länder zusammen im Bundesrat?",
+     "opts": [
+      "16",
+      "69",
+      "100",
+      "299"
+     ],
+     "answer": 1,
+     "fact": "Es sind 69 Stimmen. Je nach Einwohnerzahl hat ein Land drei bis sechs davon.",
+     "visual": {
+      "type": "number",
+      "v": 69,
+      "label": "Stimmen"
+     },
+     "sources": [
+      "https://www.bundesrat.de/EN/organisation-en/stimmenverteilung-en/stimmenverteilung-en-inhalt.html",
+      "https://www.zdfheute.de/politik/deutschland/bundesrat-zusammensetzung-stimmenverteilung-bundesland-100.html"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Magdeburg",
+     "q": "Nach welcher Stadt sind die Halbkugeln des Otto von Guericke benannt?",
+     "opts": [
+      "Nürnberg",
+      "Augsburg",
+      "Magdeburg",
+      "Regensburg"
+     ],
+     "answer": 2,
+     "fact": "Guericke war Bürgermeister von Magdeburg. Er pumpte die Luft heraus – die Hälften hielten fest zusammen.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔬"
+     },
+     "sources": [
+      "https://www.lernhelfer.de/schuelerlexikon/physik/artikel/otto-von-guericke",
+      "https://www.ovgg.ovgu.de/Otto+von+Guericke/Biographie.pdf",
+      "https://www.aerzteblatt.de/archiv/otto-von-guericke-das-wunder-des-vakuums-0c35f2eb-0d01-4093-9feb-3e0836741d31"
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du geschafft?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Nächstes Mal mehr",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Gut unterwegs",
+    "sub": "Solides Wissen",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "Landeskenner",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Quiz-Champion",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du geschafft?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: gut unterwegs. Sechzehn bis zwanzig: Landeskenner. Und ab einundzwanzig bist du Quiz-Champion.",
+   "Schreib dein Ergebnis in die Kommentare, und aus welcher Region du zuschaust.",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-28",
+  "by": "drei Recherche-Läufe und ein getrennter Prüflauf, je Frage mindestens zwei geöffnete Quellen",
+  "changed": [
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   13,
+   17,
+   21
+  ]
+ },
+ "desc_intro": "Wie gut kennst du Deutschland? Dieses Quiz führt in 23 Fragen durch Städte und Regionen – von der Isar bis nach Sylt, vom Allgäu bis nach Ostfriesland. Pro Frage hast du 7 Sekunden Zeit, und zu jeder Antwort gibt es eine kurze Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#Deutschland"
+ ],
+ "tags": [
+  "Quiz",
+  "Deutschland Quiz",
+  "Allgemeinwissen Quiz",
+  "Quiz deutsch",
+  "Deutsche Städte Quiz",
+  "Bundesländer Quiz",
+  "Erdkunde Quiz",
+  "Gedächtnistraining",
+  "Quiz mit Antworten",
+  "Quizfragen",
+  "Gehirnjogging",
+  "Quiz für Senioren"
+ ]
+}

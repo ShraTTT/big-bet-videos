@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21",
+ "stand": "2026-12-28",
  "hinweis": "Themen-Vorrat fuer Quiz um Fünf: Stichworte, zu denen sich gute Fragen schreiben lassen. 'tools/quiz_archiv.py plan' zieht daraus unbenutzte Stichworte. Ein Stichwort gilt als verbraucht, sobald es als Thema einer gesendeten Frage im Archiv steht. Neue Stichworte mit 'tools/quiz_archiv.py vorrat-neu <Kategorie> <Feld> \"A; B; C\"' ergaenzen (prueft Doppelte); die Kategorien entsprechen den Symbolen der Video-Vorlage.",
  "kategorien": {
   "Erdkunde": {
@@ -229,7 +229,12 @@
     "Schwerin",
     "Magdeburg",
     "Wiesbaden",
-    "Saarbrücken"
+    "Saarbrücken",
+    "Mainz",
+    "Landtag",
+    "Ministerpräsident",
+    "Landeswappen",
+    "Länderfusion"
    ],
    "Deutsche Städte und Regionen": [
     "München",
@@ -258,7 +263,23 @@
     "Eifel",
     "Allgäu",
     "Rheingau",
-    "Ostfriesland"
+    "Ostfriesland",
+    "Bamberg",
+    "Regensburg",
+    "Freiburg im Breisgau",
+    "Kassel",
+    "Rothenburg ob der Tauber",
+    "Sauerland",
+    "Hunsrück",
+    "Taunus",
+    "Rhön",
+    "Odenwald",
+    "Bayerischer Wald",
+    "Spessart",
+    "Altes Land",
+    "Uckermark",
+    "Lausitz",
+    "Münsterland"
    ],
    "Naturwunder und Landschaften": [
     "Sahara",
