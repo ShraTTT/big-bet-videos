@@ -1,12 +1,40 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**30 Folgen, 748 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**31 Folgen, 771 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (14 Folgen, 350 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (15 Folgen, 373 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 31 · 2026-12-31 · Silvester-Quiz: Wie gut kennst du den Jahreswechsel?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Dinner for One | Welchen Geburtstag feiert Miss Sophie in „Dinner for One“? | Den 90. |
+| 2 | Bleigießen | Welches Metall wurde an Silvester früher geschmolzen, um die Zukunft zu deuten? | Blei |
+| 3 | Guter Rutsch | Was wünscht man sich in Deutschland kurz vor dem Jahreswechsel? | Einen guten Rutsch |
+| 4 | Schornsteinfeger | Welcher Handwerker gilt zum neuen Jahr als Glücksbringer? | Der Schornsteinfeger |
+| 5 | Raclette | Aus welchem Land stammt das Raclette? | Schweiz |
+| 6 | Feuerzangenbowle | Was wird bei einer Feuerzangenbowle angezündet? | Ein Zuckerhut |
+| 7 | Zwölf Trauben (Spanien) | Was isst man in Spanien zu den zwölf Glockenschlägen um Mitternacht? | Zwölf Weintrauben |
+| 8 | Vierschanzentournee | Wo findet das Neujahrsspringen der Vierschanzentournee statt? | Garmisch-Partenkirchen |
+| 9 | Silvester (Name) | Nach wem ist der Silvestertag benannt? | Nach einem Papst |
+| 10 | Prosit Neujahr | Was bedeutet der lateinische Trinkspruch „Prosit“ wörtlich? | Es möge nützen |
+| 11 | Januar | Nach welchem römischen Gott ist der Monat Januar benannt? | Janus |
+| 12 | Times Square Ball | Was sinkt in New York zum Jahreswechsel am Times Square herab? | Eine leuchtende Kugel |
+| 13 | Radetzky-Marsch | Welches Stück beschließt traditionell das Wiener Neujahrskonzert? | Radetzky-Marsch |
+| 14 | Hogmanay | In welchem Land heißt das Silvesterfest „Hogmanay“? | Schottland |
+| 15 | Linsen | Was isst man in Italien an Silvester, damit im neuen Jahr das Geld reicht? | Linsen |
+| 16 | Rummelpottlaufen | Wo ziehen Kinder an Silvester beim „Rummelpottlaufen“ von Haus zu Haus? | In Norddeutschland |
+| 17 | Kiribati | Welcher Staat begrüßt das neue Jahr als erster der Welt? | Kiribati |
+| 18 | Sekt | Welche Steuer führte das Kaiserreich 1902 für den Bau der Kriegsflotte ein? | Sektsteuer |
+| 19 | Glücksklee | Woher stammt der Glücksklee, den man zu Silvester im Topf verschenkt? | Aus Mexiko |
+| 20 | Chinesisches Neujahr | Wonach richtet sich das Datum des chinesischen Neujahrsfestes? | Nach dem Mond |
+| 21 | Auld Lang Syne | Was bedeutet der Titel des Silvesterliedes „Auld Lang Syne“ sinngemäß? | Längst vergangene Zeit |
+| 22 | Feuerwerk | Welcher Stoff lässt Feuerwerk rot leuchten? | Strontium |
+| 23 | Joya no Kane | Wie oft läuten in Japan zum Jahreswechsel die Tempelglocken? | 108-mal |
 
 ## Folge 30 · 2026-12-29 · Deutschland-Quiz: Kennst du diese 23 Städte und Regionen?
 
@@ -343,32 +371,4 @@ Die neuesten 12 Folgen:
 | 28 | MP3 | Das Musikformat MP3 wurde in Deutschland entwickelt. | wahr |
 | 29 | Rhein | Der Rhein entspringt in Deutschland. | falsch |
 | 30 | Gummibärchen | Die Gummibärchen wurden in Bonn erfunden. | wahr |
-
-## Folge 19 · 2026-12-03 · Körper-Quiz: 23 Fragen von Kopf bis Fuß
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Herz | Wie groß ist das Herz eines erwachsenen Menschen ungefähr? | Wie eine Faust |
-| 2 | Haut | Welches Organ gilt als das größte des menschlichen Körpers? | Die Haut |
-| 3 | Körpertemperatur | Wie hoch ist die normale Körpertemperatur des Menschen ungefähr? | 37 Grad |
-| 4 | Wirbelsäule | Welche Form hat die Wirbelsäule eines Erwachsenen von der Seite gesehen? | Ein doppeltes S |
-| 5 | Fingerabdruck | Was unterscheidet sogar eineiige Zwillinge voneinander? | Der Fingerabdruck |
-| 6 | Blutmenge | Wie viel Blut hat ein erwachsener Mensch ungefähr im Körper? | 5 bis 6 Liter |
-| 7 | Rippen | Wie viele Rippenpaare hat der Mensch in der Regel? | Zwölf |
-| 8 | Weiße Blutkörperchen | Welche Aufgabe haben die weißen Blutkörperchen? | Krankheitserreger abwehren |
-| 9 | Knochen eines Babys | Wie viele Knochen hat ein erwachsener Mensch ungefähr? | Rund 206 |
-| 10 | Leber | Welches Organ kann nachwachsen, selbst wenn ein großer Teil entfernt wurde? | Die Leber |
-| 11 | Gleichgewichtssinn | Wo sitzt das Gleichgewichtsorgan des Menschen? | Im Innenohr |
-| 12 | Muskeln | Wie viele Muskeln zählt man beim Menschen ungefähr? | Rund 650 |
-| 13 | Geschmackssinn | Wie heißt die fünfte Geschmacksrichtung neben süß, sauer, salzig und bitter? | Umami |
-| 14 | Lunge | Welcher Lungenflügel ist beim Menschen der kleinere? | Der linke |
-| 15 | Achillessehne | Wie heißt die stärkste Sehne des menschlichen Körpers? | Achillessehne |
-| 16 | Körpergröße | Zu welcher Tageszeit ist ein Mensch am größten? | Am Morgen |
-| 17 | Handknochen | Aus wie vielen Knochen besteht eine menschliche Hand samt Handwurzel? | 27 |
-| 18 | Bauchspeicheldrüse | Welches Organ bildet das Hormon Insulin? | Die Bauchspeicheldrüse |
-| 19 | Blinder Fleck | Wie heißt die Stelle im Auge, an der der Sehnerv die Netzhaut verlässt? | Blinder Fleck |
-| 20 | Rote Blutkörperchen | Wo entstehen beim Erwachsenen die roten Blutkörperchen? | Im Knochenmark |
-| 21 | Gänsehaut | Was richtet bei Gänsehaut die Körperhaare auf? | Winzige Muskeln |
-| 22 | Schädel | Wie heißen die weichen Lücken zwischen den Schädelknochen eines Babys? | Fontanellen |
-| 23 | Blutgruppen | Wer entdeckte 1901 die Blutgruppen A, B und 0? | Karl Landsteiner |
 

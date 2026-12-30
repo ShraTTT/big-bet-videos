@@ -1,0 +1,194 @@
+{
+ "id": "qz_031",
+ "nr": 31,
+ "datum": "2026-12-31",
+ "titel": "Silvester-Quiz: Wie gut kennst du den Jahreswechsel?",
+ "format": "quiz",
+ "thema": "Silvester-Quiz: Bräuche zum Jahreswechsel hier und anderswo",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Kultur",
+   "thema": "Dinner for One",
+   "q": "Welchen Geburtstag feiert Miss Sophie in „Dinner for One“?",
+   "a": "Den 90.",
+   "fakt": "Miss Sophie wird 90. Den Sketch mit Freddie Frinton zeichnete der NDR 1963 in Hamburg auf."
+  },
+  {
+   "n": 2,
+   "kat": "Alltag",
+   "thema": "Bleigießen",
+   "q": "Welches Metall wurde an Silvester früher geschmolzen, um die Zukunft zu deuten?",
+   "a": "Blei",
+   "fakt": "Das Blei wurde im Löffel über einer Kerze geschmolzen. Seit 2018 dürfen Blei-Sets in der EU nicht mehr verkauft werden."
+  },
+  {
+   "n": 3,
+   "kat": "Sprache",
+   "thema": "Guter Rutsch",
+   "q": "Was wünscht man sich in Deutschland kurz vor dem Jahreswechsel?",
+   "a": "Einen guten Rutsch",
+   "fakt": "„Rutsch“ hieß früher auch „kurze Fahrt“. Der Wunsch meinte wohl „gute Reise“ – ganz sicher ist das nicht."
+  },
+  {
+   "n": 4,
+   "kat": "Kultur",
+   "thema": "Schornsteinfeger",
+   "q": "Welcher Handwerker gilt zum neuen Jahr als Glücksbringer?",
+   "a": "Der Schornsteinfeger",
+   "fakt": "Ein gekehrter Kamin schützte das Haus vor Feuer. Der Überlieferung nach kassierte er zu Neujahr den Lohn und wünschte Glück."
+  },
+  {
+   "n": 5,
+   "kat": "Alltag",
+   "thema": "Raclette",
+   "q": "Aus welchem Land stammt das Raclette?",
+   "a": "Schweiz",
+   "fakt": "Der Name kommt vom französischen „racler“, schaben. Im Wallis schabt man den geschmolzenen Käse vom halben Laib."
+  },
+  {
+   "n": 6,
+   "kat": "Alltag",
+   "thema": "Feuerzangenbowle",
+   "q": "Was wird bei einer Feuerzangenbowle angezündet?",
+   "a": "Ein Zuckerhut",
+   "fakt": "Der Zuckerhut wird mit Rum getränkt und tropft in heißen Rotwein. Berühmt ist der Film mit Heinz Rühmann von 1944."
+  },
+  {
+   "n": 7,
+   "kat": "Kultur",
+   "thema": "Zwölf Trauben (Spanien)",
+   "q": "Was isst man in Spanien zu den zwölf Glockenschlägen um Mitternacht?",
+   "a": "Zwölf Weintrauben",
+   "fakt": "Zu jedem Glockenschlag gibt es eine Traube – das soll Glück bringen. Den Takt gibt die Uhr an der Puerta del Sol in Madrid."
+  },
+  {
+   "n": 8,
+   "kat": "Sport",
+   "thema": "Vierschanzentournee",
+   "q": "Wo findet das Neujahrsspringen der Vierschanzentournee statt?",
+   "a": "Garmisch-Partenkirchen",
+   "fakt": "Heute beginnt die Tournee in Oberstdorf und endet am 6. Januar in Bischofshofen. Es gibt sie seit 1953."
+  },
+  {
+   "n": 9,
+   "kat": "Geschichte",
+   "thema": "Silvester (Name)",
+   "q": "Nach wem ist der Silvestertag benannt?",
+   "a": "Nach einem Papst",
+   "fakt": "Der 31. Dezember ist der Gedenktag von Papst Silvester I., der im Jahr 335 starb. Daher hat der Tag seinen Namen."
+  },
+  {
+   "n": 10,
+   "kat": "Sprache",
+   "thema": "Prosit Neujahr",
+   "q": "Was bedeutet der lateinische Trinkspruch „Prosit“ wörtlich?",
+   "a": "Es möge nützen",
+   "fakt": "„Prosit“ ist Latein und heißt: Es möge nützen. Das kurze „Prost“ ist die umgangssprachliche Form."
+  },
+  {
+   "n": 11,
+   "kat": "Geschichte",
+   "thema": "Januar",
+   "q": "Nach welchem römischen Gott ist der Monat Januar benannt?",
+   "a": "Janus",
+   "fakt": "Janus hat zwei Gesichter: Eines blickt zurück, eines nach vorn. Er war der Gott der Türen und des Anfangs."
+  },
+  {
+   "n": 12,
+   "kat": "Kultur",
+   "thema": "Times Square Ball",
+   "q": "Was sinkt in New York zum Jahreswechsel am Times Square herab?",
+   "a": "Eine leuchtende Kugel",
+   "fakt": "Die erste Kugel sank Silvester 1907. In der letzten Minute des Jahres gleitet sie an einem Mast herab."
+  },
+  {
+   "n": 13,
+   "kat": "Musik",
+   "thema": "Radetzky-Marsch",
+   "q": "Welches Stück beschließt traditionell das Wiener Neujahrskonzert?",
+   "a": "Radetzky-Marsch",
+   "fakt": "Den Marsch schrieb Johann Strauss Vater 1848. Das Publikum im Saal klatscht dabei im Takt mit."
+  },
+  {
+   "n": 14,
+   "kat": "Erdkunde",
+   "thema": "Hogmanay",
+   "q": "In welchem Land heißt das Silvesterfest „Hogmanay“?",
+   "a": "Schottland",
+   "fakt": "Der erste Gast nach Mitternacht soll Glück bringen. Der Brauch heißt „First Footing“ – man bringt kleine Gaben mit."
+  },
+  {
+   "n": 15,
+   "kat": "Alltag",
+   "thema": "Linsen",
+   "q": "Was isst man in Italien an Silvester, damit im neuen Jahr das Geld reicht?",
+   "a": "Linsen",
+   "fakt": "Die Linsen erinnern an kleine Münzen. Dazu gibt es oft Cotechino, eine würzige Kochwurst."
+  },
+  {
+   "n": 16,
+   "kat": "Kultur",
+   "thema": "Rummelpottlaufen",
+   "q": "Wo ziehen Kinder an Silvester beim „Rummelpottlaufen“ von Haus zu Haus?",
+   "a": "In Norddeutschland",
+   "fakt": "Der Rummelpott ist ein Topf mit Schweinsblase und Stab. Reibt man den Stab, brummt er. Verkleidete Kinder singen und bekommen Süßes."
+  },
+  {
+   "n": 17,
+   "kat": "Erdkunde",
+   "thema": "Kiribati",
+   "q": "Welcher Staat begrüßt das neue Jahr als erster der Welt?",
+   "a": "Kiribati",
+   "fakt": "Auf der Insel Kiritimati beginnt das Jahr 13 Stunden früher als in Deutschland. Sie gehört zum Inselstaat Kiribati im Pazifik."
+  },
+  {
+   "n": 18,
+   "kat": "Geschichte",
+   "thema": "Sekt",
+   "q": "Welche Steuer führte das Kaiserreich 1902 für den Bau der Kriegsflotte ein?",
+   "a": "Sektsteuer",
+   "fakt": "Eine Schaumweinsteuer wird in Deutschland bis heute erhoben. Die Flotte des Kaisers ist längst Geschichte."
+  },
+  {
+   "n": 19,
+   "kat": "Natur",
+   "thema": "Glücksklee",
+   "q": "Woher stammt der Glücksklee, den man zu Silvester im Topf verschenkt?",
+   "a": "Aus Mexiko",
+   "fakt": "Der Glücksklee ist ein Sauerklee mit von Natur aus vier Blättern. Bei heimischem Klee sind vier Blätter eine seltene Ausnahme."
+  },
+  {
+   "n": 20,
+   "kat": "Kultur",
+   "thema": "Chinesisches Neujahr",
+   "q": "Wonach richtet sich das Datum des chinesischen Neujahrsfestes?",
+   "a": "Nach dem Mond",
+   "fakt": "Das Fest fällt auf einen Neumond zwischen dem 21. Januar und etwa dem 20. Februar. Jedes Jahr gehört einem von zwölf Tieren."
+  },
+  {
+   "n": 21,
+   "kat": "Musik",
+   "thema": "Auld Lang Syne",
+   "q": "Was bedeutet der Titel des Silvesterliedes „Auld Lang Syne“ sinngemäß?",
+   "a": "Längst vergangene Zeit",
+   "fakt": "Den schottischen Text schrieb Robert Burns 1788 auf. Auf Deutsch singt man die Melodie als „Nehmt Abschied, Brüder“."
+  },
+  {
+   "n": 22,
+   "kat": "Wissenschaft",
+   "thema": "Feuerwerk",
+   "q": "Welcher Stoff lässt Feuerwerk rot leuchten?",
+   "a": "Strontium",
+   "fakt": "Strontium färbt die Flamme rot, Barium grün und Natrium gelb. Erfunden wurde das Feuerwerk in China."
+  },
+  {
+   "n": 23,
+   "kat": "Kultur",
+   "thema": "Joya no Kane",
+   "q": "Wie oft läuten in Japan zum Jahreswechsel die Tempelglocken?",
+   "a": "108-mal",
+   "fakt": "Die 108 Schläge stehen im Buddhismus für die Begierden des Menschen. Der Brauch heißt „Joya no Kane“."
+  }
+ ]
+}

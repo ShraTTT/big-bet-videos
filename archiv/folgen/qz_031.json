@@ -1,0 +1,721 @@
+{
+ "id": "qz_031",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Silvester-Quiz: Wie gut kennst du den Jahreswechsel?",
+ "theme": "Silvester-Quiz: Bräuche zum Jahreswechsel hier und anderswo",
+ "think_seconds": 7,
+ "shorts": {
+  "kopf": "Silvester-Quiz",
+  "hook": [
+   "Wie gut kennst du Silvester?",
+   "Silvester hier und anderswo – weißt du das?"
+  ],
+  "titel": [
+   "Silvester-Quiz: Weißt du diese 5 Dinge zum Jahreswechsel?",
+   "Silvester in aller Welt: Kennst du diese Bräuche?",
+   "Guten Rutsch! Schaffst du diese 5 Silvester-Fragen?"
+  ],
+  "fragen": [
+   [
+    1,
+    2,
+    9,
+    10,
+    17
+   ],
+   [
+    4,
+    7,
+    11,
+    13,
+    19
+   ]
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wie gut kennst du <em>Silvester</em>?",
+  "headline": "Silvester-Quiz",
+  "sub": "Quiz um Fünf · Folge 31",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "23 Fragen",
+    "s": "Bräuche zum Jahreswechsel hier und anderswo"
+   },
+   {
+    "ic": "⏱️",
+    "t": "7 Sekunden",
+    "s": "pro Frage – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Erklärung",
+    "s": "zu jeder Antwort"
+   }
+  ],
+  "say": [
+   "Wie gut kennst du Silvester?",
+   "Dreiundzwanzig Fragen, sieben Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es etwas schwerer.",
+   "questions": [
+    {
+     "cat": "Kultur",
+     "thema": "Dinner for One",
+     "q": "Welchen Geburtstag feiert Miss Sophie in „Dinner for One“?",
+     "opts": [
+      "Den 70.",
+      "Den 80.",
+      "Den 90.",
+      "Den 100."
+     ],
+     "answer": 2,
+     "fact": "Miss Sophie wird 90. Den Sketch mit Freddie Frinton zeichnete der NDR 1963 in Hamburg auf.",
+     "visual": {
+      "type": "number",
+      "v": 90,
+      "suffix": ".",
+      "label": "Geburtstag",
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.evangelisch.de/inhalte/90791/29-12-2013/ein-halbes-jahrhundert-dinner-one",
+      "https://www.srf.ch/sendungen/hallosrf/hallo-srf-the-same-procedure-as-every-year",
+      "https://en.wikipedia.org/wiki/Dinner_for_One"
+     ],
+     "say_opts": [
+      "Den siebzigsten",
+      "Den achtzigsten",
+      "Den neunzigsten",
+      "Den hundertsten"
+     ],
+     "say_fact": "Miss Sophie wird neunzig. Den Sketch mit Freddie Frinton zeichnete der NDR 1963 in Hamburg auf."
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Bleigießen",
+     "q": "Welches Metall wurde an Silvester früher geschmolzen, um die Zukunft zu deuten?",
+     "opts": [
+      "Kupfer",
+      "Blei",
+      "Silber",
+      "Eisen"
+     ],
+     "answer": 1,
+     "fact": "Das Blei wurde im Löffel über einer Kerze geschmolzen. Seit 2018 dürfen Blei-Sets in der EU nicht mehr verkauft werden.",
+     "visual": {
+      "type": "tile",
+      "v": "Pb",
+      "sub": "Blei"
+     },
+     "sources": [
+      "https://www.oekotest.de/freizeit-technik/EU-Gesetz-Bleigiessen-ist-jetzt-verboten-_600757_1.html",
+      "https://www.goethe.de/resources/files/pdf81/Texte_Neujahr.pdf",
+      "https://www.test.de/Bleigiessen-Besser-bleifrei-ins-Neue-Jahr-4484000-0/",
+      "https://www.t-online.de/leben/familie/id_89196740/wachsgiessen-zu-silvester-so-einfach-geht-es-tipps-anleitung-bedeutungen.html"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Guter Rutsch",
+     "q": "Was wünscht man sich in Deutschland kurz vor dem Jahreswechsel?",
+     "opts": [
+      "Einen guten Rutsch",
+      "Einen guten Sprung",
+      "Einen guten Schwung",
+      "Einen guten Tritt"
+     ],
+     "answer": 0,
+     "fact": "„Rutsch“ hieß früher auch „kurze Fahrt“. Der Wunsch meinte wohl „gute Reise“ – ganz sicher ist das nicht.",
+     "visual": {
+      "type": "emoji",
+      "v": "🛷"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Rutsch",
+      "https://www.juedische-allgemeine.de/kultur/rutsch-rosch-und-rausch",
+      "https://www.volksstimme.de/deutschland-und-welt/guten-rutsch-ein-streitfall-fur-sprachforscher-711902"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Schornsteinfeger",
+     "q": "Welcher Handwerker gilt zum neuen Jahr als Glücksbringer?",
+     "opts": [
+      "Der Schmied",
+      "Der Bäcker",
+      "Der Schuster",
+      "Der Schornsteinfeger"
+     ],
+     "answer": 3,
+     "fact": "Ein gekehrter Kamin schützte das Haus vor Feuer. Der Überlieferung nach kassierte er zu Neujahr den Lohn und wünschte Glück.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎩"
+     },
+     "sources": [
+      "https://www.deutsche-handwerks-zeitung.de/zum-glueck-gibts-den-schornsteinfeger-161671/",
+      "https://www.evangelisch.de/inhalte/97671/28-12-2009",
+      "https://www.sonntagsblatt.de/artikel/glaube/schornsteinfeger-bringen-glueck-oder-nur-russ-ein-aberglaube-auf-dem-pruefstand"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Raclette",
+     "q": "Aus welchem Land stammt das Raclette?",
+     "opts": [
+      "Österreich",
+      "Schweiz",
+      "Belgien",
+      "Niederlande"
+     ],
+     "answer": 1,
+     "fact": "Der Name kommt vom französischen „racler“, schaben. Im Wallis schabt man den geschmolzenen Käse vom halben Laib.",
+     "visual": {
+      "type": "emoji",
+      "v": "🧀"
+     },
+     "sources": [
+      "https://www.zdfheute.de/ratgeber/raclette-grill-kaese-zu-weihnachten-geschichte-100.html",
+      "https://www.valais.ch/de/geniessen/walliser-spezialitaeten/raclette",
+      "https://www.srf.ch/news/dialog/geburtstag-zum-dahinschmelzen-450-jahre-raclette-rituale-und-verbote-bleiben-gleich"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Feuerzangenbowle",
+     "q": "Was wird bei einer Feuerzangenbowle angezündet?",
+     "opts": [
+      "Ein Zuckerhut",
+      "Eine Zimtstange",
+      "Eine Orangenschale",
+      "Ein Stück Kandis"
+     ],
+     "answer": 0,
+     "fact": "Der Zuckerhut wird mit Rum getränkt und tropft in heißen Rotwein. Berühmt ist der Film mit Heinz Rühmann von 1944.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔥"
+     },
+     "sources": [
+      "https://www.alimentarium.org/de/fact-sheet/die-feuerzangenbowle",
+      "https://www.t-online.de/leben/weihnachten/id_66728638/feuerzangenbowle-geschichte-und-brauch.html",
+      "https://www.dhm.de/zeughauskino/vorfuehrung/die-feuerzangenbowle-6305/"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Zwölf Trauben (Spanien)",
+     "q": "Was isst man in Spanien zu den zwölf Glockenschlägen um Mitternacht?",
+     "opts": [
+      "Zwölf Oliven",
+      "Zwölf Mandeln",
+      "Zwölf Weintrauben",
+      "Zwölf Kirschen"
+     ],
+     "answer": 2,
+     "fact": "Zu jedem Glockenschlag gibt es eine Traube – das soll Glück bringen. Den Takt gibt die Uhr an der Puerta del Sol in Madrid.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍇"
+     },
+     "sources": [
+      "https://www.spain.info/de/spanien-entdecken/silvester-spanien/",
+      "https://www.stuttgarter-zeitung.de/panorama/alter-silvester-brauch-beliebt-auf-tiktok-wie-zwoelf-trauben-zum-glueck-fuehren-sollen-79028323.html"
+     ]
+    },
+    {
+     "cat": "Sport",
+     "thema": "Vierschanzentournee",
+     "q": "Wo findet das Neujahrsspringen der Vierschanzentournee statt?",
+     "opts": [
+      "Oberstdorf",
+      "Innsbruck",
+      "Bischofshofen",
+      "Garmisch-Partenkirchen"
+     ],
+     "answer": 3,
+     "fact": "Heute beginnt die Tournee in Oberstdorf und endet am 6. Januar in Bischofshofen. Es gibt sie seit 1953.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎿"
+     },
+     "sources": [
+      "https://vierschanzentournee.com/en/fans/geschichte",
+      "https://www.vol.at/10-historische-daten-zur-vierschanzentournee/6013515",
+      "https://taz.de/Seit-1953-Vier-Schanzen-die-das-Land-bewegen/!5471871"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Bräuche hier und anderswo",
+   "level": 2,
+   "say": "Runde zwei. Bräuche hier und anderswo.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte sind bis hierher möglich. Jetzt kommt das Finale.",
+   "score_text": "Zwei Runden geschafft!",
+   "score_sub": "Im Finale warten die schwersten Fragen.",
+   "questions": [
+    {
+     "cat": "Geschichte",
+     "thema": "Silvester (Name)",
+     "q": "Nach wem ist der Silvestertag benannt?",
+     "opts": [
+      "Nach einem Papst",
+      "Nach einem Kaiser",
+      "Nach einem Sternforscher",
+      "Nach einem Apostel"
+     ],
+     "answer": 0,
+     "fact": "Der 31. Dezember ist der Gedenktag von Papst Silvester I., der im Jahr 335 starb. Daher hat der Tag seinen Namen.",
+     "visual": {
+      "type": "number",
+      "v": 335,
+      "plain": true,
+      "anim": "none",
+      "label": "Todesjahr"
+     },
+     "sources": [
+      "https://www.stuttgarter-zeitung.de/panorama/zum-31-dezember-wer-war-san-silvestro-die-geschichte-hinter-silvester-78978784.html",
+      "https://www.newadvent.org/cathen/14370a.htm",
+      "https://www.deutschland.de/de/topic/leben/german-holidays-explained-silvester",
+      "https://brf.be/gesellschaft/landundleute/526622"
+     ],
+     "say_fact": "Der 31. Dezember ist der Gedenktag von Papst Silvester dem Ersten, der im Jahr dreihundertfünfunddreißig starb. Daher hat der Tag seinen Namen."
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Prosit Neujahr",
+     "q": "Was bedeutet der lateinische Trinkspruch „Prosit“ wörtlich?",
+     "opts": [
+      "Auf die Freundschaft",
+      "Es möge nützen",
+      "Hoch die Gläser",
+      "Ein langes Leben"
+     ],
+     "answer": 1,
+     "fact": "„Prosit“ ist Latein und heißt: Es möge nützen. Das kurze „Prost“ ist die umgangssprachliche Form.",
+     "visual": {
+      "type": "emoji",
+      "v": "🥂"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/prosit",
+      "https://www.wissen.de/fremdwort/prosit",
+      "https://www.merriam-webster.com/dictionary/prost"
+     ]
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Januar",
+     "q": "Nach welchem römischen Gott ist der Monat Januar benannt?",
+     "opts": [
+      "Bacchus",
+      "Vulcanus",
+      "Janus",
+      "Amor"
+     ],
+     "answer": 2,
+     "fact": "Janus hat zwei Gesichter: Eines blickt zurück, eines nach vorn. Er war der Gott der Türen und des Anfangs.",
+     "visual": {
+      "type": "emoji",
+      "v": "🚪"
+     },
+     "sources": [
+      "https://www.worldhistory.org/trans/de/1-12087/janus/",
+      "https://www.dictionary.com/e/january/",
+      "https://en.wikipedia.org/wiki/Janus"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Times Square Ball",
+     "q": "Was sinkt in New York zum Jahreswechsel am Times Square herab?",
+     "opts": [
+      "Eine Fahne",
+      "Ein Stern",
+      "Ein großer Apfel",
+      "Eine leuchtende Kugel"
+     ],
+     "answer": 3,
+     "fact": "Die erste Kugel sank Silvester 1907. In der letzten Minute des Jahres gleitet sie an einem Mast herab.",
+     "visual": {
+      "type": "number",
+      "v": 1907,
+      "plain": true,
+      "anim": "none",
+      "label": "erster Ball"
+     },
+     "sources": [
+      "https://timessquarenyc.org/times-square-new-years-eve/nye-history-times-square-ball",
+      "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/",
+      "https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "Radetzky-Marsch",
+     "q": "Welches Stück beschließt traditionell das Wiener Neujahrskonzert?",
+     "opts": [
+      "Kaiserwalzer",
+      "Radetzky-Marsch",
+      "Tritsch-Tratsch-Polka",
+      "Wiener Blut"
+     ],
+     "answer": 1,
+     "fact": "Den Marsch schrieb Johann Strauss Vater 1848. Das Publikum im Saal klatscht dabei im Takt mit.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎻"
+     },
+     "sources": [
+      "https://www.austria.info/de-de/inspiration/radetzky-marsch/",
+      "https://orf.at/stories/3415901/",
+      "https://www.srf.ch/kultur/musik/der-radetzky-marsch-ist-die-ritter-schokolade-der-neujahrstuecke"
+     ]
+    },
+    {
+     "cat": "Erdkunde",
+     "thema": "Hogmanay",
+     "q": "In welchem Land heißt das Silvesterfest „Hogmanay“?",
+     "opts": [
+      "Schottland",
+      "Irland",
+      "Norwegen",
+      "Island"
+     ],
+     "answer": 0,
+     "fact": "Der erste Gast nach Mitternacht soll Glück bringen. Der Brauch heißt „First Footing“ – man bringt kleine Gaben mit.",
+     "visual": {
+      "type": "flag",
+      "code": "gb-sct"
+     },
+     "sources": [
+      "https://www.scotland.org/events/hogmanay",
+      "https://historic-uk.com/HistoryUK/HistoryofScotland/The-History-of-Hogmanay",
+      "https://en.wikipedia.org/wiki/First-foot"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Linsen",
+     "q": "Was isst man in Italien an Silvester, damit im neuen Jahr das Geld reicht?",
+     "opts": [
+      "Bohnen",
+      "Mais",
+      "Linsen",
+      "Kastanien"
+     ],
+     "answer": 2,
+     "fact": "Die Linsen erinnern an kleine Münzen. Dazu gibt es oft Cotechino, eine würzige Kochwurst.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍲"
+     },
+     "sources": [
+      "https://www.italia.it/de/italien/erlebnisse-und-sehenswertes/neujahrstraditionen-in-italien",
+      "https://www.t-online.de/leben/familie/id_51836284/italien-braeuche-und-traditionen-zu-silvester.html",
+      "https://www.gamberorosso.it/notizie/rubriche/storie/perche-mangiano-cotechino-lenticchie-capodanno/"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Rummelpottlaufen",
+     "q": "Wo ziehen Kinder an Silvester beim „Rummelpottlaufen“ von Haus zu Haus?",
+     "opts": [
+      "In Bayern",
+      "Im Schwarzwald",
+      "In Sachsen",
+      "In Norddeutschland"
+     ],
+     "answer": 3,
+     "fact": "Der Rummelpott ist ein Topf mit Schweinsblase und Stab. Reibt man den Stab, brummt er. Verkleidete Kinder singen und bekommen Süßes.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎭"
+     },
+     "sources": [
+      "https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/typisch-sh/tradition-und-brauchtum/_documents/rummelpottlaufen.html",
+      "https://lex.dk/rumlepotte",
+      "https://taz.de/!1309255",
+      "https://www.planet-wissen.de/kultur/nordsee/die_ostfriesischen_inseln/ostfriesische-braeuche-100.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Silvesterkenner",
+   "level": 3,
+   "say": "Runde drei. Für Silvesterkenner.",
+   "questions": [
+    {
+     "cat": "Erdkunde",
+     "thema": "Kiribati",
+     "q": "Welcher Staat begrüßt das neue Jahr als erster der Welt?",
+     "opts": [
+      "Japan",
+      "Kiribati",
+      "Neuseeland",
+      "Fidschi"
+     ],
+     "answer": 1,
+     "fact": "Auf der Insel Kiritimati beginnt das Jahr 13 Stunden früher als in Deutschland. Sie gehört zum Inselstaat Kiribati im Pazifik.",
+     "visual": {
+      "type": "flag",
+      "code": "ki"
+     },
+     "sources": [
+      "https://orf.at/stories/3380409/",
+      "https://www.nau.ch/news/ausland/neujahr-am-anderen-ende-der-welt-in-kiribati-atoll-ist-schon-2023-66382229",
+      "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+      "https://www.timeanddate.com/news/time/samoa-removes-dst.html"
+     ],
+     "say_fact": "Auf der Insel Kiritimati beginnt das Jahr dreizehn Stunden früher als in Deutschland. Sie gehört zum Inselstaat Kiribati im Pazifik."
+    },
+    {
+     "cat": "Geschichte",
+     "thema": "Sekt",
+     "q": "Welche Steuer führte das Kaiserreich 1902 für den Bau der Kriegsflotte ein?",
+     "opts": [
+      "Sektsteuer",
+      "Kaffeesteuer",
+      "Salzsteuer",
+      "Tabaksteuer"
+     ],
+     "answer": 0,
+     "fact": "Eine Schaumweinsteuer wird in Deutschland bis heute erhoben. Die Flotte des Kaisers ist längst Geschichte.",
+     "visual": {
+      "type": "number",
+      "v": 1902,
+      "plain": true,
+      "anim": "none",
+      "label": "Sektsteuer"
+     },
+     "sources": [
+      "https://www.steuerzahler.de/aktuelles/detail/schaumwein-und-zwischenerzeugnissteuer/",
+      "https://www.steuertipps.de/finanzamt-formalitaeten/stoesschen-statistisches-zur-sektsteuer",
+      "https://www.echo24.de/verbraucher/schaumweinsteuer-in-deutschland-warum-wir-fuer-sekt-und-champagner-extra-zahlen-94037098.html"
+     ]
+    },
+    {
+     "cat": "Natur",
+     "thema": "Glücksklee",
+     "q": "Woher stammt der Glücksklee, den man zu Silvester im Topf verschenkt?",
+     "opts": [
+      "Aus Irland",
+      "Aus Holland",
+      "Aus Mexiko",
+      "Aus Japan"
+     ],
+     "answer": 2,
+     "fact": "Der Glücksklee ist ein Sauerklee mit von Natur aus vier Blättern. Bei heimischem Klee sind vier Blätter eine seltene Ausnahme.",
+     "visual": {
+      "type": "emoji",
+      "v": "🍀"
+     },
+     "sources": [
+      "https://www.oekotest.de/bauen-wohnen/Gluecksklee-pflegen-5-goldene-Regeln-damit-der-Gluecksbringer-lange-lebt_12349_1.html",
+      "https://wien.orf.at/radio/stories/3333496/",
+      "https://www.zobodat.at/pdf/Jahrb-Bochumer-Bot-Ver_5_0232-0235.pdf",
+      "https://www.vetmeduni.ac.at/fileadmin/v/tierernaehrung/Pflanze_des_Monats_Januar_2023.pdf"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Chinesisches Neujahr",
+     "q": "Wonach richtet sich das Datum des chinesischen Neujahrsfestes?",
+     "opts": [
+      "Nach der Reisernte",
+      "Nach dem ersten Frost",
+      "Nach der Kirschblüte",
+      "Nach dem Mond"
+     ],
+     "answer": 3,
+     "fact": "Das Fest fällt auf einen Neumond zwischen dem 21. Januar und etwa dem 20. Februar. Jedes Jahr gehört einem von zwölf Tieren.",
+     "visual": {
+      "type": "emoji",
+      "v": "🏮"
+     },
+     "sources": [
+      "https://starwalk.space/de/news/chinese-new-year",
+      "https://www.livescience.com/61773-chinese-new-year.html",
+      "https://wissen.de/artikel/chinesisches-neujahrsfest",
+      "https://www.timeanddate.com/calendar/about-chinese.html"
+     ]
+    },
+    {
+     "cat": "Musik",
+     "thema": "Auld Lang Syne",
+     "q": "Was bedeutet der Titel des Silvesterliedes „Auld Lang Syne“ sinngemäß?",
+     "opts": [
+      "Längst vergangene Zeit",
+      "Ein frohes neues Jahr",
+      "Das letzte Glas",
+      "Die Glocken läuten"
+     ],
+     "answer": 0,
+     "fact": "Den schottischen Text schrieb Robert Burns 1788 auf. Auf Deutsch singt man die Melodie als „Nehmt Abschied, Brüder“.",
+     "visual": {
+      "type": "emoji",
+      "v": "🎶"
+     },
+     "sources": [
+      "https://www.nationalgeographic.com/history/article/auld-lang-syne-new-years-eve-tradition",
+      "https://www.dictionary.com/e/auld-lang-syne-meaning/",
+      "https://www.visitscotland.com/de-de/things-to-do/events/christmas-winter-festivals/hogmanay/auld-lang-syne",
+      "https://www.abendzeitung-muenchen.de/kultur/musik/soundtrack-fuer-die-silvester-party-elf-songs-fuer-den-jahreswechsel-art-782125"
+     ]
+    },
+    {
+     "cat": "Wissenschaft",
+     "thema": "Feuerwerk",
+     "q": "Welcher Stoff lässt Feuerwerk rot leuchten?",
+     "opts": [
+      "Barium",
+      "Strontium",
+      "Natrium",
+      "Magnesium"
+     ],
+     "answer": 1,
+     "fact": "Strontium färbt die Flamme rot, Barium grün und Natrium gelb. Erfunden wurde das Feuerwerk in China.",
+     "visual": {
+      "type": "tile",
+      "v": "Sr",
+      "sub": "Strontium"
+     },
+     "sources": [
+      "https://www.usgs.gov/media/images/what-minerals-produce-colors-fireworks",
+      "https://www.tuev-nord.de/de/wissen/explore/wie-funktioniert-feuerwerk/",
+      "https://www.stuttgarter-zeitung.de/wissen/silvester-kracher-woraus-besteht-feuerwerk-und-woher-bekommt-es-seine-farben-78974108.html",
+      "https://edu.rsc.org/feature/fire-and-light-in-the-sky/2020143.article"
+     ]
+    },
+    {
+     "cat": "Kultur",
+     "thema": "Joya no Kane",
+     "q": "Wie oft läuten in Japan zum Jahreswechsel die Tempelglocken?",
+     "opts": [
+      "12-mal",
+      "88-mal",
+      "108-mal",
+      "365-mal"
+     ],
+     "answer": 2,
+     "fact": "Die 108 Schläge stehen im Buddhismus für die Begierden des Menschen. Der Brauch heißt „Joya no Kane“.",
+     "visual": {
+      "type": "number",
+      "v": 108,
+      "label": "Schläge"
+     },
+     "sources": [
+      "https://www.nippon.com/en/articles/-/19533",
+      "https://www.de.emb-japan.go.jp/NaJ/NaJ2112/pdf/redaktionsnotizen.pdf",
+      "https://en.wikipedia.org/wiki/Joya_no_Kane"
+     ],
+     "say_opts": [
+      "Zwölfmal",
+      "Achtundachtzigmal",
+      "Hundertachtmal",
+      "Dreihundertfünfundsechzigmal"
+     ],
+     "say_fact": "Die hundertacht Schläge stehen im Buddhismus für die Begierden des Menschen. Der Brauch heißt Joya no Kane."
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du gewusst?",
+  "tiers": [
+   {
+    "range": "0–8",
+    "label": "Guter Anfang",
+    "sub": "Viel Neues gelernt",
+    "ic": "🌱"
+   },
+   {
+    "range": "9–15",
+    "label": "Gut dabei",
+    "sub": "Schönes Wissen",
+    "ic": "👍"
+   },
+   {
+    "range": "16–20",
+    "label": "Sehr gut",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "21–23",
+    "label": "Silvesterprofi",
+    "sub": "Fast alles gewusst",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren dreiundzwanzig Fragen. Wie viele hast du gewusst?",
+   "Null bis acht: ein guter Anfang. Neun bis fünfzehn: gut dabei. Sechzehn bis zwanzig: sehr gut. Und ab einundzwanzig bist du Silvesterprofi.",
+   "Schreib dein Ergebnis in die Kommentare. Und welcher Brauch gehört bei dir zu Silvester dazu?",
+   "Einen guten Rutsch – und bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2026-12-30",
+  "by": "drei Rechercheläufe (je Frage mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Lösungen (nur WebSearch/WebFetch)",
+  "changed": [
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   12,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "desc_intro": "Wie gut kennst du Silvester? Im Silvester-Quiz warten 23 Fragen zu Bräuchen rund um den Jahreswechsel – von „Dinner for One“ und Bleigießen bis zu Neujahr in Spanien, Schottland und Japan. Pro Frage hast du 7 Sekunden Zeit, und zu jeder Antwort gibt es eine kurze Erklärung. Allgemeinwissen und Gedächtnistraining zum Mitraten für die ganze Familie.",
+ "hashtags": [
+  "#Quiz",
+  "#Allgemeinwissen",
+  "#Silvester"
+ ],
+ "tags": [
+  "Quiz",
+  "Silvester Quiz",
+  "Silvesterquiz",
+  "Silvester Bräuche",
+  "Neujahr Quiz",
+  "Allgemeinwissen Quiz",
+  "Gedächtnistraining",
+  "Quiz deutsch",
+  "Quiz mit Antworten",
+  "Quizfragen",
+  "Jahreswechsel",
+  "Quiz für Senioren"
+ ]
+}
