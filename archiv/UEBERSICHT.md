@@ -1,12 +1,41 @@
 # Fragen-Archiv von Quiz um Fünf
 
-**31 Folgen, 771 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
+**32 Folgen, 795 Fragen und Behauptungen.** Was hier steht, kommt nicht noch einmal dran: Vor jeder neuen Folge werden alle Fragen mit diesem Archiv verglichen (auch umformuliert oder als Wahr-oder-falsch-Behauptung), und ein Thema darf frühestens nach 30 Folgen wiederkommen. Ohne bestandene Prüfung wird nichts hochgeladen.
 
 Diese Listen werden automatisch erzeugt (`tools/quiz_archiv.py export`) – nicht von Hand ändern.
 
-Alle Folgen nach Monaten: [2026-12](monate/2026-12.md) (15 Folgen, 373 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
+Alle Folgen nach Monaten: [2027-01](monate/2027-01.md) (1 Folgen, 24 Fragen und Behauptungen) · [2026-12](monate/2026-12.md) (15 Folgen, 373 Fragen und Behauptungen) · [2026-11](monate/2026-11.md) (16 Folgen, 398 Fragen und Behauptungen)
 
 Die neuesten 12 Folgen:
+
+## Folge 32 · 2027-01-02 · Wahr oder falsch? Körper & Alltag – schaffst du 18 von 24?
+
+| Nr. | Thema | Frage oder Behauptung | Antwort |
+|---|---|---|---|
+| 1 | Tränen | Tränen schmecken salzig. | wahr |
+| 2 | Verkehrsschilder | Das Stoppschild hat sechs Ecken. | falsch |
+| 3 | Pupille | Bei hellem Licht werden die Pupillen größer. | falsch |
+| 4 | Fingernägel | Fingernägel wachsen schneller als Fußnägel. | wahr |
+| 5 | Quark | Quark heißt in Österreich Topfen. | wahr |
+| 6 | Linkshänder | Etwa die Hälfte aller Menschen sind Linkshänder. | falsch |
+| 7 | Schlaf | Der Mensch verschläft etwa ein Drittel seines Lebens. | wahr |
+| 8 | Blinddarm | Der Blinddarm liegt im linken Unterbauch. | falsch |
+| 9 | Darm | Der Dünndarm ist länger als der Dickdarm. | wahr |
+| 10 | Spülmaschine | Die erste erfolgreiche Spülmaschine wurde von einer Frau erfunden. | wahr |
+| 11 | Muskelkater | Muskelkater entsteht durch Milchsäure im Muskel. | falsch |
+| 12 | Zunge | Die Zunge besteht aus einem einzigen Muskel. | falsch |
+| 13 | Pfeffer | Schwarzer und weißer Pfeffer stammen von derselben Pflanze. | wahr |
+| 14 | Wasseranteil des Körpers | Der Körper eines Erwachsenen besteht nur zu einem Fünftel aus Wasser. | falsch |
+| 15 | Krawatte | Das Wort Krawatte geht auf die Kroaten zurück. | wahr |
+| 16 | Atmung | Ein Erwachsener atmet in Ruhe etwa 60-mal pro Minute. | falsch |
+| 17 | Parkuhr | Die erste Parkuhr der Welt stand in Deutschland. | falsch |
+| 18 | Speiseröhre | Schlucken funktioniert auch im Kopfstand. | wahr |
+| 19 | Schuhgrößen | Deutsche Schuhgrößen werden im „Pariser Stich“ gemessen. | wahr |
+| 20 | Augenfarbe | Blau ist die häufigste Augenfarbe der Welt. | falsch |
+| 21 | Hornhaut | Die Hornhaut des Auges ist stark durchblutet. | falsch |
+| 22 | Briefmarke | Die erste Briefmarke der Welt erschien in Großbritannien. | wahr |
+| 23 | Blinzeln | Ein Mensch blinzelt nur etwa einmal pro Minute. | falsch |
+| 24 | Gummistiefel | Gummistiefel heißen in England „Wellingtons“. | wahr |
 
 ## Folge 31 · 2026-12-31 · Silvester-Quiz: Wie gut kennst du den Jahreswechsel?
 
@@ -336,39 +365,4 @@ Die neuesten 12 Folgen:
 | 21 | Einer wird gewinnen | Wer moderierte die Quizshow „Einer wird gewinnen“, kurz „EWG“? | Hans-Joachim Kulenkampff |
 | 22 | Lindenstraße | In welcher Stadt spielt die Fernsehserie „Lindenstraße“? | München |
 | 23 | Der blaue Bock | Welches Getränk wurde in der Sendung „Zum Blauen Bock“ ausgeschenkt? | Apfelwein |
-
-## Folge 20 · 2026-12-05 · Wahr oder falsch? Deutschland – durchschaust du alle 30?
-
-| Nr. | Thema | Frage oder Behauptung | Antwort |
-|---|---|---|---|
-| 1 | Brandenburger Tor | Auf dem Brandenburger Tor in Berlin steht ein Wagen mit vier Pferden. | wahr |
-| 2 | Hamburg | Hamburg liegt direkt an der Nordseeküste. | falsch |
-| 3 | Spätzle | Spätzle sind eine Spezialität aus Schwaben. | wahr |
-| 4 | Oktoberfest | Das Münchner Oktoberfest beginnt jedes Jahr im Oktober. | falsch |
-| 5 | Plattdeutsch | Plattdeutsch wird vor allem in Süddeutschland gesprochen. | falsch |
-| 6 | Bremer Stadtmusikanten | Die Bremer Stadtmusikanten sind Esel, Hund, Katze und Hahn. | wahr |
-| 7 | Schloss Neuschwanstein | Schloss Neuschwanstein stammt aus dem Mittelalter. | falsch |
-| 8 | Wattenmeer | Das Wattenmeer an der Nordsee gehört zum Weltnaturerbe der UNESCO. | wahr |
-| 9 | Kfz-Kennzeichen | Das Autokennzeichen M steht für Mainz. | falsch |
-| 10 | Weltmeisterschaft 1974 | 1974 wurde die Bundesrepublik im eigenen Land Fußball-Weltmeister. | wahr |
-| 11 | Helmut Kohl | Helmut Kohl war 16 Jahre lang Bundeskanzler. | wahr |
-| 12 | Sachsen-Anhalt | Die Hauptstadt von Sachsen-Anhalt ist Halle an der Saale. | falsch |
-| 13 | Ludwig van Beethoven | Ludwig van Beethoven wurde in Österreich geboren. | falsch |
-| 14 | Postleitzahl | Seit 1993 haben Postleitzahlen in Deutschland fünf Ziffern. | wahr |
-| 15 | Sächsische Schweiz | Die Sächsische Schweiz liegt an der Grenze zur Schweiz. | falsch |
-| 16 | Schultüte | Die Schultüte kam als Brauch aus den USA nach Deutschland. | falsch |
-| 17 | Heidelberg | Die Universität Heidelberg wurde schon im 14. Jahrhundert gegründet. | wahr |
-| 18 | Ruhrgebiet | Im Ruhrgebiet wird bis heute Steinkohle gefördert. | falsch |
-| 19 | Martinstag | Der Martinstag wird am 11. November gefeiert. | wahr |
-| 20 | Aldi | Der Name „Aldi“ ist eine Abkürzung für „Albrecht-Diskont“. | wahr |
-| 21 | Görlitz | Görlitz gilt als östlichste Stadt Deutschlands. | wahr |
-| 22 | Karl May | Karl May bereiste den Wilden Westen, bevor er „Winnetou“ schrieb. | falsch |
-| 23 | Fahrrad | Der Vorläufer des Fahrrads wurde 1817 in Mannheim erfunden. | wahr |
-| 24 | Baden-Württemberg | Baden-Württemberg besteht seit der Gründung der Bundesrepublik 1949. | falsch |
-| 25 | Rügen | Sylt ist die größte deutsche Insel. | falsch |
-| 26 | Buche | Die Buche ist der häufigste Laubbaum in Deutschlands Wäldern. | wahr |
-| 27 | Otto Lilienthal | Otto Lilienthal baute das erste Flugzeug mit Motor. | falsch |
-| 28 | MP3 | Das Musikformat MP3 wurde in Deutschland entwickelt. | wahr |
-| 29 | Rhein | Der Rhein entspringt in Deutschland. | falsch |
-| 30 | Gummibärchen | Die Gummibärchen wurden in Bonn erfunden. | wahr |
 

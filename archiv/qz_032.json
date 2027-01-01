@@ -1,0 +1,202 @@
+{
+ "id": "qz_032",
+ "nr": 32,
+ "datum": "2027-01-02",
+ "titel": "Wahr oder falsch? Körper & Alltag – schaffst du 18 von 24?",
+ "format": "wahr_falsch",
+ "thema": "Wahr oder falsch – Körper und Alltag (Sinne, Organe, Dinge des Alltags)",
+ "fragen": [
+  {
+   "n": 1,
+   "kat": "Körper",
+   "thema": "Tränen",
+   "q": "Tränen schmecken salzig.",
+   "a": "wahr",
+   "fakt": "Die Tränenflüssigkeit enthält Salze – sie kommt aus der Tränendrüse über dem äußeren Augenwinkel."
+  },
+  {
+   "n": 2,
+   "kat": "Alltag",
+   "thema": "Verkehrsschilder",
+   "q": "Das Stoppschild hat sechs Ecken.",
+   "a": "falsch",
+   "fakt": "Das Stoppschild ist achteckig – so erkennt man es an der Form sogar von hinten."
+  },
+  {
+   "n": 3,
+   "kat": "Körper",
+   "thema": "Pupille",
+   "q": "Bei hellem Licht werden die Pupillen größer.",
+   "a": "falsch",
+   "fakt": "Bei hellem Licht werden die Pupillen enger – im Dunkeln weiten sie sich und lassen mehr Licht ins Auge."
+  },
+  {
+   "n": 4,
+   "kat": "Körper",
+   "thema": "Fingernägel",
+   "q": "Fingernägel wachsen schneller als Fußnägel.",
+   "a": "wahr",
+   "fakt": "Fingernägel wachsen etwa drei Millimeter im Monat – Fußnägel deutlich langsamer."
+  },
+  {
+   "n": 5,
+   "kat": "Alltag",
+   "thema": "Quark",
+   "q": "Quark heißt in Österreich Topfen.",
+   "a": "wahr",
+   "fakt": "Auch in Altbayern sagt man Topfen – in Österreich ist der Topfenstrudel sehr beliebt."
+  },
+  {
+   "n": 6,
+   "kat": "Körper",
+   "thema": "Linkshänder",
+   "q": "Etwa die Hälfte aller Menschen sind Linkshänder.",
+   "a": "falsch",
+   "fakt": "Nur etwa jeder zehnte Mensch ist Linkshänder."
+  },
+  {
+   "n": 7,
+   "kat": "Körper",
+   "thema": "Schlaf",
+   "q": "Der Mensch verschläft etwa ein Drittel seines Lebens.",
+   "a": "wahr",
+   "fakt": "Bei rund acht Stunden pro Nacht kommen in 75 Jahren etwa 25 Jahre Schlaf zusammen."
+  },
+  {
+   "n": 8,
+   "kat": "Körper",
+   "thema": "Blinddarm",
+   "q": "Der Blinddarm liegt im linken Unterbauch.",
+   "a": "falsch",
+   "fakt": "Der Blinddarm liegt im rechten Unterbauch – er bildet den Anfang des Dickdarms."
+  },
+  {
+   "n": 9,
+   "kat": "Körper",
+   "thema": "Darm",
+   "q": "Der Dünndarm ist länger als der Dickdarm.",
+   "a": "wahr",
+   "fakt": "Der Dünndarm ist etwa drei bis fünf Meter lang, der Dickdarm nur einen bis anderthalb Meter."
+  },
+  {
+   "n": 10,
+   "kat": "Alltag",
+   "thema": "Spülmaschine",
+   "q": "Die erste erfolgreiche Spülmaschine wurde von einer Frau erfunden.",
+   "a": "wahr",
+   "fakt": "Josephine Cochrane erhielt 1886 das US-Patent – frühere Geräte hatten keinen Erfolg."
+  },
+  {
+   "n": 11,
+   "kat": "Körper",
+   "thema": "Muskelkater",
+   "q": "Muskelkater entsteht durch Milchsäure im Muskel.",
+   "a": "falsch",
+   "fakt": "Ursache sind winzige Risse in den Muskelfasern – die Erklärung mit der Milchsäure gilt als überholt."
+  },
+  {
+   "n": 12,
+   "kat": "Körper",
+   "thema": "Zunge",
+   "q": "Die Zunge besteht aus einem einzigen Muskel.",
+   "a": "falsch",
+   "fakt": "Die Zunge besteht aus mehreren Muskeln – deshalb ist sie so beweglich."
+  },
+  {
+   "n": 13,
+   "kat": "Alltag",
+   "thema": "Pfeffer",
+   "q": "Schwarzer und weißer Pfeffer stammen von derselben Pflanze.",
+   "a": "wahr",
+   "fakt": "Schwarzer Pfeffer wird unreif geerntet und getrocknet, weißer reif geerntet und geschält."
+  },
+  {
+   "n": 14,
+   "kat": "Körper",
+   "thema": "Wasseranteil des Körpers",
+   "q": "Der Körper eines Erwachsenen besteht nur zu einem Fünftel aus Wasser.",
+   "a": "falsch",
+   "fakt": "Der Körper eines Erwachsenen besteht etwa zur Hälfte bis zu zwei Dritteln aus Wasser."
+  },
+  {
+   "n": 15,
+   "kat": "Sprache",
+   "thema": "Krawatte",
+   "q": "Das Wort Krawatte geht auf die Kroaten zurück.",
+   "a": "wahr",
+   "fakt": "Kroatische Reiter trugen im 17. Jahrhundert Halstücher, die in Frankreich Mode wurden. Das war zur Zeit des Dreißigjährigen Krieges."
+  },
+  {
+   "n": 16,
+   "kat": "Körper",
+   "thema": "Atmung",
+   "q": "Ein Erwachsener atmet in Ruhe etwa 60-mal pro Minute.",
+   "a": "falsch",
+   "fakt": "In Ruhe sind es nur etwa 12 bis 18 Atemzüge pro Minute."
+  },
+  {
+   "n": 17,
+   "kat": "Alltag",
+   "thema": "Parkuhr",
+   "q": "Die erste Parkuhr der Welt stand in Deutschland.",
+   "a": "falsch",
+   "fakt": "Die erste Parkuhr wurde 1935 in Oklahoma City in den USA aufgestellt. In Deutschland folgte die erste 1954 in Duisburg."
+  },
+  {
+   "n": 18,
+   "kat": "Körper",
+   "thema": "Speiseröhre",
+   "q": "Schlucken funktioniert auch im Kopfstand.",
+   "a": "wahr",
+   "fakt": "Die Muskeln der Speiseröhre schieben die Nahrung in Wellen zum Magen – auch gegen die Schwerkraft."
+  },
+  {
+   "n": 19,
+   "kat": "Alltag",
+   "thema": "Schuhgrößen",
+   "q": "Deutsche Schuhgrößen werden im „Pariser Stich“ gemessen.",
+   "a": "wahr",
+   "fakt": "Ein Pariser Stich ist zwei Drittel Zentimeter lang – Größe 42 entspricht also 28 Zentimetern Leistenlänge."
+  },
+  {
+   "n": 20,
+   "kat": "Körper",
+   "thema": "Augenfarbe",
+   "q": "Blau ist die häufigste Augenfarbe der Welt.",
+   "a": "falsch",
+   "fakt": "Am häufigsten ist Braun – die große Mehrheit der Menschen hat braune Augen."
+  },
+  {
+   "n": 21,
+   "kat": "Körper",
+   "thema": "Hornhaut",
+   "q": "Die Hornhaut des Auges ist stark durchblutet.",
+   "a": "falsch",
+   "fakt": "Die Hornhaut hat keine Blutgefäße – sie ist klar und durchsichtig wie ein Fenster."
+  },
+  {
+   "n": 22,
+   "kat": "Alltag",
+   "thema": "Briefmarke",
+   "q": "Die erste Briefmarke der Welt erschien in Großbritannien.",
+   "a": "wahr",
+   "fakt": "Die „Penny Black“ kam 1840 heraus und zeigt die junge Königin Victoria."
+  },
+  {
+   "n": 23,
+   "kat": "Körper",
+   "thema": "Blinzeln",
+   "q": "Ein Mensch blinzelt nur etwa einmal pro Minute.",
+   "a": "falsch",
+   "fakt": "Wir blinzeln etwa 15- bis 20-mal pro Minute – so bleibt das Auge feucht. Am Bildschirm blinzeln wir deutlich seltener."
+  },
+  {
+   "n": 24,
+   "kat": "Alltag",
+   "thema": "Gummistiefel",
+   "q": "Gummistiefel heißen in England „Wellingtons“.",
+   "a": "wahr",
+   "fakt": "Benannt sind sie nach dem Herzog von Wellington, der im 19. Jahrhundert einen Stiefel in Mode brachte. Der war noch aus Leder."
+  }
+ ]
+}

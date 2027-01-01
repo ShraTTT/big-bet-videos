@@ -1,0 +1,572 @@
+{
+ "id": "qz_032",
+ "format": "wahr_falsch",
+ "lang": "de",
+ "brand": {
+  "name": "Quiz um Fünf",
+  "mark": "5"
+ },
+ "title": "Wahr oder falsch? Körper & Alltag – schaffst du 18 von 24?",
+ "theme": "Wahr oder falsch – Körper und Alltag (Sinne, Organe, Dinge des Alltags)",
+ "think_seconds": 5,
+ "shorts": {
+  "kopf": "Wahr oder falsch?",
+  "fragen": [
+   [
+    2,
+    7,
+    10,
+    11,
+    17
+   ],
+   [
+    4,
+    6,
+    13,
+    12,
+    18
+   ]
+  ],
+  "titel": [
+   "Wahr oder falsch? Hat das Stoppschild sechs Ecken?",
+   "Stimmt das? Wachsen Fingernägel schneller als Fußnägel?"
+  ]
+ },
+ "voice": {
+  "model": "vits-piper-de_DE-thorsten-high",
+  "speed": 1.0
+ },
+ "intro": {
+  "hook": "Wahr oder <em>falsch</em>?",
+  "headline": "Wahr oder falsch?",
+  "sub": "Quiz um Fünf · Folge 32",
+  "bullets": [
+   {
+    "ic": "🎯",
+    "t": "24 Behauptungen",
+    "s": "über Körper und Alltag – in 3 Runden"
+   },
+   {
+    "ic": "⏱️",
+    "t": "5 Sekunden",
+    "s": "pro Behauptung – Punkte mitzählen"
+   },
+   {
+    "ic": "💡",
+    "t": "Mit Auflösung",
+    "s": "und Erklärung zu jeder Behauptung"
+   }
+  ],
+  "say": [
+   "Wahr oder falsch?",
+   "Vierundzwanzig Behauptungen über Körper und Alltag, fünf Sekunden Bedenkzeit – zähl deine Punkte mit."
+  ]
+ },
+ "rounds": [
+  {
+   "name": "Runde 1",
+   "tagline": "Zum Aufwärmen",
+   "level": 1,
+   "say": "Runde eins. Zum Aufwärmen.",
+   "score_say": "Die erste Runde ist geschafft. Wie viele Punkte hast du? Acht sind möglich.",
+   "score_text": "Runde 1 geschafft!",
+   "score_sub": "Weiter geht's – jetzt wird es kniffliger.",
+   "questions": [
+    {
+     "cat": "Körper",
+     "thema": "Tränen",
+     "q": "Tränen schmecken salzig.",
+     "answer": true,
+     "fact": "Die Tränenflüssigkeit enthält Salze – sie kommt aus der Tränendrüse über dem äußeren Augenwinkel.",
+     "visual": {
+      "type": "emoji",
+      "v": "💧"
+     },
+     "sources": [
+      "https://www.apotheken.de/medikamente/lexikon/t0198-traenenfluessigkeit",
+      "https://www.dr-gumpert.de/html/traenenfluessigkeit.html",
+      "https://www.msdmanuals.com/de/heim/augenkrankheiten/augen-und-sehkraft/schutzmerkmale-des-auges"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Verkehrsschilder",
+     "q": "Das Stoppschild hat sechs Ecken.",
+     "answer": false,
+     "fact": "Das Stoppschild ist achteckig – so erkennt man es an der Form sogar von hinten.",
+     "visual": {
+      "type": "number",
+      "v": 8,
+      "label": "Ecken"
+     },
+     "sources": [
+      "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/stoppschild/",
+      "https://www.auto-motor-und-sport.de/verkehr/weltweit-gleich-warum-hat-ein-stoppschild-acht-ecken/",
+      "https://www.leinetal24.de/leben/auto/warum-das-achteckige-stoppschild-weltweit-standard-ist-zr-93647167.html"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Pupille",
+     "q": "Bei hellem Licht werden die Pupillen größer.",
+     "answer": false,
+     "fact": "Bei hellem Licht werden die Pupillen enger – im Dunkeln weiten sie sich und lassen mehr Licht ins Auge.",
+     "visual": {
+      "type": "emoji",
+      "v": "👁️"
+     },
+     "sources": [
+      "https://flexikon.doccheck.com/de/Pupille",
+      "https://www.spektrum.de/lexikon/neurowissenschaft/pupillenreaktion/10565"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Fingernägel",
+     "q": "Fingernägel wachsen schneller als Fußnägel.",
+     "answer": true,
+     "fact": "Fingernägel wachsen etwa drei Millimeter im Monat – Fußnägel deutlich langsamer.",
+     "visual": {
+      "type": "number",
+      "v": 3,
+      "label": "pro Monat",
+      "suffix": " mm"
+     },
+     "sources": [
+      "https://www.spektrum.de/news/wie-schnell-wachsen-eigentlich-fingernaegel/1342259",
+      "https://flexikon.doccheck.com/de/Nagel",
+      "https://www.beobachter.ch/konsum/lieber-beobachter-warum-wachsen-fingernagel-schneller-als-zehennagel"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Quark",
+     "q": "Quark heißt in Österreich Topfen.",
+     "answer": true,
+     "fact": "Auch in Altbayern sagt man Topfen – in Österreich ist der Topfenstrudel sehr beliebt.",
+     "visual": {
+      "type": "flag",
+      "code": "at"
+     },
+     "sources": [
+      "https://www.rewe.de/lexikon/quark/",
+      "https://en.langenscheidt.com/german-english/topfen",
+      "https://austria-forum.org/af/AustriaWiki/Bairisch-%C3%B6sterreichischer_K%C3%BCchenwortschatz"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Linkshänder",
+     "q": "Etwa die Hälfte aller Menschen sind Linkshänder.",
+     "answer": false,
+     "fact": "Nur etwa jeder zehnte Mensch ist Linkshänder.",
+     "visual": {
+      "type": "number",
+      "v": 10,
+      "label": "Linkshänder",
+      "suffix": " %"
+     },
+     "sources": [
+      "https://idw-online.de/de/news744179",
+      "https://www.barmer.de/gesundheit-verstehen/psychische-erkrankungen/linkshaender-1071424"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Schlaf",
+     "q": "Der Mensch verschläft etwa ein Drittel seines Lebens.",
+     "answer": true,
+     "fact": "Bei rund acht Stunden pro Nacht kommen in 75 Jahren etwa 25 Jahre Schlaf zusammen.",
+     "visual": {
+      "type": "number",
+      "v": 25,
+      "label": "Jahre Schlaf"
+     },
+     "sources": [
+      "https://www.planet-wissen.de/gesellschaft/schlaf/schlafen/index.html",
+      "https://www.tk.de/techniker/magazin/life-balance/besser-schlafen/wie-viel-schlaf-braucht-der-mensch-2006852",
+      "Rechnung: 8/24 von 75 Jahren = 25 Jahre"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Blinddarm",
+     "q": "Der Blinddarm liegt im linken Unterbauch.",
+     "answer": false,
+     "fact": "Der Blinddarm liegt im rechten Unterbauch – er bildet den Anfang des Dickdarms.",
+     "visual": {
+      "type": "emoji",
+      "v": "👉"
+     },
+     "sources": [
+      "https://www.apotheken.de/krankheiten/4322-blinddarmentzuendung",
+      "https://www.gesundheit.gv.at/krankheiten/verdauung/blinddarmentzuendung-appendizitis.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 2",
+   "tagline": "Jetzt wird's kniffliger",
+   "level": 2,
+   "say": "Runde zwei. Jetzt wird es kniffliger.",
+   "score_say": "Zwei Runden sind geschafft. Sechzehn Punkte waren bisher möglich. Jetzt kommt die Runde für Kenner.",
+   "score_text": "Runde 2 geschafft!",
+   "score_sub": "Zum Schluss: die Runde für Kenner.",
+   "questions": [
+    {
+     "cat": "Körper",
+     "thema": "Darm",
+     "q": "Der Dünndarm ist länger als der Dickdarm.",
+     "answer": true,
+     "fact": "Der Dünndarm ist etwa drei bis fünf Meter lang, der Dickdarm nur einen bis anderthalb Meter.",
+     "visual": {
+      "type": "number",
+      "v": 5,
+      "label": "Dünndarm",
+      "prefix": "3–",
+      "suffix": " m"
+     },
+     "sources": [
+      "https://www.aok.de/pk/magazin/koerper-psyche/verdauungssystem/der-darm-anatomie-aufbau-und-funktion/",
+      "https://www.gesundheit.gv.at/krankheiten/verdauung/info/magen-darm.html",
+      "https://flexikon.doccheck.com/de/Darm"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Spülmaschine",
+     "q": "Die erste erfolgreiche Spülmaschine wurde von einer Frau erfunden.",
+     "answer": true,
+     "fact": "Josephine Cochrane erhielt 1886 das US-Patent – frühere Geräte hatten keinen Erfolg.",
+     "visual": {
+      "type": "number",
+      "v": 1886,
+      "label": "Patent",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://spectrum.ieee.org/who-invented-the-dishwasher",
+      "https://www.uspto.gov/dwcstories/cochran.html",
+      "https://lemelson.mit.edu/resources/josephine-cochrane",
+      "https://www.smithsonianmag.com/smart-news/time-saving-patent-paved-way-modern-dishwasher-180967656/"
+     ],
+     "say_fact": "Dschosefin Kockrän erhielt 1886 das U S Patent – frühere Geräte hatten keinen Erfolg."
+    },
+    {
+     "cat": "Körper",
+     "thema": "Muskelkater",
+     "q": "Muskelkater entsteht durch Milchsäure im Muskel.",
+     "answer": false,
+     "fact": "Ursache sind winzige Risse in den Muskelfasern – die Erklärung mit der Milchsäure gilt als überholt.",
+     "visual": {
+      "type": "emoji",
+      "v": "💪"
+     },
+     "sources": [
+      "https://www.tk.de/techniker/gesundheit-foerdern/sport-und-bewegung/sportverletzungen/muskelkater-2006138",
+      "https://www.spektrum.de/news/katerstimmung-im-sportlerbein/938750",
+      "https://flexikon.doccheck.com/de/Muskelkater"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Zunge",
+     "q": "Die Zunge besteht aus einem einzigen Muskel.",
+     "answer": false,
+     "fact": "Die Zunge besteht aus mehreren Muskeln – deshalb ist sie so beweglich.",
+     "visual": {
+      "type": "emoji",
+      "v": "👅"
+     },
+     "sources": [
+      "https://flexikon.doccheck.com/de/Zungenmuskulatur",
+      "https://www.amboss.com/de/wissen/zunge/",
+      "https://flexikon.doccheck.com/de/Zunge"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Pfeffer",
+     "q": "Schwarzer und weißer Pfeffer stammen von derselben Pflanze.",
+     "answer": true,
+     "fact": "Schwarzer Pfeffer wird unreif geerntet und getrocknet, weißer reif geerntet und geschält.",
+     "visual": {
+      "type": "emoji",
+      "v": "🌶️"
+     },
+     "sources": [
+      "https://www.test.de/FAQ-Pfeffer-Was-Sie-schon-immer-ueber-den-Scharfmacher-wissen-wollten-4957854-0/",
+      "https://www.gesundheit.gv.at/leben/ernaehrung/kraeuter-gewuerze/scharfe-gewuerze/pfeffer.html",
+      "https://obg.uni-bayreuth.de/pool/PDFs-u-Dokumente/Pflanze-des-Monats/2025-03-Piper-nigrum.pdf"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Wasseranteil des Körpers",
+     "q": "Der Körper eines Erwachsenen besteht nur zu einem Fünftel aus Wasser.",
+     "answer": false,
+     "fact": "Der Körper eines Erwachsenen besteht etwa zur Hälfte bis zu zwei Dritteln aus Wasser.",
+     "visual": {
+      "type": "number",
+      "v": 50,
+      "label": "oder mehr",
+      "suffix": " %"
+     },
+     "sources": [
+      "https://www.msdmanuals.com/de/heim/hormon-und-stoffwechselerkrankungen/wasserhaushalt/wasser-im-k%C3%B6rper",
+      "https://flexikon.doccheck.com/de/Gesamtk%C3%B6rperwasser",
+      "https://www.wissen.de/bildwb/wasserhaushalt-wie-viel-wasser-enthaelt-der-menschliche-koerper"
+     ]
+    },
+    {
+     "cat": "Sprache",
+     "thema": "Krawatte",
+     "q": "Das Wort Krawatte geht auf die Kroaten zurück.",
+     "answer": true,
+     "fact": "Kroatische Reiter trugen im 17. Jahrhundert Halstücher, die in Frankreich Mode wurden. Das war zur Zeit des Dreißigjährigen Krieges.",
+     "visual": {
+      "type": "flag",
+      "code": "hr"
+     },
+     "sources": [
+      "https://www.duden.de/rechtschreibung/Krawatte",
+      "https://www.wissen.de/fremdwort/krawatte",
+      "https://www.etymonline.com/de/word/cravat"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Atmung",
+     "q": "Ein Erwachsener atmet in Ruhe etwa 60-mal pro Minute.",
+     "answer": false,
+     "fact": "In Ruhe sind es nur etwa 12 bis 18 Atemzüge pro Minute.",
+     "visual": {
+      "type": "number",
+      "v": 12,
+      "label": "bis 18 pro Min."
+     },
+     "sources": [
+      "https://flexikon.doccheck.com/de/Atemfrequenz",
+      "https://www.msdmanuals.com/de/heim/lungen-und-atemwegserkrankungen/biologie-von-lunge-und-atemwegen/steuerung-der-atmung",
+      "https://www.spektrum.de/lexikon/biologie/atemfrequenz/5732"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Runde 3",
+   "tagline": "Für Kenner",
+   "level": 3,
+   "say": "Runde drei. Für Kenner.",
+   "questions": [
+    {
+     "cat": "Alltag",
+     "thema": "Parkuhr",
+     "q": "Die erste Parkuhr der Welt stand in Deutschland.",
+     "answer": false,
+     "fact": "Die erste Parkuhr wurde 1935 in Oklahoma City in den USA aufgestellt. In Deutschland folgte die erste 1954 in Duisburg.",
+     "visual": {
+      "type": "number",
+      "v": 1935,
+      "label": "Oklahoma City",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://dpma.de/dpma/veroeffentlichungen/meilensteine/dasautoundseineanfaenge/parkuhr/index.html",
+      "https://www.history.com/this-day-in-history/july-16/worlds-first-parking-meter-installed"
+     ],
+     "say_fact": "Die erste Parkuhr wurde 1935 in Oklahoma Sitti in den USA aufgestellt. In Deutschland folgte die erste 1954 in Duisburg."
+    },
+    {
+     "cat": "Körper",
+     "thema": "Speiseröhre",
+     "q": "Schlucken funktioniert auch im Kopfstand.",
+     "answer": true,
+     "fact": "Die Muskeln der Speiseröhre schieben die Nahrung in Wellen zum Magen – auch gegen die Schwerkraft.",
+     "visual": {
+      "type": "emoji",
+      "v": "🤸"
+     },
+     "sources": [
+      "https://bridge.klett.de/DUA-E394TL5GBI/content/media/049502_k05_s206_04.pdf",
+      "https://bio.libretexts.org/Workbench/Principles_of_the_Human_Body/04%3A_Digestive_System/4.04%3A_Upper_Gastrointestinal_Tract",
+      "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/die-biologie-des-verdauungssystems/rachen-und-speiser%C3%B6hre"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Schuhgrößen",
+     "q": "Deutsche Schuhgrößen werden im „Pariser Stich“ gemessen.",
+     "answer": true,
+     "fact": "Ein Pariser Stich ist zwei Drittel Zentimeter lang – Größe 42 entspricht also 28 Zentimetern Leistenlänge.",
+     "visual": {
+      "type": "number",
+      "v": 42,
+      "label": "Pariser Stich"
+     },
+     "sources": [
+      "https://www.bergzeit.de/magazin/schuhgroessentabelle-umrechnung-uk-us-eu-mp/",
+      "https://haflinger.com/en/blogs/news/schuhgroessee-berechnen-mit-dem-pariser-stich",
+      "https://taz.de/Zeigt-her-eure-Fuesse/!521160/",
+      "Rechnung: 42 x 2/3 cm = 28 cm"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Augenfarbe",
+     "q": "Blau ist die häufigste Augenfarbe der Welt.",
+     "answer": false,
+     "fact": "Am häufigsten ist Braun – die große Mehrheit der Menschen hat braune Augen.",
+     "visual": {
+      "type": "emoji",
+      "v": "👀"
+     },
+     "sources": [
+      "https://www.aarp.org/health/conditions-treatments/info-2022/rarest-eye-color.html",
+      "https://aao.org/salud-ocular/consejos/why-are-brown-eyes-most-common",
+      "https://www.allaboutvision.com/eye-care/eye-anatomy/most-common-eye-color/"
+     ]
+    },
+    {
+     "cat": "Körper",
+     "thema": "Hornhaut",
+     "q": "Die Hornhaut des Auges ist stark durchblutet.",
+     "answer": false,
+     "fact": "Die Hornhaut hat keine Blutgefäße – sie ist klar und durchsichtig wie ein Fenster.",
+     "visual": {
+      "type": "emoji",
+      "v": "🔍"
+     },
+     "sources": [
+      "https://flexikon.doccheck.com/de/Hornhaut_(Auge)",
+      "https://www.tk.de/techniker/gesundheit-und-medizin/behandlungen-und-medizin/augenerkrankungen/was-ist-eine-hornhauttransplantation-2016070"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Briefmarke",
+     "q": "Die erste Briefmarke der Welt erschien in Großbritannien.",
+     "answer": true,
+     "fact": "Die „Penny Black“ kam 1840 heraus und zeigt die junge Königin Victoria.",
+     "visual": {
+      "type": "number",
+      "v": 1840,
+      "label": "Penny Black",
+      "plain": true,
+      "anim": "none"
+     },
+     "sources": [
+      "https://www.postalmuseum.org/?p=24603",
+      "https://postalmuseum.si.edu/exhibition/the-queen%E2%80%99s-own-postal-reforms-that-transformed-the-mail/the-worlds-first-postage-stamps"
+     ],
+     "say_fact": "Die „Penni Bläck“ kam 1840 heraus und zeigt die junge Königin Viktoria."
+    },
+    {
+     "cat": "Körper",
+     "thema": "Blinzeln",
+     "q": "Ein Mensch blinzelt nur etwa einmal pro Minute.",
+     "answer": false,
+     "fact": "Wir blinzeln etwa 15- bis 20-mal pro Minute – so bleibt das Auge feucht. Am Bildschirm blinzeln wir deutlich seltener.",
+     "visual": {
+      "type": "number",
+      "v": 15,
+      "label": "bis 20 pro Min."
+     },
+     "sources": [
+      "https://www.zdfheute.de/ratgeber/gesundheit/office-eye-syndrom-trockene-augen-computer-100.html",
+      "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/archiv_2/2018/2018quartal1/neuesausdertueinzelansichtbreitespalte_199104.de.jsp",
+      "https://www.healthline.com/health/how-many-times-do-you-blink-a-day"
+     ]
+    },
+    {
+     "cat": "Alltag",
+     "thema": "Gummistiefel",
+     "q": "Gummistiefel heißen in England „Wellingtons“.",
+     "answer": true,
+     "fact": "Benannt sind sie nach dem Herzog von Wellington, der im 19. Jahrhundert einen Stiefel in Mode brachte. Der war noch aus Leder.",
+     "visual": {
+      "type": "emoji",
+      "v": "🥾"
+     },
+     "sources": [
+      "https://www.english-heritage.org.uk/visit/places/walmer-castle-and-gardens/history-and-stories/invention-wellington-boot/",
+      "https://fashionhistory.fitnyc.edu/wellington-boot/",
+      "https://www.etymonline.com/word/wellington"
+     ],
+     "say_q": "Gummistiefel heißen in England „Wellingtens“."
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "headline": "Wie viele hast du durchschaut?",
+  "tiers": [
+   {
+    "range": "0–12",
+    "label": "Gut geraten",
+    "sub": "Auch Glück zählt",
+    "ic": "🎲"
+   },
+   {
+    "range": "13–17",
+    "label": "Gutes Gespür",
+    "sub": "Vieles gewusst",
+    "ic": "👍"
+   },
+   {
+    "range": "18–21",
+    "label": "Alltagsprofi",
+    "sub": "Starke Leistung",
+    "ic": "🏅"
+   },
+   {
+    "range": "22–24",
+    "label": "Durchblicker",
+    "sub": "Dir macht keiner was vor",
+    "ic": "🏆"
+   }
+  ],
+  "cta": "Schreib dein Ergebnis in die <em>Kommentare</em>!",
+  "next": "Neue Folgen dienstags, donnerstags und samstags um 17 Uhr.",
+  "say": [
+   "Das waren vierundzwanzig Behauptungen über Körper und Alltag. Wie viele hast du durchschaut?",
+   "Null bis zwölf: gut geraten. Dreizehn bis siebzehn: gutes Gespür. Achtzehn bis einundzwanzig: Alltagsprofi. Und ab zweiundzwanzig bist du ein echter Durchblicker.",
+   "Schreib dein Ergebnis in die Kommentare. Und verrate uns: Welche Behauptung hat dich am meisten überrascht?",
+   "Bis zum nächsten Mal bei Quiz um Fünf!"
+  ],
+  "hold": 6.0
+ },
+ "factcheck": {
+  "date": "2027-01-01",
+  "by": "drei Rechercheläufe (je Behauptung mindestens zwei geöffnete, unabhängige Quellen) und ein getrennter Prüflauf ohne Kenntnis der Auflösungen (nur WebSearch/WebFetch)",
+  "changed": [
+   "F4, F9, F10, F14, F21, F23: Erklärung an die Spannen der Quellen angepasst",
+   "F10: „erste erfolgreiche“ ergänzt (ältere Patente von Männern)",
+   "F22: Großbritannien statt England",
+   "Gallenblase ersetzt durch Hornhaut (Tatsache stand schon in Folge 19)"
+  ]
+ },
+ "desc_intro": "Wahr oder falsch? In diesem Quiz warten 24 Behauptungen über den Körper und den Alltag auf dich: Sinne, Organe, Schlaf – und Dinge, die jeder kennt, vom Stoppschild bis zum Gummistiefel. Du hast jeweils fünf Sekunden, dann folgt die Auflösung mit einer kurzen Erklärung. Schaffst du 18 von 24? Allgemeinwissen und Gedächtnistraining zum Mitraten.",
+ "hashtags": [
+  "#WahrOderFalsch",
+  "#Quiz",
+  "#Allgemeinwissen"
+ ],
+ "tags": [
+  "Wahr oder falsch",
+  "Wahr oder falsch Quiz",
+  "Quiz",
+  "Allgemeinwissen Quiz",
+  "Quiz deutsch",
+  "Körper Quiz",
+  "Irrtümer",
+  "Gedächtnistraining",
+  "Allgemeinbildung",
+  "Gehirnjogging",
+  "Quiz mit Antworten",
+  "Wissensquiz"
+ ]
+}
